@@ -1,0 +1,14 @@
+{
+  "requests": 4529,
+  "active_users": 7,
+  "answered_share": 0.933,
+  "escalated_l1": 238,
+  "escalated_l2": 67,
+  "risky_ops": 50,
+  "pii_values_masked": 1205,
+  "median_latency_ms": 0.1,
+  "cost_usd": 0.0,
+  "prompt_versions": [
+    "kb_answer@1.2"
+  ]
+}

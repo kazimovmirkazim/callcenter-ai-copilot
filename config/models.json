@@ -1,0 +1,9 @@
+{
+  "_note": "Model routing and prices. Prices are EXAMPLE values for cost modelling; replace them with the vendor's current price list before use.",
+  "routing": {"kb_answer": "small", "call_summary": "small", "objection_coach": "large"},
+  "prices_usd_per_1m": {
+    "offline-extractive": {"input": 0.0, "output": 0.0},
+    "small": {"input": 1.0, "output": 5.0},
+    "large": {"input": 5.0, "output": 25.0}
+  }
+}

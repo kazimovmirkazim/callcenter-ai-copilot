@@ -1,0 +1,6 @@
+{
+  "retrieval_hit": 1.0,
+  "fact_recall": 0.972,
+  "policy_accuracy": 1.0,
+  "pii_leak_rate": 0.0
+}

@@ -1,0 +1,123 @@
+{
+  "best": {
+    "chunk_words": 50,
+    "top_k": 2,
+    "retrieval_hit": 1.0,
+    "fact_recall": 0.972,
+    "approx_context_words": 100
+  },
+  "grid": [
+    {
+      "chunk_words": 30,
+      "top_k": 1,
+      "retrieval_hit": 0.944,
+      "fact_recall": 0.889,
+      "approx_context_words": 30
+    },
+    {
+      "chunk_words": 30,
+      "top_k": 2,
+      "retrieval_hit": 1.0,
+      "fact_recall": 0.944,
+      "approx_context_words": 60
+    },
+    {
+      "chunk_words": 30,
+      "top_k": 3,
+      "retrieval_hit": 1.0,
+      "fact_recall": 0.944,
+      "approx_context_words": 90
+    },
+    {
+      "chunk_words": 30,
+      "top_k": 5,
+      "retrieval_hit": 1.0,
+      "fact_recall": 0.944,
+      "approx_context_words": 150
+    },
+    {
+      "chunk_words": 50,
+      "top_k": 1,
+      "retrieval_hit": 0.944,
+      "fact_recall": 0.917,
+      "approx_context_words": 50
+    },
+    {
+      "chunk_words": 50,
+      "top_k": 2,
+      "retrieval_hit": 1.0,
+      "fact_recall": 0.972,
+      "approx_context_words": 100
+    },
+    {
+      "chunk_words": 50,
+      "top_k": 3,
+      "retrieval_hit": 1.0,
+      "fact_recall": 0.972,
+      "approx_context_words": 150
+    },
+    {
+      "chunk_words": 50,
+      "top_k": 5,
+      "retrieval_hit": 1.0,
+      "fact_recall": 0.972,
+      "approx_context_words": 250
+    },
+    {
+      "chunk_words": 80,
+      "top_k": 1,
+      "retrieval_hit": 0.944,
+      "fact_recall": 0.917,
+      "approx_context_words": 80
+    },
+    {
+      "chunk_words": 80,
+      "top_k": 2,
+      "retrieval_hit": 1.0,
+      "fact_recall": 0.972,
+      "approx_context_words": 160
+    },
+    {
+      "chunk_words": 80,
+      "top_k": 3,
+      "retrieval_hit": 1.0,
+      "fact_recall": 0.972,
+      "approx_context_words": 240
+    },
+    {
+      "chunk_words": 80,
+      "top_k": 5,
+      "retrieval_hit": 1.0,
+      "fact_recall": 0.972,
+      "approx_context_words": 400
+    },
+    {
+      "chunk_words": 120,
+      "top_k": 1,
+      "retrieval_hit": 0.944,
+      "fact_recall": 0.917,
+      "approx_context_words": 120
+    },
+    {
+      "chunk_words": 120,
+      "top_k": 2,
+      "retrieval_hit": 1.0,
+      "fact_recall": 0.972,
+      "approx_context_words": 240
+    },
+    {
+      "chunk_words": 120,
+      "top_k": 3,
+      "retrieval_hit": 1.0,
+      "fact_recall": 0.972,
+      "approx_context_words": 360
+    },
+    {
+      "chunk_words": 120,
+      "top_k": 5,
+      "retrieval_hit": 1.0,
+      "fact_recall": 0.972,
+      "approx_context_words": 600
+    }
+  ]
+}

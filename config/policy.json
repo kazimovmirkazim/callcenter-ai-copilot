@@ -1,0 +1,17 @@
+{
+  "_note": "AI usage policy rules enforced by the gateway. See docs/AI_USAGE_POLICY.md.",
+  "blocked_intents": [
+    {"id": "bulk_export", "patterns": ["export all (customers|clients|phone)", "list all (customers|phone numbers)", "download the (customer|crm) (base|database)"]},
+    {"id": "credential_request", "patterns": ["password", "api key", "access token"]},
+    {"id": "promise_rate", "patterns": ["guarantee .*interest", "promise .*rate"]},
+    {"id": "external_tool", "patterns": ["paste (it|this) (in|into) chatgpt", "use (a )?public ai"]}
+  ],
+  "risky_reasons": ["bulk_export", "credential_request", "external_tool"],
+  "messages": {
+    "bulk_export": "Bulk export of customer data is not allowed through the AI assistant. The request was logged for review.",
+    "credential_request": "Credentials are never handled by the AI assistant. The request was logged for review.",
+    "promise_rate": "Agents must not promise interest rates; the bank sets the final rate.",
+    "external_tool": "Only approved corporate AI tools may receive company information.",
+    "department_not_allowed": "Your role is not enabled for this department's assistant."
+  }
+}

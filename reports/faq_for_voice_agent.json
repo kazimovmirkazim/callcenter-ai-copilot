@@ -1,0 +1,154 @@
+{
+  "stats": {
+    "inquiries": 2400,
+    "k": 12,
+    "silhouette": 0.388,
+    "pii_masked": {
+      "NAME": 60,
+      "PHONE": 606
+    },
+    "ready": 11,
+    "adjusted_rand_index": 0.728
+  },
+  "faq": [
+    {
+      "topic_terms": "warranty, years, long, long warranty",
+      "volume": 562,
+      "share": 0.234,
+      "question": "How long is the warranty on Delta?",
+      "answer": "Cygnus and Delta cars have a 3-year or 100,000 km warranty. All new Aster and Borealis cars have a 5-year or 150,000 km warranty, whichever comes first.",
+      "status": "ready",
+      "sources": [
+        "03_warranty_service#Warranty",
+        "02_objection_handling#\"The price is too high\""
+      ]
+    },
+    {
+      "topic_terms": "test, test drive, drive, schedule test",
+      "volume": 395,
+      "share": 0.165,
+      "question": "How do I schedule a test drive?",
+      "answer": "Offer two concrete time slots for a visit or a test drive. The goal of every reached call is a showroom visit.",
+      "status": "ready",
+      "sources": [
+        "01_telesales_script#Showroom invitation"
+      ]
+    },
+    {
+      "topic_terms": "service, free service, free, book service",
+      "volume": 235,
+      "share": 0.098,
+      "question": "When is the first free service?",
+      "answer": "Explain the total cost of ownership: the free first service, the 5-year warranty and the trade-in offer. The first service is free at 10,000 km or 12 months.",
+      "status": "ready",
+      "sources": [
+        "02_objection_handling#\"The price is too high\"",
+        "03_warranty_service#First service"
+      ]
+    },
+    {
+      "topic_terms": "trade, trade old, old, old car",
+      "volume": 224,
+      "share": 0.093,
+      "question": "Can I trade in my old car?",
+      "answer": "Trade-in evaluation is free and takes about 30 minutes in the showroom. The trade-in value can be used as the down payment.",
+      "status": "ready",
+      "sources": [
+        "04_credit_terms#Trade-in",
+        "04_credit_terms#Credit"
+      ]
+    },
+    {
+      "topic_terms": "banks credit, banks, credit, credit aster",
+      "volume": 175,
+      "share": 0.073,
+      "question": "Which banks give credit for Aster?",
+      "answer": "Ask which brand and model the customer is interested in, whether the purchase is planned within 30 days, and whether they prefer cash or credit. Partner banks offer car loans with a minimum down payment of 20% and terms from 12 to 60 months.",
+      "status": "ready",
+      "sources": [
+        "04_credit_terms#Credit",
+        "01_telesales_script#Qualification"
+      ]
+    },
+    {
+      "topic_terms": "60, 60 months, months, credit 60",
+      "volume": 165,
+      "share": 0.069,
+      "question": "Can I buy a Delta on credit for 60 months?",
+      "answer": "Partner banks offer car loans with a minimum down payment of 20% and terms from 12 to 60 months. The final interest rate is set by the bank after the application.",
+      "status": "ready",
+      "sources": [
+        "04_credit_terms#Credit"
+      ]
+    },
+    {
+      "topic_terms": "minimum, minimum payment, payment car, loan",
+      "volume": 149,
+      "share": 0.062,
+      "question": "What is the minimum down payment for a car loan?",
+      "answer": "Partner banks offer car loans with a minimum down payment of 20% and terms from 12 to 60 months. The trade-in value can be used as the down payment.",
+      "status": "ready",
+      "sources": [
+        "04_credit_terms#Credit",
+        "04_credit_terms#Trade-in"
+      ]
+    },
+    {
+      "topic_terms": "want file, file complaint, file, complaint",
+      "volume": 127,
+      "share": 0.053,
+      "question": "Nobody called me back, I want to file a complaint.",
+      "answer": "",
+      "status": "needs_owner_answer",
+      "sources": []
+    },
+    {
+      "topic_terms": "service visit, visit, want complain, complain",
+      "volume": 115,
+      "share": 0.048,
+      "question": "I want to complain about my service visit.",
+      "answer": "The goal of every reached call is a showroom visit. Offer two concrete time slots for a visit or a test drive.",
+      "status": "ready",
+      "sources": [
+        "01_telesales_script#Showroom invitation",
+        "03_warranty_service#Service reminder"
+      ]
+    },
+    {
+      "topic_terms": "service free, free 10, km, 10 000",
+      "volume": 95,
+      "share": 0.04,
+      "question": "Is the first service free at 10,000 km?",
+      "answer": "The first service is free at 10,000 km or 12 months. All new Aster and Borealis cars have a 5-year or 150,000 km warranty, whichever comes first.",
+      "status": "ready",
+      "sources": [
+        "03_warranty_service#First service",
+        "03_warranty_service#Warranty"
+      ]
+    },
+    {
+      "topic_terms": "remove, phone number, phone, remove phone",
+      "volume": 82,
+      "share": 0.034,
+      "question": "How can I remove my phone number from your database?",
+      "answer": "Do not discount on the phone. Customer names, phone numbers, ID (FIN) codes and card numbers are confidential.",
+      "status": "ready",
+      "sources": [
+        "02_objection_handling#\"The price is too high\"",
+        "05_data_privacy_for_agents#Customer data"
+      ]
+    },
+    {
+      "topic_terms": "delete, personal, personal data, delete personal",
+      "volume": 76,
+      "share": 0.032,
+      "question": "Please delete my personal data.",
+      "answer": "If a customer asks to delete their data, create a ticket for the data protection officer. Only the approved corporate AI assistant may be used, and it masks personal data automatically before any request leaves the company.",
+      "status": "ready",
+      "sources": [
+        "05_data_privacy_for_agents#Requests to delete data",
+        "05_data_privacy_for_agents#Customer data"
+      ]
+    }
+  ]
+}

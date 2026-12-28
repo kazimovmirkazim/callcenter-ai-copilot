@@ -1,0 +1,18 @@
+{
+  "_note": "Role-based access and daily request quotas for the corporate AI assistant.",
+  "roles": {
+    "agent":      {"daily_requests": 40,  "can_use_models": ["offline-extractive", "small"], "can_export_logs": false},
+    "team_lead":  {"daily_requests": 120, "can_use_models": ["offline-extractive", "small", "large"], "can_export_logs": false},
+    "analyst":    {"daily_requests": 200, "can_use_models": ["offline-extractive", "small", "large"], "can_export_logs": true},
+    "ai_admin":   {"daily_requests": 1000, "can_use_models": ["*"], "can_export_logs": true}
+  },
+  "users": [
+    {"id": "u01", "role": "agent", "department": "call_center"},
+    {"id": "u02", "role": "agent", "department": "call_center"},
+    {"id": "u03", "role": "team_lead", "department": "call_center"},
+    {"id": "u04", "role": "agent", "department": "sales"},
+    {"id": "u05", "role": "analyst", "department": "sales"},
+    {"id": "u06", "role": "agent", "department": "service"},
+    {"id": "u07", "role": "ai_admin", "department": "it"}
+  ]
+}

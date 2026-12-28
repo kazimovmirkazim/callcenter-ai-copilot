@@ -1,0 +1,4117 @@
+call_id,lead_id,agent,call_date,duration_sec,outcome
+1,1,Agent 03,2026-05-06,2,callback requested
+2,1,Agent 03,2026-05-07,0,no answer
+3,2,Agent 06,2026-11-29,43,reached
+4,3,Agent 03,2026-02-22,8,callback requested
+5,4,Agent 01,2026-10-10,6,callback requested
+6,4,Agent 01,2026-10-11,21,no answer
+7,5,Agent 04,2026-05-23,221,reached
+8,6,Agent 04,2026-07-14,206,reached
+9,7,Agent 05,2026-06-11,14,callback requested
+10,8,Agent 06,2026-10-27,110,reached
+11,9,Agent 06,2026-08-05,279,reached
+12,10,Agent 03,2026-11-25,41,reached
+13,11,Agent 03,2026-11-24,122,reached
+14,12,Agent 03,2026-06-07,80,reached
+15,13,Agent 05,2026-03-26,29,no answer
+16,13,Agent 05,2026-03-27,22,callback requested
+17,13,Agent 05,2026-03-28,199,reached
+18,14,Agent 03,2026-01-11,76,reached
+19,15,Agent 02,2026-05-23,18,callback requested
+20,16,Agent 04,2026-07-01,384,reached
+21,17,Agent 02,2026-04-08,276,reached
+22,18,Agent 01,2026-02-17,245,reached
+23,19,Agent 04,2026-05-27,21,callback requested
+24,19,Agent 04,2026-05-28,6,no answer
+25,19,Agent 04,2026-05-29,69,reached
+26,20,Agent 05,2026-03-22,344,reached
+27,21,Agent 01,2026-08-03,144,reached
+28,22,Agent 04,2026-06-11,2,no answer
+29,23,Agent 01,2026-05-06,400,reached
+30,24,Agent 02,2026-05-16,184,reached
+31,25,Agent 03,2026-01-27,41,reached
+32,26,Agent 04,2026-10-15,116,reached
+33,27,Agent 03,2026-01-21,24,busy
+34,27,Agent 03,2026-01-22,19,busy
+35,28,Agent 06,2026-06-20,5,busy
+36,28,Agent 06,2026-06-21,12,no answer
+37,28,Agent 06,2026-06-22,7,busy
+38,29,Agent 02,2026-01-13,11,busy
+39,30,Agent 03,2026-04-02,23,busy
+40,31,Agent 02,2026-05-11,315,reached
+41,32,Agent 05,2026-06-10,13,callback requested
+42,32,Agent 05,2026-06-11,9,callback requested
+43,32,Agent 05,2026-06-12,13,no answer
+44,33,Agent 01,2026-06-05,375,reached
+45,34,Agent 06,2026-11-21,21,no answer
+46,35,Agent 04,2026-11-09,139,reached
+47,36,Agent 01,2026-08-06,1,busy
+48,36,Agent 01,2026-08-07,102,reached
+49,37,Agent 04,2026-11-10,23,no answer
+50,37,Agent 04,2026-11-11,8,busy
+51,38,Agent 04,2026-02-09,316,reached
+52,39,Agent 05,2026-08-27,339,reached
+53,40,Agent 03,2026-07-19,28,callback requested
+54,40,Agent 03,2026-07-20,152,reached
+55,41,Agent 06,2026-03-26,18,busy
+56,41,Agent 06,2026-03-27,2,no answer
+57,41,Agent 06,2026-03-28,27,no answer
+58,42,Agent 03,2026-06-22,26,busy
+59,42,Agent 03,2026-06-23,49,reached
+60,43,Agent 01,2026-01-16,4,no answer
+61,43,Agent 01,2026-01-17,98,reached
+62,44,Agent 05,2026-02-28,199,reached
+63,45,Agent 02,2026-02-22,329,reached
+64,46,Agent 03,2026-01-07,28,callback requested
+65,47,Agent 06,2026-05-19,18,callback requested
+66,47,Agent 06,2026-05-20,165,reached
+67,48,Agent 06,2026-07-14,289,reached
+68,49,Agent 05,2026-04-08,22,no answer
+69,49,Agent 05,2026-04-09,15,callback requested
+70,50,Agent 03,2026-10-25,321,reached
+71,51,Agent 03,2026-03-03,287,reached
+72,52,Agent 03,2026-04-02,63,reached
+73,53,Agent 01,2026-01-07,134,reached
+74,54,Agent 06,2026-01-28,7,no answer
+75,54,Agent 06,2026-01-29,253,reached
+76,55,Agent 05,2026-08-08,3,callback requested
+77,55,Agent 05,2026-08-09,20,no answer
+78,56,Agent 01,2026-03-22,189,reached
+79,57,Agent 06,2026-10-29,116,reached
+80,58,Agent 05,2026-05-28,246,reached
+81,59,Agent 04,2026-06-15,385,reached
+82,60,Agent 02,2026-08-29,339,reached
+83,61,Agent 01,2026-03-24,245,reached
+84,62,Agent 04,2026-09-21,6,no answer
+85,62,Agent 04,2026-09-22,24,callback requested
+86,62,Agent 04,2026-09-23,24,busy
+87,63,Agent 06,2026-09-06,22,no answer
+88,63,Agent 06,2026-09-07,322,reached
+89,64,Agent 06,2026-05-30,281,reached
+90,65,Agent 01,2026-05-22,9,no answer
+91,65,Agent 01,2026-05-23,18,callback requested
+92,65,Agent 01,2026-05-24,27,busy
+93,66,Agent 05,2026-07-13,18,no answer
+94,66,Agent 05,2026-07-14,1,busy
+95,66,Agent 05,2026-07-15,22,busy
+96,67,Agent 01,2026-03-06,265,reached
+97,68,Agent 01,2026-08-29,27,no answer
+98,68,Agent 01,2026-08-30,385,reached
+99,69,Agent 01,2026-05-01,24,no answer
+100,69,Agent 01,2026-05-02,14,no answer
+101,70,Agent 03,2026-07-03,329,reached
+102,71,Agent 06,2026-05-04,170,reached
+103,72,Agent 03,2026-10-28,27,busy
+104,72,Agent 03,2026-10-29,27,busy
+105,72,Agent 03,2026-10-30,12,no answer
+106,73,Agent 06,2026-07-22,1,callback requested
+107,73,Agent 06,2026-07-23,15,callback requested
+108,74,Agent 02,2026-11-14,26,callback requested
+109,74,Agent 02,2026-11-15,89,reached
+110,75,Agent 01,2026-06-01,316,reached
+111,76,Agent 04,2026-06-01,155,reached
+112,77,Agent 05,2026-03-05,12,callback requested
+113,77,Agent 05,2026-03-06,3,busy
+114,78,Agent 05,2026-04-24,20,busy
+115,78,Agent 05,2026-04-25,1,no answer
+116,79,Agent 02,2026-07-18,13,callback requested
+117,79,Agent 02,2026-07-19,4,callback requested
+118,80,Agent 03,2026-01-17,3,busy
+119,81,Agent 01,2026-08-21,50,reached
+120,82,Agent 05,2026-04-21,0,callback requested
+121,82,Agent 05,2026-04-22,114,reached
+122,83,Agent 01,2026-07-03,66,reached
+123,84,Agent 05,2026-02-25,25,callback requested
+124,85,Agent 04,2026-07-25,267,reached
+125,86,Agent 05,2026-06-16,349,reached
+126,87,Agent 04,2026-04-27,413,reached
+127,88,Agent 01,2026-02-17,106,reached
+128,89,Agent 06,2026-08-05,335,reached
+129,90,Agent 05,2026-07-08,24,callback requested
+130,90,Agent 05,2026-07-09,21,callback requested
+131,91,Agent 02,2026-05-20,113,reached
+132,92,Agent 05,2026-04-21,199,reached
+133,93,Agent 01,2026-02-11,13,busy
+134,93,Agent 01,2026-02-12,302,reached
+135,94,Agent 01,2026-04-23,148,reached
+136,95,Agent 02,2026-03-08,25,callback requested
+137,95,Agent 02,2026-03-09,243,reached
+138,96,Agent 05,2026-08-08,12,no answer
+139,96,Agent 05,2026-08-09,206,reached
+140,97,Agent 04,2026-10-29,10,callback requested
+141,98,Agent 05,2026-04-10,7,no answer
+142,98,Agent 05,2026-04-11,171,reached
+143,99,Agent 04,2026-08-26,20,callback requested
+144,100,Agent 04,2026-11-20,77,reached
+145,101,Agent 01,2026-11-11,418,reached
+146,102,Agent 02,2026-02-01,2,callback requested
+147,102,Agent 02,2026-02-02,1,no answer
+148,103,Agent 03,2026-07-10,346,reached
+149,104,Agent 03,2026-11-05,219,reached
+150,105,Agent 03,2026-03-07,0,busy
+151,105,Agent 03,2026-03-08,132,reached
+152,106,Agent 01,2026-06-01,1,callback requested
+153,106,Agent 01,2026-06-02,4,callback requested
+154,107,Agent 05,2026-03-26,14,no answer
+155,108,Agent 04,2026-04-10,24,busy
+156,108,Agent 04,2026-04-11,235,reached
+157,109,Agent 06,2026-09-04,27,callback requested
+158,109,Agent 06,2026-09-05,82,reached
+159,110,Agent 02,2026-08-19,231,reached
+160,111,Agent 06,2026-11-29,281,reached
+161,112,Agent 01,2026-05-12,310,reached
+162,113,Agent 05,2026-08-23,0,callback requested
+163,113,Agent 05,2026-08-24,7,callback requested
+164,114,Agent 04,2026-04-06,309,reached
+165,115,Agent 04,2026-07-11,7,busy
+166,116,Agent 03,2026-11-26,363,reached
+167,117,Agent 01,2026-06-11,282,reached
+168,118,Agent 01,2026-07-08,10,busy
+169,118,Agent 01,2026-07-09,22,busy
+170,119,Agent 01,2026-08-09,80,reached
+171,120,Agent 04,2026-06-29,13,callback requested
+172,120,Agent 04,2026-06-30,69,reached
+173,121,Agent 05,2026-08-13,11,busy
+174,122,Agent 03,2026-07-10,10,busy
+175,122,Agent 03,2026-07-11,30,no answer
+176,123,Agent 01,2026-05-15,22,busy
+177,124,Agent 06,2026-08-16,11,callback requested
+178,124,Agent 06,2026-08-17,17,callback requested
+179,124,Agent 06,2026-08-18,193,reached
+180,125,Agent 02,2026-05-02,279,reached
+181,126,Agent 06,2026-09-03,4,no answer
+182,126,Agent 06,2026-09-04,2,callback requested
+183,127,Agent 05,2026-11-24,297,reached
+184,128,Agent 06,2026-04-26,6,busy
+185,128,Agent 06,2026-04-27,8,callback requested
+186,128,Agent 06,2026-04-28,195,reached
+187,129,Agent 02,2026-11-16,2,no answer
+188,129,Agent 02,2026-11-17,368,reached
+189,130,Agent 04,2026-11-18,165,reached
+190,131,Agent 04,2026-09-05,407,reached
+191,132,Agent 02,2026-08-27,65,reached
+192,133,Agent 03,2026-10-23,14,callback requested
+193,133,Agent 03,2026-10-24,197,reached
+194,134,Agent 03,2026-01-25,21,callback requested
+195,135,Agent 03,2026-07-07,327,reached
+196,136,Agent 05,2026-11-09,17,busy
+197,136,Agent 05,2026-11-10,6,no answer
+198,136,Agent 05,2026-11-11,16,busy
+199,137,Agent 05,2026-08-22,353,reached
+200,138,Agent 05,2026-09-08,209,reached
+201,139,Agent 03,2026-10-24,16,no answer
+202,139,Agent 03,2026-10-25,24,callback requested
+203,140,Agent 01,2026-04-08,393,reached
+204,141,Agent 06,2026-09-02,312,reached
+205,142,Agent 04,2026-04-09,192,reached
+206,143,Agent 06,2026-05-21,26,busy
+207,143,Agent 06,2026-05-22,114,reached
+208,144,Agent 06,2026-09-03,327,reached
+209,145,Agent 05,2026-04-26,281,reached
+210,146,Agent 04,2026-09-02,85,reached
+211,147,Agent 01,2026-07-23,28,busy
+212,147,Agent 01,2026-07-24,192,reached
+213,148,Agent 04,2026-03-10,209,reached
+214,149,Agent 05,2026-04-09,16,busy
+215,149,Agent 05,2026-04-10,245,reached
+216,150,Agent 04,2026-05-01,18,callback requested
+217,150,Agent 04,2026-05-02,374,reached
+218,151,Agent 06,2026-06-09,7,callback requested
+219,151,Agent 06,2026-06-10,108,reached
+220,152,Agent 04,2026-10-03,16,no answer
+221,152,Agent 04,2026-10-04,11,callback requested
+222,153,Agent 02,2026-10-21,3,busy
+223,154,Agent 01,2026-08-21,326,reached
+224,155,Agent 02,2026-10-24,317,reached
+225,156,Agent 06,2026-11-27,12,busy
+226,156,Agent 06,2026-11-28,378,reached
+227,157,Agent 05,2026-03-07,21,busy
+228,157,Agent 05,2026-03-08,17,busy
+229,158,Agent 06,2026-02-27,7,no answer
+230,159,Agent 06,2026-01-25,316,reached
+231,160,Agent 05,2026-06-13,9,no answer
+232,160,Agent 05,2026-06-14,16,callback requested
+233,161,Agent 06,2026-03-31,21,callback requested
+234,162,Agent 04,2026-04-05,402,reached
+235,163,Agent 02,2026-05-11,2,busy
+236,163,Agent 02,2026-05-12,137,reached
+237,164,Agent 06,2026-10-14,30,busy
+238,165,Agent 02,2026-11-06,12,busy
+239,165,Agent 02,2026-11-07,11,callback requested
+240,165,Agent 02,2026-11-08,224,reached
+241,166,Agent 02,2026-07-09,4,callback requested
+242,167,Agent 02,2026-04-11,295,reached
+243,168,Agent 06,2026-06-30,20,callback requested
+244,168,Agent 06,2026-07-01,1,callback requested
+245,169,Agent 02,2026-02-04,70,reached
+246,170,Agent 04,2026-01-07,0,busy
+247,170,Agent 04,2026-01-08,397,reached
+248,171,Agent 05,2026-05-10,247,reached
+249,172,Agent 06,2026-11-29,283,reached
+250,173,Agent 01,2026-09-28,330,reached
+251,174,Agent 01,2026-04-02,26,callback requested
+252,174,Agent 01,2026-04-03,9,no answer
+253,174,Agent 01,2026-04-04,163,reached
+254,175,Agent 06,2026-02-10,263,reached
+255,176,Agent 03,2026-01-16,232,reached
+256,177,Agent 02,2026-02-07,4,callback requested
+257,178,Agent 04,2026-07-04,269,reached
+258,179,Agent 05,2026-11-03,83,reached
+259,180,Agent 02,2026-05-18,262,reached
+260,181,Agent 05,2026-04-11,242,reached
+261,182,Agent 05,2026-03-11,10,busy
+262,182,Agent 05,2026-03-12,243,reached
+263,183,Agent 02,2026-06-16,29,no answer
+264,183,Agent 02,2026-06-17,17,callback requested
+265,184,Agent 06,2026-04-18,249,reached
+266,185,Agent 04,2026-07-13,17,busy
+267,185,Agent 04,2026-07-14,13,callback requested
+268,185,Agent 04,2026-07-15,22,busy
+269,186,Agent 06,2026-07-01,21,callback requested
+270,186,Agent 06,2026-07-02,30,busy
+271,187,Agent 05,2026-10-13,14,busy
+272,187,Agent 05,2026-10-14,22,callback requested
+273,188,Agent 01,2026-03-01,145,reached
+274,189,Agent 01,2026-06-03,371,reached
+275,190,Agent 04,2026-04-29,261,reached
+276,191,Agent 02,2026-04-16,92,reached
+277,192,Agent 06,2026-09-08,240,reached
+278,193,Agent 03,2026-11-11,162,reached
+279,194,Agent 02,2026-10-22,29,callback requested
+280,195,Agent 04,2026-11-14,26,no answer
+281,195,Agent 04,2026-11-15,16,callback requested
+282,195,Agent 04,2026-11-16,21,busy
+283,196,Agent 02,2026-05-30,274,reached
+284,197,Agent 05,2026-07-07,13,no answer
+285,197,Agent 05,2026-07-08,374,reached
+286,198,Agent 04,2026-03-02,27,busy
+287,198,Agent 04,2026-03-03,13,callback requested
+288,199,Agent 05,2026-06-29,400,reached
+289,200,Agent 04,2026-01-31,4,no answer
+290,201,Agent 03,2026-11-18,12,no answer
+291,202,Agent 04,2026-06-17,23,no answer
+292,202,Agent 04,2026-06-18,21,callback requested
+293,202,Agent 04,2026-06-19,25,no answer
+294,203,Agent 03,2026-05-26,25,busy
+295,203,Agent 03,2026-05-27,389,reached
+296,204,Agent 02,2026-08-14,29,callback requested
+297,204,Agent 02,2026-08-15,372,reached
+298,205,Agent 06,2026-03-26,13,no answer
+299,205,Agent 06,2026-03-27,3,callback requested
+300,206,Agent 06,2026-08-16,22,busy
+301,206,Agent 06,2026-08-17,76,reached
+302,207,Agent 02,2026-11-25,372,reached
+303,208,Agent 02,2026-02-14,11,busy
+304,208,Agent 02,2026-02-15,25,busy
+305,209,Agent 05,2026-11-08,6,busy
+306,210,Agent 01,2026-05-03,344,reached
+307,211,Agent 04,2026-07-07,77,reached
+308,212,Agent 03,2026-11-18,367,reached
+309,213,Agent 02,2026-03-21,21,callback requested
+310,214,Agent 01,2026-05-06,68,reached
+311,215,Agent 03,2026-09-25,177,reached
+312,216,Agent 01,2026-05-15,224,reached
+313,217,Agent 06,2026-03-01,46,reached
+314,218,Agent 01,2026-10-11,408,reached
+315,219,Agent 02,2026-09-22,184,reached
+316,220,Agent 03,2026-10-16,15,callback requested
+317,220,Agent 03,2026-10-17,23,no answer
+318,221,Agent 02,2026-10-05,0,busy
+319,221,Agent 02,2026-10-06,27,busy
+320,222,Agent 01,2026-03-14,306,reached
+321,223,Agent 04,2026-02-08,106,reached
+322,224,Agent 01,2026-04-14,270,reached
+323,225,Agent 03,2026-08-26,26,busy
+324,226,Agent 03,2026-07-22,129,reached
+325,227,Agent 02,2026-03-04,6,no answer
+326,227,Agent 02,2026-03-05,21,busy
+327,228,Agent 01,2026-04-12,209,reached
+328,229,Agent 01,2026-07-15,8,busy
+329,230,Agent 03,2026-09-13,236,reached
+330,231,Agent 06,2026-07-03,329,reached
+331,232,Agent 03,2026-01-30,159,reached
+332,233,Agent 06,2026-01-29,29,busy
+333,233,Agent 06,2026-01-30,5,no answer
+334,234,Agent 06,2026-06-30,17,busy
+335,235,Agent 02,2026-01-11,25,no answer
+336,236,Agent 06,2026-03-14,22,busy
+337,236,Agent 06,2026-03-15,18,busy
+338,236,Agent 06,2026-03-16,194,reached
+339,237,Agent 02,2026-10-15,129,reached
+340,238,Agent 04,2026-10-18,7,callback requested
+341,238,Agent 04,2026-10-19,29,no answer
+342,239,Agent 02,2026-11-22,14,busy
+343,239,Agent 02,2026-11-23,147,reached
+344,240,Agent 02,2026-07-31,285,reached
+345,241,Agent 01,2026-05-31,215,reached
+346,242,Agent 04,2026-01-16,120,reached
+347,243,Agent 03,2026-05-25,321,reached
+348,244,Agent 06,2026-11-17,127,reached
+349,245,Agent 06,2026-05-16,235,reached
+350,246,Agent 03,2026-10-16,21,no answer
+351,246,Agent 03,2026-10-17,317,reached
+352,247,Agent 04,2026-10-02,12,no answer
+353,247,Agent 04,2026-10-03,1,callback requested
+354,247,Agent 04,2026-10-04,25,callback requested
+355,248,Agent 02,2026-03-27,389,reached
+356,249,Agent 01,2026-02-14,181,reached
+357,250,Agent 04,2026-03-18,29,no answer
+358,250,Agent 04,2026-03-19,91,reached
+359,251,Agent 05,2026-08-31,351,reached
+360,252,Agent 04,2026-05-18,199,reached
+361,253,Agent 03,2026-05-18,148,reached
+362,254,Agent 05,2026-03-23,28,callback requested
+363,254,Agent 05,2026-03-24,6,no answer
+364,255,Agent 06,2026-04-12,29,callback requested
+365,255,Agent 06,2026-04-13,55,reached
+366,256,Agent 05,2026-06-29,392,reached
+367,257,Agent 06,2026-04-16,389,reached
+368,258,Agent 03,2026-11-26,8,busy
+369,258,Agent 03,2026-11-27,194,reached
+370,259,Agent 03,2026-10-15,286,reached
+371,260,Agent 03,2026-04-07,12,callback requested
+372,260,Agent 03,2026-04-08,4,callback requested
+373,261,Agent 04,2026-01-19,23,busy
+374,261,Agent 04,2026-01-20,17,callback requested
+375,261,Agent 04,2026-01-21,29,busy
+376,262,Agent 02,2026-05-31,326,reached
+377,263,Agent 06,2026-06-07,277,reached
+378,264,Agent 04,2026-04-10,13,busy
+379,264,Agent 04,2026-04-11,117,reached
+380,265,Agent 01,2026-09-07,0,no answer
+381,265,Agent 01,2026-09-08,24,no answer
+382,265,Agent 01,2026-09-09,24,callback requested
+383,266,Agent 04,2026-08-08,414,reached
+384,267,Agent 06,2026-05-08,12,no answer
+385,267,Agent 06,2026-05-09,5,busy
+386,267,Agent 06,2026-05-10,63,reached
+387,268,Agent 02,2026-06-25,246,reached
+388,269,Agent 06,2026-11-30,19,callback requested
+389,269,Agent 06,2026-12-01,64,reached
+390,270,Agent 05,2026-05-10,0,callback requested
+391,271,Agent 05,2026-03-12,184,reached
+392,272,Agent 03,2026-07-29,146,reached
+393,273,Agent 01,2026-10-21,23,no answer
+394,273,Agent 01,2026-10-22,20,busy
+395,273,Agent 01,2026-10-23,191,reached
+396,274,Agent 06,2026-03-01,371,reached
+397,275,Agent 01,2026-07-25,284,reached
+398,276,Agent 02,2026-02-23,264,reached
+399,277,Agent 02,2026-09-05,8,no answer
+400,277,Agent 02,2026-09-06,22,no answer
+401,277,Agent 02,2026-09-07,24,callback requested
+402,278,Agent 03,2026-09-23,378,reached
+403,279,Agent 05,2026-11-10,280,reached
+404,280,Agent 01,2026-09-17,160,reached
+405,281,Agent 04,2026-01-10,40,reached
+406,282,Agent 06,2026-08-22,10,busy
+407,282,Agent 06,2026-08-23,19,callback requested
+408,283,Agent 06,2026-04-24,189,reached
+409,284,Agent 06,2026-07-29,241,reached
+410,285,Agent 06,2026-10-29,298,reached
+411,286,Agent 04,2026-09-18,3,no answer
+412,286,Agent 04,2026-09-19,347,reached
+413,287,Agent 02,2026-05-21,4,no answer
+414,287,Agent 02,2026-05-22,28,callback requested
+415,287,Agent 02,2026-05-23,26,busy
+416,288,Agent 06,2026-05-29,131,reached
+417,289,Agent 06,2026-08-02,16,no answer
+418,289,Agent 06,2026-08-03,235,reached
+419,290,Agent 01,2026-06-01,92,reached
+420,291,Agent 06,2026-05-28,10,callback requested
+421,292,Agent 04,2026-04-26,411,reached
+422,293,Agent 06,2026-09-21,175,reached
+423,294,Agent 02,2026-06-15,9,callback requested
+424,294,Agent 02,2026-06-16,333,reached
+425,295,Agent 01,2026-09-16,218,reached
+426,296,Agent 05,2026-09-01,7,busy
+427,297,Agent 01,2026-07-17,304,reached
+428,298,Agent 06,2026-04-09,315,reached
+429,299,Agent 04,2026-02-23,24,callback requested
+430,299,Agent 04,2026-02-24,76,reached
+431,300,Agent 02,2026-05-09,172,reached
+432,301,Agent 01,2026-10-01,339,reached
+433,302,Agent 01,2026-05-25,282,reached
+434,303,Agent 06,2026-11-28,1,no answer
+435,303,Agent 06,2026-11-29,345,reached
+436,304,Agent 03,2026-04-19,134,reached
+437,305,Agent 05,2026-08-25,90,reached
+438,306,Agent 01,2026-05-26,10,busy
+439,306,Agent 01,2026-05-27,22,busy
+440,306,Agent 01,2026-05-28,18,callback requested
+441,307,Agent 02,2026-11-25,415,reached
+442,308,Agent 01,2026-03-31,28,no answer
+443,308,Agent 01,2026-04-01,23,busy
+444,309,Agent 05,2026-10-24,173,reached
+445,310,Agent 05,2026-05-29,226,reached
+446,311,Agent 02,2026-04-02,23,callback requested
+447,311,Agent 02,2026-04-03,1,busy
+448,312,Agent 01,2026-04-16,1,no answer
+449,313,Agent 03,2026-10-24,227,reached
+450,314,Agent 04,2026-06-30,16,no answer
+451,314,Agent 04,2026-07-01,5,busy
+452,315,Agent 02,2026-07-05,25,busy
+453,315,Agent 02,2026-07-06,98,reached
+454,316,Agent 01,2026-05-05,362,reached
+455,317,Agent 04,2026-11-03,378,reached
+456,318,Agent 02,2026-04-23,133,reached
+457,319,Agent 05,2026-02-05,143,reached
+458,320,Agent 05,2026-11-04,286,reached
+459,321,Agent 03,2026-01-23,235,reached
+460,322,Agent 01,2026-05-26,403,reached
+461,323,Agent 02,2026-06-11,339,reached
+462,324,Agent 04,2026-04-15,17,busy
+463,324,Agent 04,2026-04-16,169,reached
+464,325,Agent 06,2026-04-28,300,reached
+465,326,Agent 04,2026-11-22,347,reached
+466,327,Agent 04,2026-11-11,20,no answer
+467,327,Agent 04,2026-11-12,45,reached
+468,328,Agent 06,2026-04-29,0,callback requested
+469,328,Agent 06,2026-04-30,8,no answer
+470,329,Agent 01,2026-02-05,11,callback requested
+471,330,Agent 04,2026-10-22,326,reached
+472,331,Agent 06,2026-08-15,213,reached
+473,332,Agent 03,2026-02-04,399,reached
+474,333,Agent 03,2026-05-08,2,busy
+475,334,Agent 03,2026-04-04,163,reached
+476,335,Agent 01,2026-03-03,24,no answer
+477,335,Agent 01,2026-03-04,27,no answer
+478,335,Agent 01,2026-03-05,10,callback requested
+479,336,Agent 05,2026-05-24,309,reached
+480,337,Agent 02,2026-08-23,44,reached
+481,338,Agent 05,2026-05-15,227,reached
+482,339,Agent 02,2026-10-20,8,callback requested
+483,339,Agent 02,2026-10-21,13,callback requested
+484,340,Agent 04,2026-09-13,9,busy
+485,341,Agent 01,2026-04-21,211,reached
+486,342,Agent 03,2026-11-07,24,no answer
+487,342,Agent 03,2026-11-08,206,reached
+488,343,Agent 06,2026-03-16,19,callback requested
+489,343,Agent 06,2026-03-17,2,no answer
+490,344,Agent 03,2026-11-06,23,busy
+491,344,Agent 03,2026-11-07,13,busy
+492,344,Agent 03,2026-11-08,51,reached
+493,345,Agent 01,2026-02-02,308,reached
+494,346,Agent 04,2026-06-08,4,no answer
+495,346,Agent 04,2026-06-09,127,reached
+496,347,Agent 02,2026-10-04,28,callback requested
+497,347,Agent 02,2026-10-05,20,callback requested
+498,348,Agent 04,2026-06-07,40,reached
+499,349,Agent 04,2026-09-02,7,callback requested
+500,349,Agent 04,2026-09-03,11,callback requested
+501,350,Agent 06,2026-11-27,360,reached
+502,351,Agent 03,2026-07-31,366,reached
+503,352,Agent 02,2026-01-26,177,reached
+504,353,Agent 04,2026-06-09,209,reached
+505,354,Agent 02,2026-05-09,167,reached
+506,355,Agent 05,2026-04-17,5,busy
+507,355,Agent 05,2026-04-18,23,no answer
+508,356,Agent 03,2026-01-27,47,reached
+509,357,Agent 06,2026-09-01,120,reached
+510,358,Agent 06,2026-10-02,325,reached
+511,359,Agent 02,2026-05-09,22,callback requested
+512,359,Agent 02,2026-05-10,330,reached
+513,360,Agent 04,2026-06-01,366,reached
+514,361,Agent 06,2026-02-02,322,reached
+515,362,Agent 01,2026-03-08,90,reached
+516,363,Agent 01,2026-07-07,146,reached
+517,364,Agent 04,2026-07-08,76,reached
+518,365,Agent 04,2026-04-08,17,no answer
+519,365,Agent 04,2026-04-09,23,busy
+520,366,Agent 06,2026-08-07,10,callback requested
+521,366,Agent 06,2026-08-08,19,callback requested
+522,367,Agent 03,2026-07-31,319,reached
+523,368,Agent 01,2026-05-26,0,busy
+524,369,Agent 06,2026-05-22,3,no answer
+525,369,Agent 06,2026-05-23,222,reached
+526,370,Agent 04,2026-10-19,287,reached
+527,371,Agent 05,2026-07-15,13,busy
+528,371,Agent 05,2026-07-16,27,no answer
+529,371,Agent 05,2026-07-17,20,callback requested
+530,372,Agent 01,2026-06-13,153,reached
+531,373,Agent 03,2026-07-21,65,reached
+532,374,Agent 02,2026-09-04,17,no answer
+533,375,Agent 04,2026-06-15,227,reached
+534,376,Agent 03,2026-11-12,159,reached
+535,377,Agent 03,2026-01-08,281,reached
+536,378,Agent 04,2026-11-15,338,reached
+537,379,Agent 06,2026-11-13,12,no answer
+538,380,Agent 06,2026-07-17,15,busy
+539,381,Agent 05,2026-01-12,12,busy
+540,381,Agent 05,2026-01-13,11,no answer
+541,381,Agent 05,2026-01-14,20,busy
+542,382,Agent 04,2026-01-16,241,reached
+543,383,Agent 06,2026-04-27,29,busy
+544,383,Agent 06,2026-04-28,17,busy
+545,384,Agent 02,2026-03-12,13,no answer
+546,384,Agent 02,2026-03-13,20,no answer
+547,385,Agent 01,2026-04-05,30,busy
+548,385,Agent 01,2026-04-06,266,reached
+549,386,Agent 05,2026-11-12,158,reached
+550,387,Agent 06,2026-11-29,5,no answer
+551,387,Agent 06,2026-11-30,56,reached
+552,388,Agent 02,2026-02-03,27,busy
+553,388,Agent 02,2026-02-04,13,no answer
+554,388,Agent 02,2026-02-05,61,reached
+555,389,Agent 05,2026-10-02,3,callback requested
+556,389,Agent 05,2026-10-03,28,no answer
+557,389,Agent 05,2026-10-04,17,callback requested
+558,390,Agent 01,2026-04-08,186,reached
+559,391,Agent 04,2026-11-27,339,reached
+560,392,Agent 04,2026-10-30,372,reached
+561,393,Agent 03,2026-02-13,19,callback requested
+562,394,Agent 03,2026-10-17,404,reached
+563,395,Agent 02,2026-01-02,295,reached
+564,396,Agent 04,2026-07-29,320,reached
+565,397,Agent 02,2026-01-17,3,no answer
+566,398,Agent 06,2026-11-01,336,reached
+567,399,Agent 01,2026-08-07,395,reached
+568,400,Agent 01,2026-02-25,15,no answer
+569,400,Agent 01,2026-02-26,29,callback requested
+570,400,Agent 01,2026-02-27,9,callback requested
+571,401,Agent 03,2026-03-08,15,busy
+572,402,Agent 01,2026-08-27,13,busy
+573,402,Agent 01,2026-08-28,219,reached
+574,403,Agent 01,2026-06-07,98,reached
+575,404,Agent 02,2026-06-19,58,reached
+576,405,Agent 03,2026-08-25,329,reached
+577,406,Agent 03,2026-02-03,232,reached
+578,407,Agent 03,2026-06-11,161,reached
+579,408,Agent 01,2026-04-14,296,reached
+580,409,Agent 01,2026-09-22,27,callback requested
+581,409,Agent 01,2026-09-23,9,no answer
+582,410,Agent 01,2026-09-24,147,reached
+583,411,Agent 01,2026-05-20,358,reached
+584,412,Agent 06,2026-05-26,213,reached
+585,413,Agent 04,2026-01-28,343,reached
+586,414,Agent 06,2026-10-01,397,reached
+587,415,Agent 02,2026-04-25,133,reached
+588,416,Agent 03,2026-09-03,334,reached
+589,417,Agent 04,2026-07-25,121,reached
+590,418,Agent 04,2026-10-18,382,reached
+591,419,Agent 01,2026-08-16,95,reached
+592,420,Agent 01,2026-04-22,24,no answer
+593,420,Agent 01,2026-04-23,116,reached
+594,421,Agent 03,2026-06-03,22,busy
+595,422,Agent 02,2026-05-31,22,no answer
+596,422,Agent 02,2026-06-01,3,busy
+597,422,Agent 02,2026-06-02,7,no answer
+598,423,Agent 04,2026-07-15,111,reached
+599,424,Agent 02,2026-01-06,289,reached
+600,425,Agent 06,2026-11-06,322,reached
+601,426,Agent 04,2026-05-02,227,reached
+602,427,Agent 01,2026-03-14,352,reached
+603,428,Agent 01,2026-06-25,280,reached
+604,429,Agent 05,2026-06-05,126,reached
+605,430,Agent 05,2026-02-09,171,reached
+606,431,Agent 03,2026-05-01,2,busy
+607,431,Agent 03,2026-05-02,29,callback requested
+608,432,Agent 06,2026-03-27,368,reached
+609,433,Agent 05,2026-04-30,16,no answer
+610,433,Agent 05,2026-05-01,9,no answer
+611,434,Agent 01,2026-02-19,352,reached
+612,435,Agent 05,2026-07-20,24,callback requested
+613,435,Agent 05,2026-07-21,212,reached
+614,436,Agent 01,2026-07-30,152,reached
+615,437,Agent 05,2026-04-22,27,no answer
+616,438,Agent 02,2026-02-26,78,reached
+617,439,Agent 03,2026-05-12,238,reached
+618,440,Agent 05,2026-07-21,260,reached
+619,441,Agent 06,2026-05-09,367,reached
+620,442,Agent 01,2026-09-21,17,no answer
+621,443,Agent 05,2026-10-02,30,callback requested
+622,443,Agent 05,2026-10-03,17,busy
+623,444,Agent 01,2026-07-16,22,callback requested
+624,444,Agent 01,2026-07-17,83,reached
+625,445,Agent 05,2026-05-03,197,reached
+626,446,Agent 01,2026-07-27,30,busy
+627,446,Agent 01,2026-07-28,4,callback requested
+628,447,Agent 01,2026-08-30,47,reached
+629,448,Agent 01,2026-02-28,143,reached
+630,449,Agent 02,2026-01-24,112,reached
+631,450,Agent 05,2026-01-21,24,busy
+632,450,Agent 05,2026-01-22,289,reached
+633,451,Agent 04,2026-03-06,7,busy
+634,451,Agent 04,2026-03-07,22,callback requested
+635,452,Agent 03,2026-06-28,311,reached
+636,453,Agent 06,2026-04-17,27,callback requested
+637,454,Agent 06,2026-07-06,272,reached
+638,455,Agent 02,2026-08-16,386,reached
+639,456,Agent 04,2026-04-13,67,reached
+640,457,Agent 04,2026-04-10,394,reached
+641,458,Agent 03,2026-04-23,28,callback requested
+642,459,Agent 04,2026-04-21,413,reached
+643,460,Agent 05,2026-03-18,280,reached
+644,461,Agent 06,2026-02-20,46,reached
+645,462,Agent 01,2026-01-09,332,reached
+646,463,Agent 03,2026-11-17,12,no answer
+647,463,Agent 03,2026-11-18,16,busy
+648,464,Agent 05,2026-04-17,16,no answer
+649,464,Agent 05,2026-04-18,11,callback requested
+650,464,Agent 05,2026-04-19,12,no answer
+651,465,Agent 05,2026-02-04,211,reached
+652,466,Agent 06,2026-04-26,8,busy
+653,466,Agent 06,2026-04-27,230,reached
+654,467,Agent 05,2026-05-30,25,callback requested
+655,468,Agent 03,2026-02-09,294,reached
+656,469,Agent 03,2026-08-04,72,reached
+657,470,Agent 03,2026-09-06,14,busy
+658,470,Agent 03,2026-09-07,107,reached
+659,471,Agent 01,2026-03-17,122,reached
+660,472,Agent 02,2026-05-02,8,busy
+661,472,Agent 02,2026-05-03,17,no answer
+662,472,Agent 02,2026-05-04,10,callback requested
+663,473,Agent 03,2026-03-04,29,busy
+664,473,Agent 03,2026-03-05,23,no answer
+665,473,Agent 03,2026-03-06,10,callback requested
+666,474,Agent 06,2026-08-15,60,reached
+667,475,Agent 01,2026-06-17,25,no answer
+668,475,Agent 01,2026-06-18,6,busy
+669,476,Agent 05,2026-07-21,68,reached
+670,477,Agent 03,2026-06-26,6,no answer
+671,477,Agent 03,2026-06-27,23,busy
+672,477,Agent 03,2026-06-28,9,busy
+673,478,Agent 01,2026-03-15,2,busy
+674,479,Agent 03,2026-08-01,110,reached
+675,480,Agent 05,2026-06-05,41,reached
+676,481,Agent 04,2026-11-27,74,reached
+677,482,Agent 06,2026-09-01,172,reached
+678,483,Agent 03,2026-08-03,79,reached
+679,484,Agent 03,2026-06-04,18,callback requested
+680,484,Agent 03,2026-06-05,113,reached
+681,485,Agent 01,2026-04-22,326,reached
+682,486,Agent 04,2026-02-09,22,busy
+683,486,Agent 04,2026-02-10,28,busy
+684,486,Agent 04,2026-02-11,24,callback requested
+685,487,Agent 02,2026-03-14,80,reached
+686,488,Agent 01,2026-01-17,169,reached
+687,489,Agent 02,2026-04-05,182,reached
+688,490,Agent 05,2026-10-19,6,callback requested
+689,490,Agent 05,2026-10-20,5,busy
+690,491,Agent 04,2026-07-07,26,no answer
+691,492,Agent 03,2026-03-05,224,reached
+692,493,Agent 03,2026-08-22,7,busy
+693,494,Agent 04,2026-07-08,12,no answer
+694,494,Agent 04,2026-07-09,21,callback requested
+695,494,Agent 04,2026-07-10,113,reached
+696,495,Agent 02,2026-11-01,295,reached
+697,496,Agent 06,2026-11-05,272,reached
+698,497,Agent 01,2026-09-13,118,reached
+699,498,Agent 06,2026-09-12,316,reached
+700,499,Agent 04,2026-08-24,28,busy
+701,500,Agent 01,2026-10-19,15,busy
+702,500,Agent 01,2026-10-20,16,no answer
+703,501,Agent 06,2026-06-30,105,reached
+704,502,Agent 04,2026-02-19,21,no answer
+705,502,Agent 04,2026-02-20,160,reached
+706,503,Agent 02,2026-01-11,256,reached
+707,504,Agent 03,2026-07-13,290,reached
+708,505,Agent 03,2026-08-12,26,no answer
+709,505,Agent 03,2026-08-13,9,no answer
+710,506,Agent 06,2026-02-17,330,reached
+711,507,Agent 03,2026-09-16,252,reached
+712,508,Agent 01,2026-11-18,420,reached
+713,509,Agent 05,2026-11-17,163,reached
+714,510,Agent 06,2026-04-15,21,busy
+715,510,Agent 06,2026-04-16,7,busy
+716,511,Agent 04,2026-09-06,5,no answer
+717,512,Agent 05,2026-04-01,82,reached
+718,513,Agent 04,2026-03-13,16,no answer
+719,513,Agent 04,2026-03-14,30,callback requested
+720,514,Agent 03,2026-06-18,29,no answer
+721,515,Agent 04,2026-07-29,398,reached
+722,516,Agent 02,2026-07-05,370,reached
+723,517,Agent 02,2026-05-10,28,busy
+724,518,Agent 04,2026-05-11,6,busy
+725,518,Agent 04,2026-05-12,29,no answer
+726,518,Agent 04,2026-05-13,28,busy
+727,519,Agent 04,2026-07-31,26,no answer
+728,520,Agent 06,2026-10-08,20,callback requested
+729,520,Agent 06,2026-10-09,267,reached
+730,521,Agent 01,2026-02-26,372,reached
+731,522,Agent 02,2026-05-14,6,busy
+732,522,Agent 02,2026-05-15,228,reached
+733,523,Agent 06,2026-11-10,399,reached
+734,524,Agent 03,2026-03-29,272,reached
+735,525,Agent 03,2026-05-28,6,callback requested
+736,526,Agent 02,2026-01-15,167,reached
+737,527,Agent 06,2026-07-23,345,reached
+738,528,Agent 05,2026-11-03,12,busy
+739,529,Agent 05,2026-09-10,311,reached
+740,530,Agent 03,2026-07-04,175,reached
+741,531,Agent 06,2026-11-22,133,reached
+742,532,Agent 06,2026-10-15,3,no answer
+743,533,Agent 05,2026-05-20,16,no answer
+744,533,Agent 05,2026-05-21,13,no answer
+745,534,Agent 03,2026-03-04,4,busy
+746,534,Agent 03,2026-03-05,275,reached
+747,535,Agent 01,2026-11-15,4,callback requested
+748,535,Agent 01,2026-11-16,64,reached
+749,536,Agent 01,2026-07-24,2,busy
+750,537,Agent 06,2026-03-20,198,reached
+751,538,Agent 02,2026-09-08,256,reached
+752,539,Agent 05,2026-06-24,119,reached
+753,540,Agent 01,2026-09-02,26,busy
+754,540,Agent 01,2026-09-03,258,reached
+755,541,Agent 04,2026-10-19,297,reached
+756,542,Agent 06,2026-06-02,19,busy
+757,542,Agent 06,2026-06-03,30,busy
+758,543,Agent 06,2026-02-24,46,reached
+759,544,Agent 05,2026-07-04,137,reached
+760,545,Agent 04,2026-11-17,115,reached
+761,546,Agent 04,2026-08-30,331,reached
+762,547,Agent 04,2026-08-01,1,busy
+763,547,Agent 04,2026-08-02,288,reached
+764,548,Agent 04,2026-10-23,253,reached
+765,549,Agent 01,2026-03-24,158,reached
+766,550,Agent 04,2026-03-09,20,callback requested
+767,550,Agent 04,2026-03-10,25,busy
+768,551,Agent 04,2026-03-08,252,reached
+769,552,Agent 03,2026-05-14,297,reached
+770,553,Agent 03,2026-06-24,27,no answer
+771,553,Agent 03,2026-06-25,19,callback requested
+772,554,Agent 01,2026-02-24,1,callback requested
+773,554,Agent 01,2026-02-25,20,no answer
+774,555,Agent 05,2026-09-13,110,reached
+775,556,Agent 03,2026-09-16,11,busy
+776,557,Agent 04,2026-07-31,11,callback requested
+777,557,Agent 04,2026-08-01,4,busy
+778,557,Agent 04,2026-08-02,25,callback requested
+779,558,Agent 02,2026-08-11,4,callback requested
+780,558,Agent 02,2026-08-12,20,no answer
+781,559,Agent 03,2026-06-10,29,callback requested
+782,559,Agent 03,2026-06-11,246,reached
+783,560,Agent 06,2026-07-27,239,reached
+784,561,Agent 03,2026-09-24,316,reached
+785,562,Agent 01,2026-07-10,373,reached
+786,563,Agent 06,2026-10-25,27,callback requested
+787,563,Agent 06,2026-10-26,9,busy
+788,563,Agent 06,2026-10-27,406,reached
+789,564,Agent 05,2026-10-26,257,reached
+790,565,Agent 04,2026-02-09,305,reached
+791,566,Agent 04,2026-08-02,274,reached
+792,567,Agent 02,2026-10-14,11,no answer
+793,567,Agent 02,2026-10-15,16,no answer
+794,568,Agent 04,2026-01-15,196,reached
+795,569,Agent 01,2026-08-02,212,reached
+796,570,Agent 04,2026-08-19,21,callback requested
+797,570,Agent 04,2026-08-20,7,busy
+798,570,Agent 04,2026-08-21,17,busy
+799,571,Agent 06,2026-01-13,20,callback requested
+800,571,Agent 06,2026-01-14,326,reached
+801,572,Agent 05,2026-01-10,8,no answer
+802,572,Agent 05,2026-01-11,26,no answer
+803,572,Agent 05,2026-01-12,14,callback requested
+804,573,Agent 01,2026-06-24,12,busy
+805,574,Agent 02,2026-05-11,126,reached
+806,575,Agent 04,2026-06-15,6,no answer
+807,575,Agent 04,2026-06-16,345,reached
+808,576,Agent 03,2026-08-26,364,reached
+809,577,Agent 06,2026-03-06,365,reached
+810,578,Agent 04,2026-10-12,357,reached
+811,579,Agent 06,2026-07-14,1,busy
+812,580,Agent 06,2026-03-04,261,reached
+813,581,Agent 04,2026-05-20,30,busy
+814,581,Agent 04,2026-05-21,29,no answer
+815,581,Agent 04,2026-05-22,29,callback requested
+816,582,Agent 04,2026-10-12,372,reached
+817,583,Agent 04,2026-11-04,396,reached
+818,584,Agent 01,2026-05-24,195,reached
+819,585,Agent 06,2026-11-07,3,busy
+820,586,Agent 06,2026-10-17,73,reached
+821,587,Agent 06,2026-09-30,30,no answer
+822,587,Agent 06,2026-10-01,384,reached
+823,588,Agent 04,2026-09-11,1,no answer
+824,588,Agent 04,2026-09-12,255,reached
+825,589,Agent 01,2026-04-26,208,reached
+826,590,Agent 06,2026-06-21,214,reached
+827,591,Agent 01,2026-11-17,12,no answer
+828,592,Agent 01,2026-06-04,68,reached
+829,593,Agent 05,2026-11-16,19,callback requested
+830,594,Agent 03,2026-10-28,74,reached
+831,595,Agent 04,2026-11-14,4,no answer
+832,596,Agent 03,2026-10-26,215,reached
+833,597,Agent 05,2026-01-28,143,reached
+834,598,Agent 05,2026-06-19,10,busy
+835,598,Agent 05,2026-06-20,272,reached
+836,599,Agent 04,2026-11-16,209,reached
+837,600,Agent 01,2026-02-07,265,reached
+838,601,Agent 03,2026-03-31,130,reached
+839,602,Agent 01,2026-06-23,230,reached
+840,603,Agent 02,2026-04-08,346,reached
+841,604,Agent 02,2026-06-17,104,reached
+842,605,Agent 05,2026-02-03,11,callback requested
+843,606,Agent 06,2026-09-05,338,reached
+844,607,Agent 03,2026-08-06,17,busy
+845,608,Agent 05,2026-01-22,13,busy
+846,608,Agent 05,2026-01-23,10,busy
+847,609,Agent 01,2026-07-03,2,callback requested
+848,609,Agent 01,2026-07-04,3,no answer
+849,610,Agent 06,2026-06-18,6,busy
+850,610,Agent 06,2026-06-19,27,no answer
+851,611,Agent 04,2026-07-27,116,reached
+852,612,Agent 05,2026-08-28,136,reached
+853,613,Agent 02,2026-10-23,377,reached
+854,614,Agent 06,2026-10-03,29,no answer
+855,614,Agent 06,2026-10-04,209,reached
+856,615,Agent 04,2026-02-02,331,reached
+857,616,Agent 06,2026-11-05,237,reached
+858,617,Agent 03,2026-07-30,254,reached
+859,618,Agent 06,2026-09-01,143,reached
+860,619,Agent 04,2026-11-06,291,reached
+861,620,Agent 03,2026-07-20,356,reached
+862,621,Agent 06,2026-01-23,189,reached
+863,622,Agent 01,2026-07-08,14,busy
+864,623,Agent 06,2026-08-25,1,busy
+865,623,Agent 06,2026-08-26,98,reached
+866,624,Agent 05,2026-05-05,122,reached
+867,625,Agent 04,2026-03-28,14,no answer
+868,625,Agent 04,2026-03-29,150,reached
+869,626,Agent 05,2026-11-25,0,callback requested
+870,626,Agent 05,2026-11-26,233,reached
+871,627,Agent 01,2026-06-22,89,reached
+872,628,Agent 03,2026-06-15,317,reached
+873,629,Agent 01,2026-07-25,73,reached
+874,630,Agent 04,2026-06-04,314,reached
+875,631,Agent 06,2026-07-18,392,reached
+876,632,Agent 04,2026-09-19,0,no answer
+877,632,Agent 04,2026-09-20,9,no answer
+878,633,Agent 03,2026-09-13,59,reached
+879,634,Agent 01,2026-09-24,27,no answer
+880,634,Agent 01,2026-09-25,7,busy
+881,635,Agent 06,2026-04-24,362,reached
+882,636,Agent 02,2026-02-16,144,reached
+883,637,Agent 02,2026-06-05,179,reached
+884,638,Agent 04,2026-09-16,286,reached
+885,639,Agent 02,2026-05-12,327,reached
+886,640,Agent 01,2026-01-07,30,busy
+887,640,Agent 01,2026-01-08,420,reached
+888,641,Agent 01,2026-07-17,170,reached
+889,642,Agent 06,2026-07-17,225,reached
+890,643,Agent 06,2026-03-17,0,no answer
+891,643,Agent 06,2026-03-18,87,reached
+892,644,Agent 04,2026-03-26,21,callback requested
+893,644,Agent 04,2026-03-27,9,callback requested
+894,645,Agent 03,2026-03-15,397,reached
+895,646,Agent 04,2026-05-28,108,reached
+896,647,Agent 02,2026-04-09,27,no answer
+897,648,Agent 03,2026-01-16,0,no answer
+898,649,Agent 01,2026-04-19,176,reached
+899,650,Agent 03,2026-06-11,11,no answer
+900,650,Agent 03,2026-06-12,0,no answer
+901,651,Agent 05,2026-05-24,16,busy
+902,652,Agent 03,2026-01-09,14,callback requested
+903,652,Agent 03,2026-01-10,288,reached
+904,653,Agent 01,2026-07-17,306,reached
+905,654,Agent 06,2026-10-08,21,busy
+906,654,Agent 06,2026-10-09,6,no answer
+907,654,Agent 06,2026-10-10,377,reached
+908,655,Agent 04,2026-05-24,383,reached
+909,656,Agent 02,2026-10-22,23,callback requested
+910,656,Agent 02,2026-10-23,20,busy
+911,657,Agent 01,2026-02-15,99,reached
+912,658,Agent 05,2026-10-02,25,busy
+913,658,Agent 05,2026-10-03,16,no answer
+914,658,Agent 05,2026-10-04,7,callback requested
+915,659,Agent 03,2026-04-23,114,reached
+916,660,Agent 03,2026-10-21,30,callback requested
+917,660,Agent 03,2026-10-22,210,reached
+918,661,Agent 03,2026-03-23,282,reached
+919,662,Agent 02,2026-10-08,337,reached
+920,663,Agent 04,2026-09-05,140,reached
+921,664,Agent 02,2026-07-12,11,no answer
+922,664,Agent 02,2026-07-13,30,no answer
+923,665,Agent 02,2026-11-18,290,reached
+924,666,Agent 06,2026-02-15,267,reached
+925,667,Agent 05,2026-04-26,22,busy
+926,667,Agent 05,2026-04-27,5,callback requested
+927,668,Agent 01,2026-06-16,12,no answer
+928,668,Agent 01,2026-06-17,12,no answer
+929,668,Agent 01,2026-06-18,25,callback requested
+930,669,Agent 06,2026-03-05,346,reached
+931,670,Agent 02,2026-03-24,83,reached
+932,671,Agent 06,2026-01-01,21,busy
+933,672,Agent 03,2026-11-07,62,reached
+934,673,Agent 02,2026-10-30,78,reached
+935,674,Agent 03,2026-08-06,20,busy
+936,675,Agent 05,2026-03-25,0,busy
+937,676,Agent 05,2026-07-28,24,busy
+938,676,Agent 05,2026-07-29,155,reached
+939,677,Agent 01,2026-03-31,3,busy
+940,677,Agent 01,2026-04-01,18,callback requested
+941,677,Agent 01,2026-04-02,8,callback requested
+942,678,Agent 02,2026-06-26,18,busy
+943,678,Agent 02,2026-06-27,44,reached
+944,679,Agent 01,2026-11-24,22,busy
+945,679,Agent 01,2026-11-25,11,busy
+946,680,Agent 06,2026-04-28,24,busy
+947,680,Agent 06,2026-04-29,86,reached
+948,681,Agent 06,2026-05-27,257,reached
+949,682,Agent 05,2026-03-05,0,callback requested
+950,682,Agent 05,2026-03-06,17,callback requested
+951,683,Agent 04,2026-03-28,108,reached
+952,684,Agent 03,2026-05-08,175,reached
+953,685,Agent 05,2026-01-19,43,reached
+954,686,Agent 02,2026-07-25,83,reached
+955,687,Agent 03,2026-04-26,133,reached
+956,688,Agent 03,2026-08-11,6,no answer
+957,688,Agent 03,2026-08-12,108,reached
+958,689,Agent 06,2026-05-17,389,reached
+959,690,Agent 04,2026-03-09,216,reached
+960,691,Agent 01,2026-08-11,259,reached
+961,692,Agent 03,2026-05-07,22,no answer
+962,693,Agent 06,2026-03-18,138,reached
+963,694,Agent 04,2026-09-26,212,reached
+964,695,Agent 03,2026-05-24,64,reached
+965,696,Agent 04,2026-04-05,89,reached
+966,697,Agent 06,2026-10-29,18,no answer
+967,698,Agent 01,2026-10-28,30,no answer
+968,698,Agent 01,2026-10-29,215,reached
+969,699,Agent 06,2026-05-10,3,callback requested
+970,699,Agent 06,2026-05-11,15,no answer
+971,699,Agent 06,2026-05-12,25,callback requested
+972,700,Agent 01,2026-10-17,293,reached
+973,701,Agent 04,2026-07-25,332,reached
+974,702,Agent 03,2026-05-18,161,reached
+975,703,Agent 02,2026-04-18,349,reached
+976,704,Agent 05,2026-05-31,222,reached
+977,705,Agent 05,2026-02-24,349,reached
+978,706,Agent 04,2026-03-21,28,no answer
+979,706,Agent 04,2026-03-22,293,reached
+980,707,Agent 03,2026-01-11,19,callback requested
+981,707,Agent 03,2026-01-12,113,reached
+982,708,Agent 05,2026-02-21,29,callback requested
+983,709,Agent 05,2026-01-07,2,callback requested
+984,710,Agent 03,2026-06-19,176,reached
+985,711,Agent 04,2026-03-14,115,reached
+986,712,Agent 01,2026-09-09,184,reached
+987,713,Agent 05,2026-06-21,381,reached
+988,714,Agent 03,2026-05-16,4,callback requested
+989,714,Agent 03,2026-05-17,239,reached
+990,715,Agent 02,2026-02-16,203,reached
+991,716,Agent 06,2026-05-06,292,reached
+992,717,Agent 06,2026-04-23,48,reached
+993,718,Agent 02,2026-05-31,7,busy
+994,718,Agent 02,2026-06-01,154,reached
+995,719,Agent 06,2026-02-24,120,reached
+996,720,Agent 02,2026-04-04,193,reached
+997,721,Agent 01,2026-11-25,12,no answer
+998,721,Agent 01,2026-11-26,30,callback requested
+999,722,Agent 04,2026-03-22,23,no answer
+1000,723,Agent 06,2026-10-14,20,busy
+1001,723,Agent 06,2026-10-15,5,busy
+1002,724,Agent 01,2026-07-05,317,reached
+1003,725,Agent 01,2026-05-04,25,callback requested
+1004,725,Agent 01,2026-05-05,10,no answer
+1005,725,Agent 01,2026-05-06,198,reached
+1006,726,Agent 03,2026-03-08,16,no answer
+1007,727,Agent 01,2026-05-29,360,reached
+1008,728,Agent 05,2026-09-22,25,busy
+1009,729,Agent 01,2026-07-18,18,no answer
+1010,729,Agent 01,2026-07-19,3,busy
+1011,729,Agent 01,2026-07-20,24,no answer
+1012,730,Agent 03,2026-03-24,76,reached
+1013,731,Agent 01,2026-10-19,249,reached
+1014,732,Agent 03,2026-02-12,1,callback requested
+1015,733,Agent 02,2026-02-23,77,reached
+1016,734,Agent 04,2026-02-25,24,busy
+1017,734,Agent 04,2026-02-26,245,reached
+1018,735,Agent 04,2026-01-20,149,reached
+1019,736,Agent 04,2026-08-31,390,reached
+1020,737,Agent 06,2026-08-20,26,no answer
+1021,738,Agent 02,2026-06-28,122,reached
+1022,739,Agent 05,2026-04-12,21,busy
+1023,739,Agent 05,2026-04-13,23,callback requested
+1024,740,Agent 03,2026-02-28,270,reached
+1025,741,Agent 02,2026-04-07,233,reached
+1026,742,Agent 03,2026-06-07,13,busy
+1027,742,Agent 03,2026-06-08,26,busy
+1028,743,Agent 04,2026-07-11,9,busy
+1029,743,Agent 04,2026-07-12,21,callback requested
+1030,744,Agent 01,2026-02-14,3,busy
+1031,744,Agent 01,2026-02-15,359,reached
+1032,745,Agent 03,2026-08-04,6,no answer
+1033,745,Agent 03,2026-08-05,11,no answer
+1034,746,Agent 02,2026-09-17,21,busy
+1035,746,Agent 02,2026-09-18,252,reached
+1036,747,Agent 04,2026-05-04,66,reached
+1037,748,Agent 04,2026-06-12,104,reached
+1038,749,Agent 03,2026-04-15,343,reached
+1039,750,Agent 04,2026-11-21,6,busy
+1040,751,Agent 02,2026-11-18,14,no answer
+1041,751,Agent 02,2026-11-19,3,no answer
+1042,751,Agent 02,2026-11-20,174,reached
+1043,752,Agent 01,2026-09-09,6,no answer
+1044,753,Agent 02,2026-06-02,3,no answer
+1045,753,Agent 02,2026-06-03,15,busy
+1046,754,Agent 01,2026-04-09,118,reached
+1047,755,Agent 02,2026-05-18,402,reached
+1048,756,Agent 02,2026-05-09,30,busy
+1049,756,Agent 02,2026-05-10,338,reached
+1050,757,Agent 04,2026-08-05,95,reached
+1051,758,Agent 01,2026-08-19,9,busy
+1052,758,Agent 01,2026-08-20,30,callback requested
+1053,758,Agent 01,2026-08-21,12,busy
+1054,759,Agent 02,2026-02-07,200,reached
+1055,760,Agent 02,2026-10-15,151,reached
+1056,761,Agent 04,2026-06-12,1,busy
+1057,762,Agent 05,2026-07-16,334,reached
+1058,763,Agent 05,2026-01-21,252,reached
+1059,764,Agent 04,2026-11-10,27,busy
+1060,765,Agent 01,2026-03-13,5,no answer
+1061,765,Agent 01,2026-03-14,410,reached
+1062,766,Agent 01,2026-02-26,353,reached
+1063,767,Agent 01,2026-03-06,20,busy
+1064,767,Agent 01,2026-03-07,102,reached
+1065,768,Agent 06,2026-09-05,82,reached
+1066,769,Agent 04,2026-01-31,237,reached
+1067,770,Agent 03,2026-08-21,226,reached
+1068,771,Agent 03,2026-08-05,3,callback requested
+1069,772,Agent 02,2026-05-17,3,busy
+1070,772,Agent 02,2026-05-18,11,no answer
+1071,773,Agent 01,2026-08-14,414,reached
+1072,774,Agent 05,2026-09-10,167,reached
+1073,775,Agent 05,2026-02-21,12,busy
+1074,775,Agent 05,2026-02-22,23,no answer
+1075,775,Agent 05,2026-02-23,8,callback requested
+1076,776,Agent 05,2026-05-28,15,callback requested
+1077,777,Agent 02,2026-06-20,10,busy
+1078,777,Agent 02,2026-06-21,175,reached
+1079,778,Agent 01,2026-09-08,21,callback requested
+1080,779,Agent 01,2026-02-21,219,reached
+1081,780,Agent 03,2026-06-04,15,callback requested
+1082,780,Agent 03,2026-06-05,391,reached
+1083,781,Agent 04,2026-01-16,6,busy
+1084,781,Agent 04,2026-01-17,29,no answer
+1085,782,Agent 04,2026-09-27,12,busy
+1086,782,Agent 04,2026-09-28,9,busy
+1087,782,Agent 04,2026-09-29,336,reached
+1088,783,Agent 03,2026-05-28,21,busy
+1089,784,Agent 04,2026-05-28,184,reached
+1090,785,Agent 01,2026-01-26,297,reached
+1091,786,Agent 04,2026-10-27,221,reached
+1092,787,Agent 05,2026-06-09,4,callback requested
+1093,788,Agent 01,2026-06-02,263,reached
+1094,789,Agent 04,2026-07-30,255,reached
+1095,790,Agent 05,2026-05-31,25,busy
+1096,791,Agent 06,2026-02-24,286,reached
+1097,792,Agent 06,2026-04-15,7,no answer
+1098,792,Agent 06,2026-04-16,27,callback requested
+1099,793,Agent 04,2026-11-16,101,reached
+1100,794,Agent 04,2026-01-29,26,no answer
+1101,795,Agent 01,2026-08-10,376,reached
+1102,796,Agent 03,2026-02-21,237,reached
+1103,797,Agent 01,2026-10-16,373,reached
+1104,798,Agent 06,2026-08-23,6,callback requested
+1105,798,Agent 06,2026-08-24,401,reached
+1106,799,Agent 05,2026-06-23,377,reached
+1107,800,Agent 06,2026-04-03,8,callback requested
+1108,800,Agent 06,2026-04-04,205,reached
+1109,801,Agent 01,2026-03-23,15,callback requested
+1110,801,Agent 01,2026-03-24,158,reached
+1111,802,Agent 01,2026-02-01,14,no answer
+1112,803,Agent 06,2026-08-19,6,no answer
+1113,803,Agent 06,2026-08-20,264,reached
+1114,804,Agent 02,2026-02-14,1,no answer
+1115,804,Agent 02,2026-02-15,11,no answer
+1116,805,Agent 06,2026-11-25,282,reached
+1117,806,Agent 06,2026-07-12,3,busy
+1118,807,Agent 02,2026-05-29,120,reached
+1119,808,Agent 05,2026-06-09,18,no answer
+1120,809,Agent 02,2026-06-21,29,busy
+1121,810,Agent 05,2026-01-19,29,callback requested
+1122,810,Agent 05,2026-01-20,322,reached
+1123,811,Agent 06,2026-06-29,0,no answer
+1124,812,Agent 06,2026-01-10,396,reached
+1125,813,Agent 03,2026-06-30,158,reached
+1126,814,Agent 06,2026-05-08,184,reached
+1127,815,Agent 06,2026-02-09,401,reached
+1128,816,Agent 03,2026-05-06,93,reached
+1129,817,Agent 05,2026-04-29,411,reached
+1130,818,Agent 01,2026-01-11,193,reached
+1131,819,Agent 04,2026-07-16,377,reached
+1132,820,Agent 01,2026-11-08,10,no answer
+1133,820,Agent 01,2026-11-09,13,callback requested
+1134,821,Agent 06,2026-05-28,305,reached
+1135,822,Agent 06,2026-05-21,332,reached
+1136,823,Agent 05,2026-01-07,27,busy
+1137,823,Agent 05,2026-01-08,276,reached
+1138,824,Agent 01,2026-10-24,14,no answer
+1139,824,Agent 01,2026-10-25,181,reached
+1140,825,Agent 06,2026-01-26,299,reached
+1141,826,Agent 06,2026-05-13,17,busy
+1142,826,Agent 06,2026-05-14,7,callback requested
+1143,827,Agent 02,2026-04-15,2,busy
+1144,828,Agent 03,2026-07-28,5,no answer
+1145,828,Agent 03,2026-07-29,29,busy
+1146,828,Agent 03,2026-07-30,342,reached
+1147,829,Agent 04,2026-10-26,372,reached
+1148,830,Agent 05,2026-03-04,14,callback requested
+1149,830,Agent 05,2026-03-05,139,reached
+1150,831,Agent 02,2026-08-22,23,busy
+1151,831,Agent 02,2026-08-23,11,busy
+1152,831,Agent 02,2026-08-24,326,reached
+1153,832,Agent 02,2026-10-19,18,callback requested
+1154,833,Agent 04,2026-08-04,28,no answer
+1155,833,Agent 04,2026-08-05,272,reached
+1156,834,Agent 01,2026-08-09,303,reached
+1157,835,Agent 06,2026-05-31,19,callback requested
+1158,835,Agent 06,2026-06-01,1,callback requested
+1159,835,Agent 06,2026-06-02,221,reached
+1160,836,Agent 02,2026-04-04,18,callback requested
+1161,837,Agent 05,2026-10-29,64,reached
+1162,838,Agent 02,2026-03-15,16,busy
+1163,838,Agent 02,2026-03-16,355,reached
+1164,839,Agent 02,2026-03-28,21,no answer
+1165,839,Agent 02,2026-03-29,89,reached
+1166,840,Agent 02,2026-01-04,332,reached
+1167,841,Agent 01,2026-08-16,182,reached
+1168,842,Agent 05,2026-06-21,22,no answer
+1169,842,Agent 05,2026-06-22,13,no answer
+1170,843,Agent 06,2026-01-19,152,reached
+1171,844,Agent 03,2026-03-09,23,callback requested
+1172,844,Agent 03,2026-03-10,262,reached
+1173,845,Agent 04,2026-11-20,30,callback requested
+1174,845,Agent 04,2026-11-21,193,reached
+1175,846,Agent 03,2026-10-06,187,reached
+1176,847,Agent 03,2026-02-28,287,reached
+1177,848,Agent 05,2026-04-21,385,reached
+1178,849,Agent 04,2026-04-23,249,reached
+1179,850,Agent 03,2026-03-08,234,reached
+1180,851,Agent 03,2026-10-02,407,reached
+1181,852,Agent 01,2026-01-19,288,reached
+1182,853,Agent 01,2026-07-13,2,no answer
+1183,853,Agent 01,2026-07-14,409,reached
+1184,854,Agent 06,2026-10-29,13,busy
+1185,854,Agent 06,2026-10-30,51,reached
+1186,855,Agent 01,2026-04-24,399,reached
+1187,856,Agent 05,2026-02-25,158,reached
+1188,857,Agent 06,2026-02-12,18,busy
+1189,858,Agent 06,2026-10-18,199,reached
+1190,859,Agent 01,2026-05-18,30,busy
+1191,859,Agent 01,2026-05-19,14,busy
+1192,860,Agent 01,2026-07-12,125,reached
+1193,861,Agent 04,2026-03-13,262,reached
+1194,862,Agent 02,2026-03-14,11,callback requested
+1195,862,Agent 02,2026-03-15,15,busy
+1196,863,Agent 04,2026-01-06,42,reached
+1197,864,Agent 05,2026-03-22,20,busy
+1198,864,Agent 05,2026-03-23,138,reached
+1199,865,Agent 03,2026-10-15,118,reached
+1200,866,Agent 06,2026-07-16,30,busy
+1201,866,Agent 06,2026-07-17,21,callback requested
+1202,867,Agent 01,2026-11-11,2,busy
+1203,868,Agent 03,2026-09-14,22,busy
+1204,868,Agent 03,2026-09-15,26,busy
+1205,869,Agent 02,2026-11-21,266,reached
+1206,870,Agent 02,2026-01-13,257,reached
+1207,871,Agent 02,2026-08-15,208,reached
+1208,872,Agent 06,2026-09-03,20,busy
+1209,872,Agent 06,2026-09-04,332,reached
+1210,873,Agent 06,2026-10-07,405,reached
+1211,874,Agent 01,2026-06-10,375,reached
+1212,875,Agent 05,2026-07-07,21,callback requested
+1213,875,Agent 05,2026-07-08,138,reached
+1214,876,Agent 05,2026-04-12,9,no answer
+1215,877,Agent 06,2026-02-14,23,no answer
+1216,878,Agent 02,2026-01-06,410,reached
+1217,879,Agent 03,2026-01-28,329,reached
+1218,880,Agent 04,2026-05-16,368,reached
+1219,881,Agent 06,2026-08-11,10,no answer
+1220,881,Agent 06,2026-08-12,17,callback requested
+1221,882,Agent 01,2026-03-01,18,busy
+1222,882,Agent 01,2026-03-02,328,reached
+1223,883,Agent 01,2026-03-23,91,reached
+1224,884,Agent 05,2026-08-22,26,busy
+1225,884,Agent 05,2026-08-23,410,reached
+1226,885,Agent 02,2026-09-17,335,reached
+1227,886,Agent 06,2026-09-26,210,reached
+1228,887,Agent 02,2026-08-24,9,busy
+1229,888,Agent 02,2026-10-12,281,reached
+1230,889,Agent 06,2026-05-05,108,reached
+1231,890,Agent 04,2026-10-28,160,reached
+1232,891,Agent 01,2026-11-27,194,reached
+1233,892,Agent 04,2026-01-18,304,reached
+1234,893,Agent 04,2026-01-07,391,reached
+1235,894,Agent 04,2026-05-13,11,callback requested
+1236,894,Agent 04,2026-05-14,10,callback requested
+1237,895,Agent 04,2026-02-10,8,callback requested
+1238,896,Agent 01,2026-03-04,11,callback requested
+1239,897,Agent 05,2026-05-17,206,reached
+1240,898,Agent 04,2026-05-08,114,reached
+1241,899,Agent 06,2026-09-26,59,reached
+1242,900,Agent 03,2026-08-05,20,callback requested
+1243,901,Agent 05,2026-09-21,333,reached
+1244,902,Agent 05,2026-07-24,146,reached
+1245,903,Agent 03,2026-02-19,72,reached
+1246,904,Agent 04,2026-09-01,267,reached
+1247,905,Agent 04,2026-01-17,2,busy
+1248,905,Agent 04,2026-01-18,311,reached
+1249,906,Agent 05,2026-10-27,51,reached
+1250,907,Agent 04,2026-11-07,96,reached
+1251,908,Agent 04,2026-11-03,28,callback requested
+1252,908,Agent 04,2026-11-04,24,callback requested
+1253,909,Agent 04,2026-08-26,9,busy
+1254,910,Agent 01,2026-07-16,136,reached
+1255,911,Agent 05,2026-10-20,331,reached
+1256,912,Agent 05,2026-09-19,5,no answer
+1257,913,Agent 01,2026-04-16,267,reached
+1258,914,Agent 03,2026-03-23,56,reached
+1259,915,Agent 03,2026-10-03,22,callback requested
+1260,915,Agent 03,2026-10-04,286,reached
+1261,916,Agent 05,2026-11-19,174,reached
+1262,917,Agent 02,2026-05-05,395,reached
+1263,918,Agent 03,2026-08-19,111,reached
+1264,919,Agent 06,2026-03-23,384,reached
+1265,920,Agent 02,2026-01-15,172,reached
+1266,921,Agent 03,2026-11-26,12,busy
+1267,921,Agent 03,2026-11-27,20,busy
+1268,921,Agent 03,2026-11-28,308,reached
+1269,922,Agent 03,2026-04-16,101,reached
+1270,923,Agent 06,2026-09-26,244,reached
+1271,924,Agent 06,2026-10-03,165,reached
+1272,925,Agent 03,2026-10-10,28,no answer
+1273,925,Agent 03,2026-10-11,9,callback requested
+1274,926,Agent 04,2026-02-20,140,reached
+1275,927,Agent 05,2026-09-07,97,reached
+1276,928,Agent 04,2026-01-01,10,no answer
+1277,928,Agent 04,2026-01-02,303,reached
+1278,929,Agent 03,2026-11-17,0,busy
+1279,929,Agent 03,2026-11-18,300,reached
+1280,930,Agent 04,2026-06-25,158,reached
+1281,931,Agent 05,2026-04-18,242,reached
+1282,932,Agent 04,2026-11-01,29,busy
+1283,933,Agent 06,2026-06-11,253,reached
+1284,934,Agent 03,2026-01-10,231,reached
+1285,935,Agent 05,2026-09-15,206,reached
+1286,936,Agent 06,2026-09-07,3,no answer
+1287,936,Agent 06,2026-09-08,215,reached
+1288,937,Agent 01,2026-06-16,6,callback requested
+1289,937,Agent 01,2026-06-17,7,busy
+1290,937,Agent 01,2026-06-18,319,reached
+1291,938,Agent 01,2026-06-10,204,reached
+1292,939,Agent 03,2026-11-06,242,reached
+1293,940,Agent 01,2026-09-16,364,reached
+1294,941,Agent 01,2026-10-21,77,reached
+1295,942,Agent 02,2026-11-30,272,reached
+1296,943,Agent 04,2026-01-10,154,reached
+1297,944,Agent 05,2026-07-01,197,reached
+1298,945,Agent 03,2026-04-28,178,reached
+1299,946,Agent 04,2026-03-05,418,reached
+1300,947,Agent 01,2026-02-17,5,no answer
+1301,947,Agent 01,2026-02-18,30,no answer
+1302,947,Agent 01,2026-02-19,11,callback requested
+1303,948,Agent 03,2026-09-02,43,reached
+1304,949,Agent 06,2026-06-03,239,reached
+1305,950,Agent 02,2026-10-17,280,reached
+1306,951,Agent 02,2026-08-03,25,callback requested
+1307,951,Agent 02,2026-08-04,11,no answer
+1308,951,Agent 02,2026-08-05,25,no answer
+1309,952,Agent 03,2026-11-15,1,busy
+1310,952,Agent 03,2026-11-16,29,no answer
+1311,953,Agent 02,2026-03-22,254,reached
+1312,954,Agent 02,2026-11-05,4,busy
+1313,955,Agent 01,2026-09-02,7,no answer
+1314,955,Agent 01,2026-09-03,113,reached
+1315,956,Agent 02,2026-05-09,276,reached
+1316,957,Agent 04,2026-07-11,28,callback requested
+1317,957,Agent 04,2026-07-12,1,callback requested
+1318,958,Agent 02,2026-03-24,216,reached
+1319,959,Agent 04,2026-03-02,28,busy
+1320,959,Agent 04,2026-03-03,214,reached
+1321,960,Agent 03,2026-09-23,53,reached
+1322,961,Agent 06,2026-06-01,82,reached
+1323,962,Agent 02,2026-01-09,18,no answer
+1324,962,Agent 02,2026-01-10,1,callback requested
+1325,963,Agent 02,2026-07-11,7,callback requested
+1326,963,Agent 02,2026-07-12,4,callback requested
+1327,964,Agent 04,2026-06-01,10,busy
+1328,964,Agent 04,2026-06-02,193,reached
+1329,965,Agent 01,2026-01-31,164,reached
+1330,966,Agent 02,2026-05-22,384,reached
+1331,967,Agent 05,2026-02-22,103,reached
+1332,968,Agent 06,2026-06-24,20,no answer
+1333,969,Agent 04,2026-05-30,30,callback requested
+1334,970,Agent 04,2026-08-04,23,callback requested
+1335,971,Agent 03,2026-07-02,18,no answer
+1336,972,Agent 06,2026-09-07,305,reached
+1337,973,Agent 01,2026-10-22,337,reached
+1338,974,Agent 04,2026-10-21,23,callback requested
+1339,974,Agent 04,2026-10-22,29,callback requested
+1340,974,Agent 04,2026-10-23,330,reached
+1341,975,Agent 03,2026-07-03,25,busy
+1342,975,Agent 03,2026-07-04,274,reached
+1343,976,Agent 06,2026-06-14,295,reached
+1344,977,Agent 02,2026-06-12,247,reached
+1345,978,Agent 03,2026-06-22,0,busy
+1346,978,Agent 03,2026-06-23,337,reached
+1347,979,Agent 02,2026-07-23,404,reached
+1348,980,Agent 04,2026-02-23,155,reached
+1349,981,Agent 04,2026-04-25,4,no answer
+1350,981,Agent 04,2026-04-26,164,reached
+1351,982,Agent 02,2026-07-31,23,busy
+1352,982,Agent 02,2026-08-01,226,reached
+1353,983,Agent 03,2026-10-04,399,reached
+1354,984,Agent 05,2026-04-27,14,no answer
+1355,984,Agent 05,2026-04-28,67,reached
+1356,985,Agent 01,2026-10-14,27,busy
+1357,985,Agent 01,2026-10-15,21,no answer
+1358,986,Agent 01,2026-11-03,6,busy
+1359,986,Agent 01,2026-11-04,17,busy
+1360,987,Agent 04,2026-03-15,1,callback requested
+1361,987,Agent 04,2026-03-16,18,busy
+1362,988,Agent 02,2026-04-10,0,no answer
+1363,988,Agent 02,2026-04-11,23,busy
+1364,989,Agent 06,2026-07-18,215,reached
+1365,990,Agent 04,2026-04-13,14,busy
+1366,990,Agent 04,2026-04-14,8,callback requested
+1367,990,Agent 04,2026-04-15,350,reached
+1368,991,Agent 01,2026-06-17,328,reached
+1369,992,Agent 03,2026-02-19,265,reached
+1370,993,Agent 05,2026-03-03,16,callback requested
+1371,994,Agent 03,2026-08-21,17,callback requested
+1372,994,Agent 03,2026-08-22,166,reached
+1373,995,Agent 04,2026-10-30,18,callback requested
+1374,996,Agent 02,2026-05-25,360,reached
+1375,997,Agent 05,2026-09-05,24,busy
+1376,998,Agent 05,2026-10-20,0,callback requested
+1377,998,Agent 05,2026-10-21,195,reached
+1378,999,Agent 05,2026-04-02,149,reached
+1379,1000,Agent 05,2026-11-24,392,reached
+1380,1001,Agent 03,2026-07-25,382,reached
+1381,1002,Agent 06,2026-05-20,8,busy
+1382,1003,Agent 04,2026-01-22,366,reached
+1383,1004,Agent 03,2026-07-23,3,busy
+1384,1005,Agent 02,2026-09-23,59,reached
+1385,1006,Agent 04,2026-03-15,24,callback requested
+1386,1006,Agent 04,2026-03-16,23,no answer
+1387,1007,Agent 03,2026-03-31,240,reached
+1388,1008,Agent 06,2026-08-13,310,reached
+1389,1009,Agent 05,2026-01-09,1,busy
+1390,1010,Agent 01,2026-07-18,18,no answer
+1391,1010,Agent 01,2026-07-19,20,no answer
+1392,1010,Agent 01,2026-07-20,29,busy
+1393,1011,Agent 06,2026-05-02,14,callback requested
+1394,1012,Agent 03,2026-11-23,23,busy
+1395,1012,Agent 03,2026-11-24,193,reached
+1396,1013,Agent 04,2026-08-04,14,busy
+1397,1013,Agent 04,2026-08-05,206,reached
+1398,1014,Agent 05,2026-04-10,11,busy
+1399,1014,Agent 05,2026-04-11,12,no answer
+1400,1014,Agent 05,2026-04-12,95,reached
+1401,1015,Agent 05,2026-03-22,22,no answer
+1402,1016,Agent 06,2026-10-16,4,no answer
+1403,1017,Agent 04,2026-06-11,58,reached
+1404,1018,Agent 03,2026-02-16,149,reached
+1405,1019,Agent 03,2026-06-05,13,no answer
+1406,1020,Agent 04,2026-05-24,267,reached
+1407,1021,Agent 06,2026-07-05,15,no answer
+1408,1021,Agent 06,2026-07-06,11,callback requested
+1409,1022,Agent 06,2026-07-21,6,callback requested
+1410,1022,Agent 06,2026-07-22,9,busy
+1411,1022,Agent 06,2026-07-23,11,no answer
+1412,1023,Agent 02,2026-07-06,15,no answer
+1413,1024,Agent 04,2026-08-10,14,callback requested
+1414,1025,Agent 05,2026-01-06,280,reached
+1415,1026,Agent 05,2026-08-06,8,callback requested
+1416,1027,Agent 06,2026-02-13,105,reached
+1417,1028,Agent 02,2026-02-14,27,busy
+1418,1028,Agent 02,2026-02-15,4,no answer
+1419,1029,Agent 01,2026-11-10,81,reached
+1420,1030,Agent 01,2026-07-18,141,reached
+1421,1031,Agent 01,2026-08-15,141,reached
+1422,1032,Agent 02,2026-06-14,191,reached
+1423,1033,Agent 06,2026-05-04,9,busy
+1424,1033,Agent 06,2026-05-05,1,no answer
+1425,1034,Agent 01,2026-08-17,225,reached
+1426,1035,Agent 04,2026-07-03,200,reached
+1427,1036,Agent 04,2026-08-25,4,busy
+1428,1037,Agent 03,2026-07-15,378,reached
+1429,1038,Agent 02,2026-05-19,195,reached
+1430,1039,Agent 04,2026-08-11,94,reached
+1431,1040,Agent 02,2026-08-02,20,busy
+1432,1040,Agent 02,2026-08-03,356,reached
+1433,1041,Agent 06,2026-03-07,268,reached
+1434,1042,Agent 03,2026-11-21,22,busy
+1435,1042,Agent 03,2026-11-22,105,reached
+1436,1043,Agent 04,2026-10-16,24,busy
+1437,1044,Agent 06,2026-05-17,181,reached
+1438,1045,Agent 03,2026-07-02,15,busy
+1439,1045,Agent 03,2026-07-03,28,callback requested
+1440,1046,Agent 01,2026-06-01,9,callback requested
+1441,1046,Agent 01,2026-06-02,232,reached
+1442,1047,Agent 06,2026-11-26,115,reached
+1443,1048,Agent 03,2026-08-22,18,no answer
+1444,1048,Agent 03,2026-08-23,48,reached
+1445,1049,Agent 05,2026-01-14,353,reached
+1446,1050,Agent 05,2026-01-29,117,reached
+1447,1051,Agent 01,2026-09-10,242,reached
+1448,1052,Agent 03,2026-04-27,20,no answer
+1449,1052,Agent 03,2026-04-28,15,no answer
+1450,1053,Agent 02,2026-09-14,242,reached
+1451,1054,Agent 02,2026-10-29,218,reached
+1452,1055,Agent 01,2026-11-18,238,reached
+1453,1056,Agent 01,2026-11-30,373,reached
+1454,1057,Agent 06,2026-04-16,393,reached
+1455,1058,Agent 05,2026-05-10,132,reached
+1456,1059,Agent 02,2026-09-09,27,callback requested
+1457,1059,Agent 02,2026-09-10,19,no answer
+1458,1060,Agent 03,2026-01-01,121,reached
+1459,1061,Agent 03,2026-01-18,144,reached
+1460,1062,Agent 04,2026-10-24,285,reached
+1461,1063,Agent 04,2026-08-27,21,no answer
+1462,1063,Agent 04,2026-08-28,183,reached
+1463,1064,Agent 02,2026-05-01,328,reached
+1464,1065,Agent 06,2026-01-25,281,reached
+1465,1066,Agent 06,2026-06-27,24,busy
+1466,1066,Agent 06,2026-06-28,384,reached
+1467,1067,Agent 05,2026-05-10,24,busy
+1468,1067,Agent 05,2026-05-11,5,callback requested
+1469,1067,Agent 05,2026-05-12,16,busy
+1470,1068,Agent 05,2026-03-13,16,no answer
+1471,1069,Agent 05,2026-03-26,99,reached
+1472,1070,Agent 05,2026-06-29,367,reached
+1473,1071,Agent 01,2026-09-11,247,reached
+1474,1072,Agent 01,2026-01-16,388,reached
+1475,1073,Agent 03,2026-06-25,341,reached
+1476,1074,Agent 03,2026-06-29,24,busy
+1477,1074,Agent 03,2026-06-30,13,no answer
+1478,1075,Agent 01,2026-09-07,165,reached
+1479,1076,Agent 01,2026-06-15,19,no answer
+1480,1076,Agent 01,2026-06-16,45,reached
+1481,1077,Agent 04,2026-05-21,1,callback requested
+1482,1077,Agent 04,2026-05-22,100,reached
+1483,1078,Agent 05,2026-06-19,6,no answer
+1484,1078,Agent 05,2026-06-20,0,no answer
+1485,1079,Agent 02,2026-04-25,14,callback requested
+1486,1079,Agent 02,2026-04-26,3,no answer
+1487,1080,Agent 03,2026-08-09,365,reached
+1488,1081,Agent 01,2026-02-03,12,busy
+1489,1081,Agent 01,2026-02-04,29,no answer
+1490,1081,Agent 01,2026-02-05,3,no answer
+1491,1082,Agent 06,2026-10-07,376,reached
+1492,1083,Agent 06,2026-07-20,16,no answer
+1493,1084,Agent 03,2026-05-05,285,reached
+1494,1085,Agent 01,2026-03-16,284,reached
+1495,1086,Agent 06,2026-07-05,61,reached
+1496,1087,Agent 04,2026-11-07,28,callback requested
+1497,1087,Agent 04,2026-11-08,365,reached
+1498,1088,Agent 05,2026-02-13,183,reached
+1499,1089,Agent 04,2026-09-19,22,callback requested
+1500,1089,Agent 04,2026-09-20,19,callback requested
+1501,1090,Agent 04,2026-06-25,362,reached
+1502,1091,Agent 03,2026-05-03,211,reached
+1503,1092,Agent 05,2026-03-13,17,callback requested
+1504,1092,Agent 05,2026-03-14,276,reached
+1505,1093,Agent 06,2026-06-22,240,reached
+1506,1094,Agent 01,2026-05-10,2,no answer
+1507,1094,Agent 01,2026-05-11,170,reached
+1508,1095,Agent 03,2026-01-27,13,busy
+1509,1095,Agent 03,2026-01-28,4,no answer
+1510,1095,Agent 03,2026-01-29,225,reached
+1511,1096,Agent 02,2026-02-19,70,reached
+1512,1097,Agent 05,2026-11-06,4,no answer
+1513,1097,Agent 05,2026-11-07,339,reached
+1514,1098,Agent 02,2026-02-16,3,busy
+1515,1098,Agent 02,2026-02-17,248,reached
+1516,1099,Agent 01,2026-05-03,14,busy
+1517,1099,Agent 01,2026-05-04,91,reached
+1518,1100,Agent 05,2026-07-14,384,reached
+1519,1101,Agent 04,2026-11-07,397,reached
+1520,1102,Agent 02,2026-05-29,21,no answer
+1521,1102,Agent 02,2026-05-30,20,no answer
+1522,1103,Agent 01,2026-09-09,263,reached
+1523,1104,Agent 06,2026-09-22,11,busy
+1524,1104,Agent 06,2026-09-23,157,reached
+1525,1105,Agent 03,2026-08-20,135,reached
+1526,1106,Agent 06,2026-04-01,125,reached
+1527,1107,Agent 02,2026-10-01,4,no answer
+1528,1107,Agent 02,2026-10-02,7,no answer
+1529,1108,Agent 05,2026-01-30,107,reached
+1530,1109,Agent 06,2026-02-26,12,no answer
+1531,1109,Agent 06,2026-02-27,187,reached
+1532,1110,Agent 05,2026-08-27,12,callback requested
+1533,1110,Agent 05,2026-08-28,29,callback requested
+1534,1111,Agent 01,2026-11-04,12,busy
+1535,1112,Agent 02,2026-08-11,4,callback requested
+1536,1112,Agent 02,2026-08-12,12,busy
+1537,1112,Agent 02,2026-08-13,48,reached
+1538,1113,Agent 02,2026-08-26,28,no answer
+1539,1113,Agent 02,2026-08-27,9,no answer
+1540,1113,Agent 02,2026-08-28,14,busy
+1541,1114,Agent 05,2026-10-10,2,busy
+1542,1114,Agent 05,2026-10-11,9,no answer
+1543,1114,Agent 05,2026-10-12,0,no answer
+1544,1115,Agent 06,2026-09-24,353,reached
+1545,1116,Agent 01,2026-08-13,320,reached
+1546,1117,Agent 06,2026-08-14,19,no answer
+1547,1118,Agent 02,2026-04-10,13,no answer
+1548,1119,Agent 01,2026-05-16,29,no answer
+1549,1120,Agent 05,2026-07-10,10,callback requested
+1550,1120,Agent 05,2026-07-11,16,busy
+1551,1121,Agent 05,2026-05-06,300,reached
+1552,1122,Agent 02,2026-10-12,29,no answer
+1553,1122,Agent 02,2026-10-13,317,reached
+1554,1123,Agent 02,2026-03-25,29,busy
+1555,1123,Agent 02,2026-03-26,12,busy
+1556,1123,Agent 02,2026-03-27,13,no answer
+1557,1124,Agent 04,2026-07-22,7,busy
+1558,1125,Agent 01,2026-02-21,316,reached
+1559,1126,Agent 03,2026-07-02,3,busy
+1560,1127,Agent 02,2026-03-29,355,reached
+1561,1128,Agent 03,2026-03-22,185,reached
+1562,1129,Agent 03,2026-07-25,10,callback requested
+1563,1129,Agent 03,2026-07-26,276,reached
+1564,1130,Agent 02,2026-03-18,7,callback requested
+1565,1130,Agent 02,2026-03-19,13,busy
+1566,1131,Agent 06,2026-04-18,138,reached
+1567,1132,Agent 06,2026-06-15,13,callback requested
+1568,1132,Agent 06,2026-06-16,27,callback requested
+1569,1133,Agent 03,2026-03-17,29,busy
+1570,1134,Agent 03,2026-06-25,296,reached
+1571,1135,Agent 05,2026-11-10,14,no answer
+1572,1135,Agent 05,2026-11-11,17,callback requested
+1573,1136,Agent 05,2026-11-18,29,busy
+1574,1136,Agent 05,2026-11-19,7,callback requested
+1575,1137,Agent 01,2026-04-28,157,reached
+1576,1138,Agent 03,2026-10-02,25,callback requested
+1577,1139,Agent 02,2026-10-01,17,busy
+1578,1139,Agent 02,2026-10-02,17,no answer
+1579,1140,Agent 04,2026-01-11,21,no answer
+1580,1140,Agent 04,2026-01-12,171,reached
+1581,1141,Agent 03,2026-10-05,27,no answer
+1582,1142,Agent 04,2026-06-22,16,busy
+1583,1142,Agent 04,2026-06-23,382,reached
+1584,1143,Agent 05,2026-05-09,2,no answer
+1585,1143,Agent 05,2026-05-10,215,reached
+1586,1144,Agent 04,2026-08-10,6,no answer
+1587,1144,Agent 04,2026-08-11,24,busy
+1588,1145,Agent 06,2026-09-11,141,reached
+1589,1146,Agent 06,2026-07-10,201,reached
+1590,1147,Agent 05,2026-03-11,3,busy
+1591,1147,Agent 05,2026-03-12,25,no answer
+1592,1148,Agent 01,2026-01-29,172,reached
+1593,1149,Agent 03,2026-02-08,9,no answer
+1594,1149,Agent 03,2026-02-09,404,reached
+1595,1150,Agent 03,2026-06-20,80,reached
+1596,1151,Agent 06,2026-10-09,9,callback requested
+1597,1152,Agent 06,2026-06-20,341,reached
+1598,1153,Agent 05,2026-10-15,331,reached
+1599,1154,Agent 02,2026-09-18,179,reached
+1600,1155,Agent 06,2026-07-18,342,reached
+1601,1156,Agent 06,2026-08-04,98,reached
+1602,1157,Agent 01,2026-05-08,1,callback requested
+1603,1158,Agent 01,2026-10-22,396,reached
+1604,1159,Agent 03,2026-06-16,21,busy
+1605,1159,Agent 03,2026-06-17,365,reached
+1606,1160,Agent 04,2026-01-26,70,reached
+1607,1161,Agent 03,2026-05-24,2,callback requested
+1608,1161,Agent 03,2026-05-25,9,busy
+1609,1162,Agent 04,2026-05-19,24,no answer
+1610,1163,Agent 05,2026-11-25,170,reached
+1611,1164,Agent 05,2026-02-24,382,reached
+1612,1165,Agent 01,2026-03-18,18,busy
+1613,1165,Agent 01,2026-03-19,286,reached
+1614,1166,Agent 02,2026-11-18,11,callback requested
+1615,1166,Agent 02,2026-11-19,281,reached
+1616,1167,Agent 05,2026-06-20,2,callback requested
+1617,1168,Agent 04,2026-07-31,14,callback requested
+1618,1169,Agent 01,2026-10-28,28,busy
+1619,1169,Agent 01,2026-10-29,214,reached
+1620,1170,Agent 06,2026-05-04,24,callback requested
+1621,1170,Agent 06,2026-05-05,29,no answer
+1622,1171,Agent 02,2026-10-22,222,reached
+1623,1172,Agent 05,2026-01-11,417,reached
+1624,1173,Agent 02,2026-11-13,11,no answer
+1625,1174,Agent 02,2026-08-31,129,reached
+1626,1175,Agent 01,2026-08-11,306,reached
+1627,1176,Agent 05,2026-09-30,26,callback requested
+1628,1176,Agent 05,2026-10-01,10,busy
+1629,1176,Agent 05,2026-10-02,149,reached
+1630,1177,Agent 01,2026-10-25,417,reached
+1631,1178,Agent 06,2026-03-11,7,no answer
+1632,1179,Agent 05,2026-02-12,210,reached
+1633,1180,Agent 02,2026-11-22,256,reached
+1634,1181,Agent 03,2026-01-16,0,callback requested
+1635,1181,Agent 03,2026-01-17,0,callback requested
+1636,1182,Agent 02,2026-09-04,1,busy
+1637,1182,Agent 02,2026-09-05,30,callback requested
+1638,1183,Agent 05,2026-11-27,115,reached
+1639,1184,Agent 01,2026-03-19,12,busy
+1640,1185,Agent 01,2026-01-02,85,reached
+1641,1186,Agent 02,2026-07-31,21,busy
+1642,1187,Agent 01,2026-10-10,163,reached
+1643,1188,Agent 05,2026-11-22,64,reached
+1644,1189,Agent 06,2026-01-03,5,callback requested
+1645,1189,Agent 06,2026-01-04,15,busy
+1646,1190,Agent 06,2026-02-02,112,reached
+1647,1191,Agent 06,2026-06-07,254,reached
+1648,1192,Agent 03,2026-02-12,363,reached
+1649,1193,Agent 04,2026-04-28,138,reached
+1650,1194,Agent 03,2026-05-29,24,no answer
+1651,1194,Agent 03,2026-05-30,95,reached
+1652,1195,Agent 03,2026-03-10,392,reached
+1653,1196,Agent 02,2026-04-21,340,reached
+1654,1197,Agent 06,2026-11-04,17,no answer
+1655,1198,Agent 02,2026-09-10,155,reached
+1656,1199,Agent 05,2026-09-12,24,busy
+1657,1200,Agent 01,2026-01-16,321,reached
+1658,1201,Agent 04,2026-05-16,29,busy
+1659,1202,Agent 03,2026-03-10,103,reached
+1660,1203,Agent 05,2026-09-02,6,busy
+1661,1203,Agent 05,2026-09-03,410,reached
+1662,1204,Agent 03,2026-08-03,414,reached
+1663,1205,Agent 03,2026-05-02,1,callback requested
+1664,1206,Agent 01,2026-01-22,239,reached
+1665,1207,Agent 06,2026-04-19,214,reached
+1666,1208,Agent 06,2026-09-06,147,reached
+1667,1209,Agent 01,2026-09-28,381,reached
+1668,1210,Agent 05,2026-03-05,0,callback requested
+1669,1210,Agent 05,2026-03-06,16,no answer
+1670,1211,Agent 02,2026-01-09,346,reached
+1671,1212,Agent 06,2026-06-01,21,callback requested
+1672,1212,Agent 06,2026-06-02,2,busy
+1673,1213,Agent 06,2026-10-19,50,reached
+1674,1214,Agent 01,2026-04-05,12,busy
+1675,1214,Agent 01,2026-04-06,68,reached
+1676,1215,Agent 04,2026-01-16,410,reached
+1677,1216,Agent 05,2026-03-12,28,no answer
+1678,1216,Agent 05,2026-03-13,248,reached
+1679,1217,Agent 05,2026-03-17,13,no answer
+1680,1217,Agent 05,2026-03-18,25,no answer
+1681,1218,Agent 02,2026-01-08,391,reached
+1682,1219,Agent 01,2026-05-09,340,reached
+1683,1220,Agent 02,2026-09-02,19,busy
+1684,1221,Agent 04,2026-09-15,353,reached
+1685,1222,Agent 03,2026-02-11,1,busy
+1686,1222,Agent 03,2026-02-12,27,no answer
+1687,1223,Agent 01,2026-07-08,293,reached
+1688,1224,Agent 04,2026-03-08,87,reached
+1689,1225,Agent 02,2026-10-17,243,reached
+1690,1226,Agent 01,2026-03-09,216,reached
+1691,1227,Agent 02,2026-03-26,97,reached
+1692,1228,Agent 03,2026-07-12,381,reached
+1693,1229,Agent 05,2026-06-15,26,no answer
+1694,1229,Agent 05,2026-06-16,181,reached
+1695,1230,Agent 05,2026-02-25,5,callback requested
+1696,1230,Agent 05,2026-02-26,0,no answer
+1697,1231,Agent 02,2026-02-22,18,no answer
+1698,1232,Agent 04,2026-04-29,17,no answer
+1699,1232,Agent 04,2026-04-30,13,busy
+1700,1232,Agent 04,2026-05-01,157,reached
+1701,1233,Agent 06,2026-11-22,15,busy
+1702,1233,Agent 06,2026-11-23,27,busy
+1703,1234,Agent 01,2026-07-06,127,reached
+1704,1235,Agent 06,2026-07-07,93,reached
+1705,1236,Agent 02,2026-02-07,273,reached
+1706,1237,Agent 04,2026-11-16,48,reached
+1707,1238,Agent 02,2026-10-05,9,callback requested
+1708,1238,Agent 02,2026-10-06,28,busy
+1709,1239,Agent 01,2026-05-26,22,no answer
+1710,1239,Agent 01,2026-05-27,11,no answer
+1711,1240,Agent 05,2026-04-06,79,reached
+1712,1241,Agent 05,2026-09-10,263,reached
+1713,1242,Agent 06,2026-01-20,369,reached
+1714,1243,Agent 03,2026-07-19,1,callback requested
+1715,1243,Agent 03,2026-07-20,103,reached
+1716,1244,Agent 05,2026-07-21,353,reached
+1717,1245,Agent 03,2026-07-20,29,callback requested
+1718,1246,Agent 03,2026-04-06,29,no answer
+1719,1246,Agent 03,2026-04-07,5,busy
+1720,1247,Agent 03,2026-09-29,298,reached
+1721,1248,Agent 04,2026-10-14,9,callback requested
+1722,1248,Agent 04,2026-10-15,0,no answer
+1723,1249,Agent 05,2026-10-23,1,no answer
+1724,1249,Agent 05,2026-10-24,400,reached
+1725,1250,Agent 03,2026-02-15,207,reached
+1726,1251,Agent 05,2026-02-19,48,reached
+1727,1252,Agent 01,2026-01-19,102,reached
+1728,1253,Agent 04,2026-01-04,309,reached
+1729,1254,Agent 04,2026-08-02,25,busy
+1730,1254,Agent 04,2026-08-03,14,callback requested
+1731,1254,Agent 04,2026-08-04,125,reached
+1732,1255,Agent 05,2026-08-05,5,busy
+1733,1255,Agent 05,2026-08-06,30,busy
+1734,1256,Agent 02,2026-01-04,367,reached
+1735,1257,Agent 01,2026-06-16,286,reached
+1736,1258,Agent 05,2026-09-26,406,reached
+1737,1259,Agent 04,2026-05-30,303,reached
+1738,1260,Agent 02,2026-03-30,72,reached
+1739,1261,Agent 01,2026-02-16,144,reached
+1740,1262,Agent 05,2026-02-14,14,busy
+1741,1262,Agent 05,2026-02-15,225,reached
+1742,1263,Agent 01,2026-06-16,382,reached
+1743,1264,Agent 05,2026-04-04,274,reached
+1744,1265,Agent 01,2026-06-16,354,reached
+1745,1266,Agent 06,2026-06-05,125,reached
+1746,1267,Agent 03,2026-08-02,28,callback requested
+1747,1267,Agent 03,2026-08-03,25,no answer
+1748,1268,Agent 03,2026-10-23,268,reached
+1749,1269,Agent 02,2026-01-29,29,callback requested
+1750,1269,Agent 02,2026-01-30,97,reached
+1751,1270,Agent 02,2026-03-18,226,reached
+1752,1271,Agent 05,2026-09-08,27,callback requested
+1753,1271,Agent 05,2026-09-09,21,busy
+1754,1271,Agent 05,2026-09-10,418,reached
+1755,1272,Agent 04,2026-02-01,29,no answer
+1756,1273,Agent 01,2026-08-24,147,reached
+1757,1274,Agent 06,2026-10-28,284,reached
+1758,1275,Agent 05,2026-08-01,87,reached
+1759,1276,Agent 01,2026-04-17,13,busy
+1760,1276,Agent 01,2026-04-18,4,callback requested
+1761,1276,Agent 01,2026-04-19,350,reached
+1762,1277,Agent 02,2026-01-22,10,callback requested
+1763,1277,Agent 02,2026-01-23,24,callback requested
+1764,1278,Agent 03,2026-10-20,46,reached
+1765,1279,Agent 03,2026-04-01,12,callback requested
+1766,1280,Agent 02,2026-03-18,342,reached
+1767,1281,Agent 01,2026-04-20,15,callback requested
+1768,1282,Agent 03,2026-04-08,238,reached
+1769,1283,Agent 01,2026-03-14,122,reached
+1770,1284,Agent 04,2026-02-13,156,reached
+1771,1285,Agent 02,2026-11-20,7,no answer
+1772,1285,Agent 02,2026-11-21,48,reached
+1773,1286,Agent 03,2026-11-15,11,busy
+1774,1287,Agent 02,2026-05-09,70,reached
+1775,1288,Agent 04,2026-10-11,86,reached
+1776,1289,Agent 06,2026-07-07,408,reached
+1777,1290,Agent 01,2026-05-07,64,reached
+1778,1291,Agent 04,2026-03-31,262,reached
+1779,1292,Agent 03,2026-09-12,141,reached
+1780,1293,Agent 04,2026-05-11,220,reached
+1781,1294,Agent 01,2026-05-17,209,reached
+1782,1295,Agent 06,2026-08-28,174,reached
+1783,1296,Agent 06,2026-11-20,402,reached
+1784,1297,Agent 03,2026-11-28,16,callback requested
+1785,1297,Agent 03,2026-11-29,7,callback requested
+1786,1297,Agent 03,2026-11-30,14,no answer
+1787,1298,Agent 05,2026-05-30,6,no answer
+1788,1298,Agent 05,2026-05-31,15,no answer
+1789,1298,Agent 05,2026-06-01,7,busy
+1790,1299,Agent 05,2026-10-30,14,callback requested
+1791,1299,Agent 05,2026-10-31,22,no answer
+1792,1300,Agent 01,2026-09-21,250,reached
+1793,1301,Agent 05,2026-02-12,16,callback requested
+1794,1301,Agent 05,2026-02-13,14,callback requested
+1795,1302,Agent 05,2026-09-15,17,no answer
+1796,1302,Agent 05,2026-09-16,9,busy
+1797,1302,Agent 05,2026-09-17,24,no answer
+1798,1303,Agent 05,2026-08-14,128,reached
+1799,1304,Agent 02,2026-04-07,86,reached
+1800,1305,Agent 02,2026-11-04,411,reached
+1801,1306,Agent 05,2026-07-01,25,no answer
+1802,1307,Agent 05,2026-11-25,17,callback requested
+1803,1308,Agent 04,2026-10-25,349,reached
+1804,1309,Agent 05,2026-08-08,73,reached
+1805,1310,Agent 03,2026-10-24,104,reached
+1806,1311,Agent 05,2026-01-22,24,no answer
+1807,1311,Agent 05,2026-01-23,18,callback requested
+1808,1311,Agent 05,2026-01-24,51,reached
+1809,1312,Agent 05,2026-05-08,26,no answer
+1810,1312,Agent 05,2026-05-09,13,callback requested
+1811,1313,Agent 03,2026-04-06,3,callback requested
+1812,1313,Agent 03,2026-04-07,0,callback requested
+1813,1313,Agent 03,2026-04-08,29,busy
+1814,1314,Agent 01,2026-08-08,188,reached
+1815,1315,Agent 06,2026-02-03,24,callback requested
+1816,1315,Agent 06,2026-02-04,17,no answer
+1817,1316,Agent 01,2026-05-20,93,reached
+1818,1317,Agent 05,2026-08-05,22,no answer
+1819,1318,Agent 05,2026-07-15,10,busy
+1820,1318,Agent 05,2026-07-16,25,busy
+1821,1319,Agent 02,2026-01-30,1,callback requested
+1822,1320,Agent 01,2026-04-27,6,busy
+1823,1320,Agent 01,2026-04-28,167,reached
+1824,1321,Agent 01,2026-07-14,373,reached
+1825,1322,Agent 04,2026-07-12,15,busy
+1826,1322,Agent 04,2026-07-13,25,busy
+1827,1322,Agent 04,2026-07-14,122,reached
+1828,1323,Agent 05,2026-01-15,30,busy
+1829,1323,Agent 05,2026-01-16,299,reached
+1830,1324,Agent 04,2026-07-15,398,reached
+1831,1325,Agent 01,2026-01-05,117,reached
+1832,1326,Agent 02,2026-06-11,130,reached
+1833,1327,Agent 04,2026-01-31,304,reached
+1834,1328,Agent 02,2026-10-23,29,no answer
+1835,1329,Agent 06,2026-08-06,6,no answer
+1836,1329,Agent 06,2026-08-07,23,no answer
+1837,1330,Agent 04,2026-09-30,5,callback requested
+1838,1330,Agent 04,2026-10-01,175,reached
+1839,1331,Agent 02,2026-09-15,177,reached
+1840,1332,Agent 03,2026-03-16,29,no answer
+1841,1333,Agent 04,2026-11-14,7,no answer
+1842,1334,Agent 01,2026-04-09,77,reached
+1843,1335,Agent 01,2026-11-07,405,reached
+1844,1336,Agent 02,2026-05-17,196,reached
+1845,1337,Agent 05,2026-02-04,29,busy
+1846,1337,Agent 05,2026-02-05,8,busy
+1847,1337,Agent 05,2026-02-06,67,reached
+1848,1338,Agent 02,2026-08-19,411,reached
+1849,1339,Agent 05,2026-09-20,18,callback requested
+1850,1339,Agent 05,2026-09-21,340,reached
+1851,1340,Agent 03,2026-09-04,180,reached
+1852,1341,Agent 06,2026-11-03,8,no answer
+1853,1341,Agent 06,2026-11-04,144,reached
+1854,1342,Agent 01,2026-03-19,29,busy
+1855,1342,Agent 01,2026-03-20,6,callback requested
+1856,1343,Agent 02,2026-03-27,134,reached
+1857,1344,Agent 01,2026-01-24,29,callback requested
+1858,1344,Agent 01,2026-01-25,22,busy
+1859,1345,Agent 03,2026-07-16,323,reached
+1860,1346,Agent 01,2026-09-05,20,callback requested
+1861,1346,Agent 01,2026-09-06,201,reached
+1862,1347,Agent 01,2026-08-23,182,reached
+1863,1348,Agent 01,2026-08-12,77,reached
+1864,1349,Agent 02,2026-05-25,354,reached
+1865,1350,Agent 03,2026-10-15,323,reached
+1866,1351,Agent 01,2026-09-28,365,reached
+1867,1352,Agent 01,2026-07-06,225,reached
+1868,1353,Agent 01,2026-03-09,363,reached
+1869,1354,Agent 01,2026-10-20,10,busy
+1870,1354,Agent 01,2026-10-21,14,no answer
+1871,1354,Agent 01,2026-10-22,22,busy
+1872,1355,Agent 01,2026-02-19,8,no answer
+1873,1355,Agent 01,2026-02-20,404,reached
+1874,1356,Agent 04,2026-06-21,402,reached
+1875,1357,Agent 05,2026-06-27,13,busy
+1876,1358,Agent 03,2026-09-12,2,no answer
+1877,1358,Agent 03,2026-09-13,29,no answer
+1878,1359,Agent 02,2026-05-23,10,callback requested
+1879,1360,Agent 05,2026-04-04,86,reached
+1880,1361,Agent 03,2026-10-15,40,reached
+1881,1362,Agent 06,2026-01-23,1,busy
+1882,1362,Agent 06,2026-01-24,6,no answer
+1883,1362,Agent 06,2026-01-25,276,reached
+1884,1363,Agent 06,2026-02-14,22,busy
+1885,1363,Agent 06,2026-02-15,370,reached
+1886,1364,Agent 04,2026-06-26,13,no answer
+1887,1365,Agent 03,2026-10-03,1,no answer
+1888,1365,Agent 03,2026-10-04,63,reached
+1889,1366,Agent 03,2026-04-20,10,no answer
+1890,1367,Agent 05,2026-08-11,320,reached
+1891,1368,Agent 02,2026-06-12,27,callback requested
+1892,1368,Agent 02,2026-06-13,110,reached
+1893,1369,Agent 06,2026-01-26,80,reached
+1894,1370,Agent 05,2026-01-18,15,no answer
+1895,1370,Agent 05,2026-01-19,23,busy
+1896,1370,Agent 05,2026-01-20,347,reached
+1897,1371,Agent 06,2026-01-10,21,busy
+1898,1371,Agent 06,2026-01-11,391,reached
+1899,1372,Agent 02,2026-06-11,28,no answer
+1900,1372,Agent 02,2026-06-12,109,reached
+1901,1373,Agent 06,2026-01-26,408,reached
+1902,1374,Agent 05,2026-06-23,3,busy
+1903,1375,Agent 03,2026-10-30,73,reached
+1904,1376,Agent 01,2026-04-15,56,reached
+1905,1377,Agent 01,2026-02-06,20,no answer
+1906,1377,Agent 01,2026-02-07,355,reached
+1907,1378,Agent 03,2026-10-18,57,reached
+1908,1379,Agent 05,2026-01-31,174,reached
+1909,1380,Agent 02,2026-04-10,231,reached
+1910,1381,Agent 02,2026-06-21,2,no answer
+1911,1382,Agent 02,2026-05-27,71,reached
+1912,1383,Agent 01,2026-02-05,28,callback requested
+1913,1383,Agent 01,2026-02-06,1,callback requested
+1914,1384,Agent 04,2026-09-19,2,no answer
+1915,1385,Agent 01,2026-05-25,17,callback requested
+1916,1386,Agent 05,2026-10-31,163,reached
+1917,1387,Agent 02,2026-02-09,19,callback requested
+1918,1387,Agent 02,2026-02-10,267,reached
+1919,1388,Agent 02,2026-02-20,308,reached
+1920,1389,Agent 04,2026-02-24,210,reached
+1921,1390,Agent 04,2026-03-27,65,reached
+1922,1391,Agent 02,2026-02-04,337,reached
+1923,1392,Agent 01,2026-02-19,123,reached
+1924,1393,Agent 02,2026-03-11,289,reached
+1925,1394,Agent 03,2026-10-23,104,reached
+1926,1395,Agent 06,2026-03-18,223,reached
+1927,1396,Agent 02,2026-09-15,169,reached
+1928,1397,Agent 04,2026-08-22,352,reached
+1929,1398,Agent 05,2026-02-15,2,callback requested
+1930,1398,Agent 05,2026-02-16,27,busy
+1931,1398,Agent 05,2026-02-17,18,no answer
+1932,1399,Agent 06,2026-10-05,18,no answer
+1933,1399,Agent 06,2026-10-06,143,reached
+1934,1400,Agent 03,2026-08-02,12,no answer
+1935,1400,Agent 03,2026-08-03,241,reached
+1936,1401,Agent 05,2026-05-27,12,busy
+1937,1401,Agent 05,2026-05-28,9,callback requested
+1938,1402,Agent 03,2026-11-28,126,reached
+1939,1403,Agent 06,2026-03-12,384,reached
+1940,1404,Agent 05,2026-11-13,7,callback requested
+1941,1404,Agent 05,2026-11-14,2,callback requested
+1942,1405,Agent 03,2026-05-03,30,busy
+1943,1405,Agent 03,2026-05-04,227,reached
+1944,1406,Agent 01,2026-05-04,382,reached
+1945,1407,Agent 06,2026-07-19,272,reached
+1946,1408,Agent 02,2026-08-12,12,busy
+1947,1409,Agent 02,2026-05-24,51,reached
+1948,1410,Agent 01,2026-06-24,230,reached
+1949,1411,Agent 01,2026-08-21,341,reached
+1950,1412,Agent 06,2026-05-16,120,reached
+1951,1413,Agent 04,2026-10-18,30,no answer
+1952,1413,Agent 04,2026-10-19,0,no answer
+1953,1414,Agent 03,2026-03-27,2,busy
+1954,1415,Agent 06,2026-05-24,8,busy
+1955,1415,Agent 06,2026-05-25,388,reached
+1956,1416,Agent 06,2026-01-13,7,no answer
+1957,1416,Agent 06,2026-01-14,14,busy
+1958,1417,Agent 02,2026-08-28,63,reached
+1959,1418,Agent 03,2026-06-16,117,reached
+1960,1419,Agent 06,2026-04-10,333,reached
+1961,1420,Agent 01,2026-09-11,358,reached
+1962,1421,Agent 06,2026-04-06,11,no answer
+1963,1421,Agent 06,2026-04-07,231,reached
+1964,1422,Agent 02,2026-11-24,307,reached
+1965,1423,Agent 02,2026-07-01,299,reached
+1966,1424,Agent 04,2026-01-24,101,reached
+1967,1425,Agent 02,2026-07-22,7,callback requested
+1968,1425,Agent 02,2026-07-23,21,callback requested
+1969,1426,Agent 06,2026-08-11,6,busy
+1970,1426,Agent 06,2026-08-12,174,reached
+1971,1427,Agent 05,2026-01-09,17,busy
+1972,1428,Agent 06,2026-07-01,356,reached
+1973,1429,Agent 06,2026-09-03,68,reached
+1974,1430,Agent 02,2026-10-14,46,reached
+1975,1431,Agent 03,2026-07-24,12,busy
+1976,1431,Agent 03,2026-07-25,414,reached
+1977,1432,Agent 02,2026-11-17,2,busy
+1978,1433,Agent 05,2026-02-16,10,callback requested
+1979,1434,Agent 01,2026-03-12,0,callback requested
+1980,1435,Agent 01,2026-03-18,13,callback requested
+1981,1435,Agent 01,2026-03-19,12,callback requested
+1982,1435,Agent 01,2026-03-20,20,callback requested
+1983,1436,Agent 01,2026-03-26,348,reached
+1984,1437,Agent 04,2026-06-23,318,reached
+1985,1438,Agent 06,2026-06-08,10,busy
+1986,1438,Agent 06,2026-06-09,55,reached
+1987,1439,Agent 02,2026-03-03,218,reached
+1988,1440,Agent 03,2026-09-03,327,reached
+1989,1441,Agent 03,2026-10-21,85,reached
+1990,1442,Agent 03,2026-01-17,152,reached
+1991,1443,Agent 04,2026-08-14,4,busy
+1992,1443,Agent 04,2026-08-15,7,busy
+1993,1443,Agent 04,2026-08-16,65,reached
+1994,1444,Agent 05,2026-03-24,2,no answer
+1995,1444,Agent 05,2026-03-25,9,callback requested
+1996,1445,Agent 03,2026-05-25,209,reached
+1997,1446,Agent 03,2026-11-10,24,no answer
+1998,1446,Agent 03,2026-11-11,30,callback requested
+1999,1447,Agent 03,2026-07-29,376,reached
+2000,1448,Agent 02,2026-11-06,26,callback requested
+2001,1448,Agent 02,2026-11-07,18,callback requested
+2002,1448,Agent 02,2026-11-08,3,busy
+2003,1449,Agent 04,2026-03-08,62,reached
+2004,1450,Agent 04,2026-07-09,104,reached
+2005,1451,Agent 01,2026-03-17,28,no answer
+2006,1451,Agent 01,2026-03-18,3,busy
+2007,1452,Agent 04,2026-07-02,338,reached
+2008,1453,Agent 05,2026-11-09,192,reached
+2009,1454,Agent 05,2026-07-09,248,reached
+2010,1455,Agent 03,2026-07-28,379,reached
+2011,1456,Agent 05,2026-01-15,10,callback requested
+2012,1456,Agent 05,2026-01-16,18,no answer
+2013,1457,Agent 01,2026-11-28,174,reached
+2014,1458,Agent 03,2026-01-25,13,busy
+2015,1458,Agent 03,2026-01-26,132,reached
+2016,1459,Agent 02,2026-11-16,245,reached
+2017,1460,Agent 03,2026-07-29,383,reached
+2018,1461,Agent 04,2026-11-09,69,reached
+2019,1462,Agent 05,2026-05-13,406,reached
+2020,1463,Agent 05,2026-01-09,25,callback requested
+2021,1463,Agent 05,2026-01-10,66,reached
+2022,1464,Agent 06,2026-02-22,13,busy
+2023,1464,Agent 06,2026-02-23,347,reached
+2024,1465,Agent 05,2026-08-14,298,reached
+2025,1466,Agent 05,2026-06-25,170,reached
+2026,1467,Agent 01,2026-04-06,16,no answer
+2027,1468,Agent 05,2026-08-01,14,no answer
+2028,1468,Agent 05,2026-08-02,9,busy
+2029,1469,Agent 05,2026-11-13,416,reached
+2030,1470,Agent 04,2026-05-11,50,reached
+2031,1471,Agent 03,2026-05-14,23,no answer
+2032,1472,Agent 03,2026-08-15,300,reached
+2033,1473,Agent 03,2026-11-11,200,reached
+2034,1474,Agent 06,2026-04-18,177,reached
+2035,1475,Agent 01,2026-08-03,349,reached
+2036,1476,Agent 03,2026-07-30,380,reached
+2037,1477,Agent 02,2026-11-27,24,callback requested
+2038,1477,Agent 02,2026-11-28,13,no answer
+2039,1478,Agent 06,2026-10-10,154,reached
+2040,1479,Agent 06,2026-03-22,30,no answer
+2041,1480,Agent 01,2026-07-10,15,callback requested
+2042,1480,Agent 01,2026-07-11,28,busy
+2043,1480,Agent 01,2026-07-12,338,reached
+2044,1481,Agent 02,2026-01-01,14,busy
+2045,1482,Agent 04,2026-11-23,24,busy
+2046,1482,Agent 04,2026-11-24,13,callback requested
+2047,1482,Agent 04,2026-11-25,9,no answer
+2048,1483,Agent 02,2026-04-02,72,reached
+2049,1484,Agent 05,2026-10-18,118,reached
+2050,1485,Agent 06,2026-09-27,96,reached
+2051,1486,Agent 06,2026-03-28,5,callback requested
+2052,1487,Agent 01,2026-06-14,311,reached
+2053,1488,Agent 04,2026-11-12,1,no answer
+2054,1488,Agent 04,2026-11-13,313,reached
+2055,1489,Agent 05,2026-04-16,6,no answer
+2056,1489,Agent 05,2026-04-17,28,busy
+2057,1489,Agent 05,2026-04-18,10,callback requested
+2058,1490,Agent 02,2026-08-11,78,reached
+2059,1491,Agent 05,2026-04-25,72,reached
+2060,1492,Agent 04,2026-07-17,11,callback requested
+2061,1493,Agent 01,2026-05-17,30,busy
+2062,1493,Agent 01,2026-05-18,275,reached
+2063,1494,Agent 02,2026-10-05,385,reached
+2064,1495,Agent 04,2026-10-01,4,no answer
+2065,1495,Agent 04,2026-10-02,144,reached
+2066,1496,Agent 03,2026-08-11,27,callback requested
+2067,1496,Agent 03,2026-08-12,8,busy
+2068,1497,Agent 03,2026-02-02,0,callback requested
+2069,1497,Agent 03,2026-02-03,14,callback requested
+2070,1498,Agent 05,2026-10-20,25,no answer
+2071,1499,Agent 04,2026-09-23,313,reached
+2072,1500,Agent 05,2026-03-27,3,no answer
+2073,1500,Agent 05,2026-03-28,5,no answer
+2074,1500,Agent 05,2026-03-29,1,busy
+2075,1501,Agent 05,2026-04-02,93,reached
+2076,1502,Agent 01,2026-06-18,19,no answer
+2077,1502,Agent 01,2026-06-19,282,reached
+2078,1503,Agent 02,2026-08-17,387,reached
+2079,1504,Agent 03,2026-07-18,26,no answer
+2080,1504,Agent 03,2026-07-19,21,callback requested
+2081,1505,Agent 06,2026-01-10,369,reached
+2082,1506,Agent 01,2026-01-25,4,busy
+2083,1506,Agent 01,2026-01-26,12,no answer
+2084,1506,Agent 01,2026-01-27,10,callback requested
+2085,1507,Agent 04,2026-03-14,345,reached
+2086,1508,Agent 02,2026-03-05,365,reached
+2087,1509,Agent 04,2026-06-05,7,callback requested
+2088,1509,Agent 04,2026-06-06,5,busy
+2089,1510,Agent 01,2026-03-12,125,reached
+2090,1511,Agent 01,2026-02-04,14,callback requested
+2091,1511,Agent 01,2026-02-05,24,busy
+2092,1511,Agent 01,2026-02-06,368,reached
+2093,1512,Agent 05,2026-06-16,26,callback requested
+2094,1512,Agent 05,2026-06-17,27,callback requested
+2095,1513,Agent 03,2026-11-11,66,reached
+2096,1514,Agent 03,2026-05-18,24,busy
+2097,1514,Agent 03,2026-05-19,264,reached
+2098,1515,Agent 05,2026-08-24,1,no answer
+2099,1516,Agent 01,2026-09-29,6,callback requested
+2100,1517,Agent 01,2026-09-20,325,reached
+2101,1518,Agent 04,2026-04-05,267,reached
+2102,1519,Agent 04,2026-09-20,222,reached
+2103,1520,Agent 06,2026-07-13,9,no answer
+2104,1520,Agent 06,2026-07-14,242,reached
+2105,1521,Agent 01,2026-11-09,58,reached
+2106,1522,Agent 02,2026-06-24,21,busy
+2107,1522,Agent 02,2026-06-25,187,reached
+2108,1523,Agent 06,2026-11-11,229,reached
+2109,1524,Agent 05,2026-02-26,338,reached
+2110,1525,Agent 02,2026-06-03,271,reached
+2111,1526,Agent 03,2026-06-18,294,reached
+2112,1527,Agent 02,2026-11-23,262,reached
+2113,1528,Agent 04,2026-10-03,28,no answer
+2114,1528,Agent 04,2026-10-04,25,callback requested
+2115,1528,Agent 04,2026-10-05,18,callback requested
+2116,1529,Agent 02,2026-10-14,231,reached
+2117,1530,Agent 04,2026-01-07,102,reached
+2118,1531,Agent 05,2026-08-31,102,reached
+2119,1532,Agent 01,2026-09-15,109,reached
+2120,1533,Agent 05,2026-09-12,265,reached
+2121,1534,Agent 02,2026-11-13,204,reached
+2122,1535,Agent 02,2026-02-14,289,reached
+2123,1536,Agent 06,2026-11-11,162,reached
+2124,1537,Agent 06,2026-07-13,130,reached
+2125,1538,Agent 01,2026-01-18,20,busy
+2126,1538,Agent 01,2026-01-19,17,busy
+2127,1538,Agent 01,2026-01-20,29,callback requested
+2128,1539,Agent 01,2026-04-07,149,reached
+2129,1540,Agent 01,2026-05-15,336,reached
+2130,1541,Agent 04,2026-07-25,20,callback requested
+2131,1541,Agent 04,2026-07-26,18,no answer
+2132,1542,Agent 05,2026-09-18,3,busy
+2133,1542,Agent 05,2026-09-19,26,no answer
+2134,1542,Agent 05,2026-09-20,17,busy
+2135,1543,Agent 01,2026-11-25,24,no answer
+2136,1543,Agent 01,2026-11-26,24,busy
+2137,1543,Agent 01,2026-11-27,6,no answer
+2138,1544,Agent 05,2026-09-10,30,busy
+2139,1545,Agent 04,2026-01-08,46,reached
+2140,1546,Agent 01,2026-04-06,125,reached
+2141,1547,Agent 01,2026-11-09,0,no answer
+2142,1547,Agent 01,2026-11-10,183,reached
+2143,1548,Agent 03,2026-07-10,287,reached
+2144,1549,Agent 04,2026-01-15,12,callback requested
+2145,1549,Agent 04,2026-01-16,13,callback requested
+2146,1550,Agent 03,2026-03-15,20,callback requested
+2147,1551,Agent 01,2026-01-19,392,reached
+2148,1552,Agent 06,2026-03-28,211,reached
+2149,1553,Agent 04,2026-10-06,349,reached
+2150,1554,Agent 01,2026-01-14,57,reached
+2151,1555,Agent 05,2026-01-22,4,busy
+2152,1555,Agent 05,2026-01-23,52,reached
+2153,1556,Agent 01,2026-10-19,26,busy
+2154,1556,Agent 01,2026-10-20,171,reached
+2155,1557,Agent 02,2026-04-05,113,reached
+2156,1558,Agent 06,2026-01-09,28,busy
+2157,1559,Agent 06,2026-11-17,13,busy
+2158,1560,Agent 01,2026-03-10,316,reached
+2159,1561,Agent 03,2026-10-02,247,reached
+2160,1562,Agent 05,2026-08-08,234,reached
+2161,1563,Agent 05,2026-04-29,329,reached
+2162,1564,Agent 01,2026-07-26,12,no answer
+2163,1564,Agent 01,2026-07-27,20,callback requested
+2164,1565,Agent 04,2026-05-19,333,reached
+2165,1566,Agent 01,2026-03-28,391,reached
+2166,1567,Agent 02,2026-01-02,167,reached
+2167,1568,Agent 05,2026-09-24,100,reached
+2168,1569,Agent 06,2026-03-19,273,reached
+2169,1570,Agent 05,2026-01-23,193,reached
+2170,1571,Agent 01,2026-01-26,8,callback requested
+2171,1571,Agent 01,2026-01-27,13,no answer
+2172,1572,Agent 01,2026-06-12,8,callback requested
+2173,1572,Agent 01,2026-06-13,112,reached
+2174,1573,Agent 06,2026-01-07,182,reached
+2175,1574,Agent 06,2026-05-20,88,reached
+2176,1575,Agent 02,2026-04-24,4,no answer
+2177,1575,Agent 02,2026-04-25,4,busy
+2178,1576,Agent 06,2026-06-16,6,callback requested
+2179,1577,Agent 01,2026-05-31,30,callback requested
+2180,1577,Agent 01,2026-06-01,399,reached
+2181,1578,Agent 06,2026-06-17,243,reached
+2182,1579,Agent 01,2026-01-28,2,busy
+2183,1579,Agent 01,2026-01-29,410,reached
+2184,1580,Agent 04,2026-02-05,175,reached
+2185,1581,Agent 06,2026-05-13,20,busy
+2186,1581,Agent 06,2026-05-14,113,reached
+2187,1582,Agent 01,2026-11-15,408,reached
+2188,1583,Agent 03,2026-10-13,126,reached
+2189,1584,Agent 02,2026-07-21,25,callback requested
+2190,1585,Agent 03,2026-02-09,14,callback requested
+2191,1585,Agent 03,2026-02-10,25,busy
+2192,1585,Agent 03,2026-02-11,14,busy
+2193,1586,Agent 01,2026-01-19,329,reached
+2194,1587,Agent 02,2026-06-07,17,busy
+2195,1587,Agent 02,2026-06-08,96,reached
+2196,1588,Agent 02,2026-01-09,26,callback requested
+2197,1588,Agent 02,2026-01-10,103,reached
+2198,1589,Agent 04,2026-05-08,212,reached
+2199,1590,Agent 03,2026-10-28,172,reached
+2200,1591,Agent 02,2026-07-09,411,reached
+2201,1592,Agent 05,2026-08-06,413,reached
+2202,1593,Agent 06,2026-04-14,19,callback requested
+2203,1594,Agent 03,2026-09-01,90,reached
+2204,1595,Agent 01,2026-11-19,22,callback requested
+2205,1595,Agent 01,2026-11-20,23,no answer
+2206,1596,Agent 06,2026-08-27,3,callback requested
+2207,1596,Agent 06,2026-08-28,264,reached
+2208,1597,Agent 05,2026-08-16,279,reached
+2209,1598,Agent 04,2026-01-15,280,reached
+2210,1599,Agent 06,2026-07-16,141,reached
+2211,1600,Agent 01,2026-04-04,321,reached
+2212,1601,Agent 03,2026-04-10,26,no answer
+2213,1601,Agent 03,2026-04-11,339,reached
+2214,1602,Agent 04,2026-08-30,2,busy
+2215,1602,Agent 04,2026-08-31,3,callback requested
+2216,1603,Agent 02,2026-02-15,26,busy
+2217,1603,Agent 02,2026-02-16,77,reached
+2218,1604,Agent 06,2026-09-25,395,reached
+2219,1605,Agent 01,2026-04-23,257,reached
+2220,1606,Agent 01,2026-07-13,321,reached
+2221,1607,Agent 03,2026-04-30,48,reached
+2222,1608,Agent 05,2026-10-27,212,reached
+2223,1609,Agent 03,2026-02-20,16,busy
+2224,1609,Agent 03,2026-02-21,225,reached
+2225,1610,Agent 04,2026-01-10,26,callback requested
+2226,1610,Agent 04,2026-01-11,13,busy
+2227,1611,Agent 01,2026-08-24,12,busy
+2228,1611,Agent 01,2026-08-25,15,callback requested
+2229,1612,Agent 01,2026-09-07,28,no answer
+2230,1612,Agent 01,2026-09-08,26,no answer
+2231,1612,Agent 01,2026-09-09,206,reached
+2232,1613,Agent 04,2026-09-28,304,reached
+2233,1614,Agent 06,2026-07-13,401,reached
+2234,1615,Agent 02,2026-04-22,1,callback requested
+2235,1615,Agent 02,2026-04-23,383,reached
+2236,1616,Agent 01,2026-06-21,53,reached
+2237,1617,Agent 01,2026-06-17,44,reached
+2238,1618,Agent 04,2026-09-13,79,reached
+2239,1619,Agent 02,2026-07-26,401,reached
+2240,1620,Agent 03,2026-11-30,13,no answer
+2241,1620,Agent 03,2026-12-01,190,reached
+2242,1621,Agent 05,2026-04-30,257,reached
+2243,1622,Agent 06,2026-07-31,5,busy
+2244,1623,Agent 01,2026-08-19,12,no answer
+2245,1623,Agent 01,2026-08-20,28,busy
+2246,1623,Agent 01,2026-08-21,21,busy
+2247,1624,Agent 04,2026-04-04,97,reached
+2248,1625,Agent 02,2026-10-12,419,reached
+2249,1626,Agent 05,2026-10-09,349,reached
+2250,1627,Agent 02,2026-10-21,192,reached
+2251,1628,Agent 04,2026-07-22,369,reached
+2252,1629,Agent 03,2026-01-12,9,busy
+2253,1630,Agent 01,2026-03-28,92,reached
+2254,1631,Agent 03,2026-06-03,333,reached
+2255,1632,Agent 02,2026-03-30,118,reached
+2256,1633,Agent 03,2026-05-26,247,reached
+2257,1634,Agent 02,2026-04-09,18,no answer
+2258,1634,Agent 02,2026-04-10,43,reached
+2259,1635,Agent 02,2026-05-18,267,reached
+2260,1636,Agent 01,2026-03-02,15,no answer
+2261,1636,Agent 01,2026-03-03,11,callback requested
+2262,1636,Agent 01,2026-03-04,73,reached
+2263,1637,Agent 04,2026-06-25,268,reached
+2264,1638,Agent 03,2026-08-31,8,busy
+2265,1638,Agent 03,2026-09-01,112,reached
+2266,1639,Agent 01,2026-10-20,10,busy
+2267,1639,Agent 01,2026-10-21,1,busy
+2268,1640,Agent 03,2026-07-01,111,reached
+2269,1641,Agent 05,2026-08-25,22,busy
+2270,1642,Agent 03,2026-11-18,5,callback requested
+2271,1642,Agent 03,2026-11-19,9,no answer
+2272,1642,Agent 03,2026-11-20,15,busy
+2273,1643,Agent 02,2026-05-01,3,busy
+2274,1643,Agent 02,2026-05-02,356,reached
+2275,1644,Agent 03,2026-01-30,23,busy
+2276,1644,Agent 03,2026-01-31,138,reached
+2277,1645,Agent 02,2026-07-27,286,reached
+2278,1646,Agent 03,2026-07-11,128,reached
+2279,1647,Agent 06,2026-07-27,136,reached
+2280,1648,Agent 02,2026-05-06,344,reached
+2281,1649,Agent 04,2026-01-01,337,reached
+2282,1650,Agent 01,2026-04-29,334,reached
+2283,1651,Agent 04,2026-02-17,1,callback requested
+2284,1652,Agent 03,2026-07-24,26,busy
+2285,1653,Agent 05,2026-07-01,128,reached
+2286,1654,Agent 06,2026-02-26,369,reached
+2287,1655,Agent 02,2026-02-20,99,reached
+2288,1656,Agent 05,2026-07-05,27,busy
+2289,1656,Agent 05,2026-07-06,19,busy
+2290,1656,Agent 05,2026-07-07,1,callback requested
+2291,1657,Agent 05,2026-10-09,19,busy
+2292,1657,Agent 05,2026-10-10,5,no answer
+2293,1657,Agent 05,2026-10-11,1,no answer
+2294,1658,Agent 03,2026-02-09,211,reached
+2295,1659,Agent 01,2026-03-26,12,no answer
+2296,1659,Agent 01,2026-03-27,13,no answer
+2297,1660,Agent 05,2026-08-11,19,no answer
+2298,1660,Agent 05,2026-08-12,296,reached
+2299,1661,Agent 02,2026-06-14,24,callback requested
+2300,1662,Agent 03,2026-09-08,298,reached
+2301,1663,Agent 04,2026-02-12,28,busy
+2302,1663,Agent 04,2026-02-13,252,reached
+2303,1664,Agent 01,2026-07-08,304,reached
+2304,1665,Agent 02,2026-10-23,60,reached
+2305,1666,Agent 04,2026-01-18,176,reached
+2306,1667,Agent 04,2026-04-19,101,reached
+2307,1668,Agent 05,2026-11-25,16,busy
+2308,1668,Agent 05,2026-11-26,10,busy
+2309,1669,Agent 04,2026-08-30,126,reached
+2310,1670,Agent 06,2026-06-15,26,no answer
+2311,1670,Agent 06,2026-06-16,273,reached
+2312,1671,Agent 06,2026-08-15,71,reached
+2313,1672,Agent 01,2026-08-31,26,callback requested
+2314,1672,Agent 01,2026-09-01,18,callback requested
+2315,1673,Agent 03,2026-04-15,43,reached
+2316,1674,Agent 01,2026-04-16,21,no answer
+2317,1674,Agent 01,2026-04-17,9,busy
+2318,1675,Agent 05,2026-08-03,19,no answer
+2319,1675,Agent 05,2026-08-04,14,callback requested
+2320,1675,Agent 05,2026-08-05,228,reached
+2321,1676,Agent 06,2026-05-23,21,callback requested
+2322,1676,Agent 06,2026-05-24,14,no answer
+2323,1677,Agent 04,2026-11-21,98,reached
+2324,1678,Agent 05,2026-03-14,269,reached
+2325,1679,Agent 03,2026-01-22,316,reached
+2326,1680,Agent 04,2026-10-09,26,busy
+2327,1680,Agent 04,2026-10-10,21,no answer
+2328,1680,Agent 04,2026-10-11,4,busy
+2329,1681,Agent 02,2026-11-25,316,reached
+2330,1682,Agent 04,2026-07-27,108,reached
+2331,1683,Agent 02,2026-08-04,6,busy
+2332,1683,Agent 02,2026-08-05,344,reached
+2333,1684,Agent 04,2026-01-04,378,reached
+2334,1685,Agent 05,2026-01-10,154,reached
+2335,1686,Agent 04,2026-01-31,40,reached
+2336,1687,Agent 03,2026-01-22,16,busy
+2337,1688,Agent 03,2026-01-09,301,reached
+2338,1689,Agent 03,2026-05-22,105,reached
+2339,1690,Agent 05,2026-02-07,30,busy
+2340,1690,Agent 05,2026-02-08,28,callback requested
+2341,1691,Agent 02,2026-03-26,253,reached
+2342,1692,Agent 04,2026-11-09,417,reached
+2343,1693,Agent 04,2026-10-12,11,no answer
+2344,1693,Agent 04,2026-10-13,0,busy
+2345,1694,Agent 03,2026-11-08,6,callback requested
+2346,1695,Agent 01,2026-05-29,29,busy
+2347,1695,Agent 01,2026-05-30,355,reached
+2348,1696,Agent 03,2026-10-16,304,reached
+2349,1697,Agent 01,2026-10-30,383,reached
+2350,1698,Agent 03,2026-11-14,158,reached
+2351,1699,Agent 05,2026-07-25,29,callback requested
+2352,1699,Agent 05,2026-07-26,20,no answer
+2353,1699,Agent 05,2026-07-27,12,busy
+2354,1700,Agent 06,2026-01-02,309,reached
+2355,1701,Agent 03,2026-01-04,171,reached
+2356,1702,Agent 04,2026-02-19,368,reached
+2357,1703,Agent 06,2026-04-02,26,callback requested
+2358,1703,Agent 06,2026-04-03,2,callback requested
+2359,1704,Agent 02,2026-06-02,9,busy
+2360,1704,Agent 02,2026-06-03,24,no answer
+2361,1704,Agent 02,2026-06-04,260,reached
+2362,1705,Agent 01,2026-08-29,25,no answer
+2363,1706,Agent 03,2026-02-15,315,reached
+2364,1707,Agent 05,2026-02-07,318,reached
+2365,1708,Agent 04,2026-07-07,20,no answer
+2366,1708,Agent 04,2026-07-08,282,reached
+2367,1709,Agent 05,2026-05-22,4,callback requested
+2368,1709,Agent 05,2026-05-23,316,reached
+2369,1710,Agent 05,2026-10-11,23,callback requested
+2370,1710,Agent 05,2026-10-12,267,reached
+2371,1711,Agent 01,2026-07-15,144,reached
+2372,1712,Agent 05,2026-08-28,28,callback requested
+2373,1712,Agent 05,2026-08-29,261,reached
+2374,1713,Agent 05,2026-03-28,2,callback requested
+2375,1713,Agent 05,2026-03-29,26,callback requested
+2376,1714,Agent 02,2026-07-19,323,reached
+2377,1715,Agent 01,2026-11-01,390,reached
+2378,1716,Agent 06,2026-01-04,9,busy
+2379,1716,Agent 06,2026-01-05,30,callback requested
+2380,1716,Agent 06,2026-01-06,21,callback requested
+2381,1717,Agent 04,2026-02-07,179,reached
+2382,1718,Agent 03,2026-10-23,23,no answer
+2383,1719,Agent 05,2026-08-18,10,no answer
+2384,1719,Agent 05,2026-08-19,12,no answer
+2385,1719,Agent 05,2026-08-20,242,reached
+2386,1720,Agent 06,2026-02-14,3,callback requested
+2387,1720,Agent 06,2026-02-15,150,reached
+2388,1721,Agent 01,2026-03-15,120,reached
+2389,1722,Agent 02,2026-02-27,1,no answer
+2390,1722,Agent 02,2026-02-28,13,callback requested
+2391,1723,Agent 03,2026-06-14,1,no answer
+2392,1723,Agent 03,2026-06-15,325,reached
+2393,1724,Agent 05,2026-01-09,20,busy
+2394,1724,Agent 05,2026-01-10,148,reached
+2395,1725,Agent 02,2026-11-02,66,reached
+2396,1726,Agent 03,2026-10-05,367,reached
+2397,1727,Agent 03,2026-09-16,0,callback requested
+2398,1728,Agent 04,2026-09-12,265,reached
+2399,1729,Agent 05,2026-06-17,232,reached
+2400,1730,Agent 04,2026-10-26,416,reached
+2401,1731,Agent 03,2026-07-27,103,reached
+2402,1732,Agent 04,2026-07-22,135,reached
+2403,1733,Agent 06,2026-02-21,261,reached
+2404,1734,Agent 02,2026-03-10,1,busy
+2405,1734,Agent 02,2026-03-11,327,reached
+2406,1735,Agent 04,2026-07-12,264,reached
+2407,1736,Agent 06,2026-03-14,334,reached
+2408,1737,Agent 02,2026-09-22,21,busy
+2409,1738,Agent 06,2026-09-05,22,busy
+2410,1738,Agent 06,2026-09-06,1,busy
+2411,1738,Agent 06,2026-09-07,10,busy
+2412,1739,Agent 02,2026-03-05,185,reached
+2413,1740,Agent 06,2026-03-19,144,reached
+2414,1741,Agent 04,2026-06-02,17,no answer
+2415,1741,Agent 04,2026-06-03,161,reached
+2416,1742,Agent 06,2026-05-28,9,callback requested
+2417,1742,Agent 06,2026-05-29,28,no answer
+2418,1743,Agent 03,2026-09-17,331,reached
+2419,1744,Agent 05,2026-07-02,18,busy
+2420,1744,Agent 05,2026-07-03,19,busy
+2421,1744,Agent 05,2026-07-04,6,callback requested
+2422,1745,Agent 04,2026-10-22,8,no answer
+2423,1746,Agent 03,2026-06-10,4,no answer
+2424,1746,Agent 03,2026-06-11,9,busy
+2425,1747,Agent 04,2026-02-21,400,reached
+2426,1748,Agent 05,2026-05-28,398,reached
+2427,1749,Agent 05,2026-09-29,5,callback requested
+2428,1750,Agent 05,2026-09-14,270,reached
+2429,1751,Agent 03,2026-02-04,6,callback requested
+2430,1752,Agent 05,2026-11-03,16,busy
+2431,1753,Agent 04,2026-04-09,4,busy
+2432,1753,Agent 04,2026-04-10,101,reached
+2433,1754,Agent 01,2026-08-03,16,callback requested
+2434,1754,Agent 01,2026-08-04,10,busy
+2435,1754,Agent 01,2026-08-05,30,callback requested
+2436,1755,Agent 02,2026-05-11,237,reached
+2437,1756,Agent 01,2026-07-02,94,reached
+2438,1757,Agent 03,2026-01-03,313,reached
+2439,1758,Agent 06,2026-02-02,28,no answer
+2440,1758,Agent 06,2026-02-03,4,busy
+2441,1758,Agent 06,2026-02-04,20,callback requested
+2442,1759,Agent 01,2026-10-04,351,reached
+2443,1760,Agent 05,2026-08-10,334,reached
+2444,1761,Agent 03,2026-07-19,61,reached
+2445,1762,Agent 01,2026-10-21,8,callback requested
+2446,1762,Agent 01,2026-10-22,18,busy
+2447,1763,Agent 06,2026-11-12,25,no answer
+2448,1764,Agent 03,2026-09-24,137,reached
+2449,1765,Agent 04,2026-08-30,227,reached
+2450,1766,Agent 03,2026-09-25,410,reached
+2451,1767,Agent 05,2026-08-04,259,reached
+2452,1768,Agent 04,2026-05-30,22,no answer
+2453,1769,Agent 06,2026-02-14,14,no answer
+2454,1769,Agent 06,2026-02-15,9,no answer
+2455,1769,Agent 06,2026-02-16,26,busy
+2456,1770,Agent 01,2026-08-04,20,no answer
+2457,1771,Agent 02,2026-03-29,22,no answer
+2458,1771,Agent 02,2026-03-30,10,busy
+2459,1772,Agent 05,2026-05-24,20,no answer
+2460,1772,Agent 05,2026-05-25,15,busy
+2461,1773,Agent 05,2026-10-04,147,reached
+2462,1774,Agent 05,2026-10-25,20,callback requested
+2463,1775,Agent 05,2026-08-15,21,no answer
+2464,1776,Agent 01,2026-04-03,27,callback requested
+2465,1776,Agent 01,2026-04-04,85,reached
+2466,1777,Agent 06,2026-07-18,20,no answer
+2467,1777,Agent 06,2026-07-19,29,no answer
+2468,1778,Agent 05,2026-03-09,12,no answer
+2469,1778,Agent 05,2026-03-10,7,no answer
+2470,1779,Agent 03,2026-11-08,255,reached
+2471,1780,Agent 02,2026-04-08,289,reached
+2472,1781,Agent 03,2026-06-18,14,busy
+2473,1782,Agent 05,2026-04-24,62,reached
+2474,1783,Agent 03,2026-09-05,118,reached
+2475,1784,Agent 03,2026-11-18,20,callback requested
+2476,1784,Agent 03,2026-11-19,19,busy
+2477,1785,Agent 06,2026-05-17,282,reached
+2478,1786,Agent 03,2026-01-12,203,reached
+2479,1787,Agent 04,2026-07-07,21,callback requested
+2480,1787,Agent 04,2026-07-08,264,reached
+2481,1788,Agent 01,2026-06-19,5,callback requested
+2482,1788,Agent 01,2026-06-20,7,no answer
+2483,1788,Agent 01,2026-06-21,86,reached
+2484,1789,Agent 02,2026-10-26,146,reached
+2485,1790,Agent 06,2026-11-20,361,reached
+2486,1791,Agent 02,2026-03-26,2,callback requested
+2487,1791,Agent 02,2026-03-27,28,busy
+2488,1792,Agent 01,2026-10-30,270,reached
+2489,1793,Agent 02,2026-04-14,29,busy
+2490,1794,Agent 01,2026-10-13,347,reached
+2491,1795,Agent 06,2026-07-21,4,no answer
+2492,1796,Agent 05,2026-10-06,264,reached
+2493,1797,Agent 01,2026-08-31,195,reached
+2494,1798,Agent 02,2026-06-29,224,reached
+2495,1799,Agent 04,2026-03-07,222,reached
+2496,1800,Agent 06,2026-04-04,25,busy
+2497,1801,Agent 05,2026-06-15,23,no answer
+2498,1801,Agent 05,2026-06-16,26,no answer
+2499,1802,Agent 04,2026-03-14,40,reached
+2500,1803,Agent 06,2026-02-12,141,reached
+2501,1804,Agent 03,2026-04-20,47,reached
+2502,1805,Agent 05,2026-04-10,66,reached
+2503,1806,Agent 03,2026-02-17,251,reached
+2504,1807,Agent 05,2026-07-27,272,reached
+2505,1808,Agent 04,2026-10-24,30,busy
+2506,1808,Agent 04,2026-10-25,401,reached
+2507,1809,Agent 05,2026-08-10,0,callback requested
+2508,1809,Agent 05,2026-08-11,5,no answer
+2509,1810,Agent 04,2026-07-29,203,reached
+2510,1811,Agent 02,2026-04-16,1,busy
+2511,1812,Agent 01,2026-07-10,379,reached
+2512,1813,Agent 02,2026-10-22,132,reached
+2513,1814,Agent 04,2026-05-26,244,reached
+2514,1815,Agent 04,2026-08-08,338,reached
+2515,1816,Agent 02,2026-05-22,358,reached
+2516,1817,Agent 04,2026-07-26,289,reached
+2517,1818,Agent 05,2026-08-02,229,reached
+2518,1819,Agent 03,2026-07-21,146,reached
+2519,1820,Agent 02,2026-03-20,15,busy
+2520,1820,Agent 02,2026-03-21,9,no answer
+2521,1820,Agent 02,2026-03-22,283,reached
+2522,1821,Agent 02,2026-05-27,166,reached
+2523,1822,Agent 05,2026-08-29,319,reached
+2524,1823,Agent 05,2026-02-12,22,no answer
+2525,1823,Agent 05,2026-02-13,7,no answer
+2526,1823,Agent 05,2026-02-14,146,reached
+2527,1824,Agent 01,2026-02-18,28,callback requested
+2528,1824,Agent 01,2026-02-19,28,callback requested
+2529,1825,Agent 01,2026-05-27,266,reached
+2530,1826,Agent 06,2026-03-26,145,reached
+2531,1827,Agent 05,2026-11-19,16,busy
+2532,1828,Agent 04,2026-05-30,384,reached
+2533,1829,Agent 01,2026-07-19,54,reached
+2534,1830,Agent 01,2026-04-10,283,reached
+2535,1831,Agent 01,2026-05-25,85,reached
+2536,1832,Agent 03,2026-10-06,20,callback requested
+2537,1833,Agent 03,2026-03-24,27,busy
+2538,1834,Agent 01,2026-11-14,142,reached
+2539,1835,Agent 02,2026-06-13,329,reached
+2540,1836,Agent 01,2026-02-10,84,reached
+2541,1837,Agent 01,2026-03-11,306,reached
+2542,1838,Agent 06,2026-06-03,24,no answer
+2543,1838,Agent 06,2026-06-04,13,no answer
+2544,1838,Agent 06,2026-06-05,11,callback requested
+2545,1839,Agent 05,2026-02-10,96,reached
+2546,1840,Agent 01,2026-06-28,211,reached
+2547,1841,Agent 05,2026-05-10,375,reached
+2548,1842,Agent 06,2026-02-03,181,reached
+2549,1843,Agent 05,2026-04-24,361,reached
+2550,1844,Agent 02,2026-07-07,134,reached
+2551,1845,Agent 04,2026-07-07,51,reached
+2552,1846,Agent 04,2026-09-18,302,reached
+2553,1847,Agent 05,2026-11-03,15,no answer
+2554,1848,Agent 05,2026-02-26,7,no answer
+2555,1848,Agent 05,2026-02-27,115,reached
+2556,1849,Agent 02,2026-09-27,1,busy
+2557,1849,Agent 02,2026-09-28,87,reached
+2558,1850,Agent 01,2026-03-01,6,busy
+2559,1850,Agent 01,2026-03-02,266,reached
+2560,1851,Agent 01,2026-08-12,30,busy
+2561,1851,Agent 01,2026-08-13,60,reached
+2562,1852,Agent 01,2026-01-13,30,callback requested
+2563,1852,Agent 01,2026-01-14,194,reached
+2564,1853,Agent 04,2026-10-12,105,reached
+2565,1854,Agent 02,2026-01-12,20,callback requested
+2566,1854,Agent 02,2026-01-13,21,no answer
+2567,1855,Agent 01,2026-04-24,26,no answer
+2568,1855,Agent 01,2026-04-25,18,callback requested
+2569,1855,Agent 01,2026-04-26,209,reached
+2570,1856,Agent 01,2026-10-06,19,busy
+2571,1856,Agent 01,2026-10-07,20,callback requested
+2572,1857,Agent 05,2026-08-08,209,reached
+2573,1858,Agent 01,2026-07-24,154,reached
+2574,1859,Agent 03,2026-04-23,244,reached
+2575,1860,Agent 04,2026-04-03,163,reached
+2576,1861,Agent 03,2026-02-10,209,reached
+2577,1862,Agent 03,2026-10-27,233,reached
+2578,1863,Agent 06,2026-03-15,132,reached
+2579,1864,Agent 04,2026-04-26,349,reached
+2580,1865,Agent 02,2026-11-04,277,reached
+2581,1866,Agent 04,2026-07-15,12,no answer
+2582,1867,Agent 02,2026-10-28,223,reached
+2583,1868,Agent 06,2026-05-05,2,busy
+2584,1868,Agent 06,2026-05-06,1,no answer
+2585,1869,Agent 02,2026-04-05,15,callback requested
+2586,1869,Agent 02,2026-04-06,418,reached
+2587,1870,Agent 02,2026-04-27,151,reached
+2588,1871,Agent 01,2026-05-26,14,no answer
+2589,1872,Agent 02,2026-11-11,13,busy
+2590,1872,Agent 02,2026-11-12,1,busy
+2591,1873,Agent 01,2026-03-06,398,reached
+2592,1874,Agent 05,2026-01-31,240,reached
+2593,1875,Agent 06,2026-08-07,390,reached
+2594,1876,Agent 06,2026-09-22,294,reached
+2595,1877,Agent 06,2026-05-06,315,reached
+2596,1878,Agent 04,2026-06-26,19,busy
+2597,1878,Agent 04,2026-06-27,285,reached
+2598,1879,Agent 06,2026-09-12,28,busy
+2599,1879,Agent 06,2026-09-13,308,reached
+2600,1880,Agent 04,2026-07-21,27,no answer
+2601,1881,Agent 03,2026-04-23,10,busy
+2602,1881,Agent 03,2026-04-24,19,busy
+2603,1881,Agent 03,2026-04-25,8,busy
+2604,1882,Agent 03,2026-10-23,197,reached
+2605,1883,Agent 04,2026-06-17,26,no answer
+2606,1883,Agent 04,2026-06-18,24,busy
+2607,1883,Agent 04,2026-06-19,269,reached
+2608,1884,Agent 05,2026-08-14,2,no answer
+2609,1885,Agent 03,2026-01-03,292,reached
+2610,1886,Agent 02,2026-07-11,274,reached
+2611,1887,Agent 02,2026-05-05,1,callback requested
+2612,1887,Agent 02,2026-05-06,22,callback requested
+2613,1888,Agent 04,2026-01-07,111,reached
+2614,1889,Agent 02,2026-01-14,177,reached
+2615,1890,Agent 05,2026-07-15,19,callback requested
+2616,1891,Agent 03,2026-11-24,4,callback requested
+2617,1891,Agent 03,2026-11-25,229,reached
+2618,1892,Agent 05,2026-07-09,28,callback requested
+2619,1892,Agent 05,2026-07-10,3,no answer
+2620,1892,Agent 05,2026-07-11,12,busy
+2621,1893,Agent 06,2026-01-31,300,reached
+2622,1894,Agent 03,2026-05-04,2,busy
+2623,1895,Agent 05,2026-11-27,298,reached
+2624,1896,Agent 04,2026-02-26,351,reached
+2625,1897,Agent 02,2026-09-05,239,reached
+2626,1898,Agent 04,2026-08-13,6,callback requested
+2627,1898,Agent 04,2026-08-14,73,reached
+2628,1899,Agent 02,2026-07-11,341,reached
+2629,1900,Agent 02,2026-05-07,9,no answer
+2630,1900,Agent 02,2026-05-08,244,reached
+2631,1901,Agent 06,2026-06-19,19,busy
+2632,1901,Agent 06,2026-06-20,26,no answer
+2633,1901,Agent 06,2026-06-21,0,no answer
+2634,1902,Agent 02,2026-09-03,8,no answer
+2635,1902,Agent 02,2026-09-04,366,reached
+2636,1903,Agent 03,2026-08-07,137,reached
+2637,1904,Agent 01,2026-11-24,30,no answer
+2638,1904,Agent 01,2026-11-25,283,reached
+2639,1905,Agent 06,2026-09-04,0,no answer
+2640,1906,Agent 03,2026-03-14,30,callback requested
+2641,1906,Agent 03,2026-03-15,418,reached
+2642,1907,Agent 04,2026-03-03,226,reached
+2643,1908,Agent 01,2026-11-07,6,no answer
+2644,1908,Agent 01,2026-11-08,176,reached
+2645,1909,Agent 04,2026-07-06,4,no answer
+2646,1909,Agent 04,2026-07-07,2,callback requested
+2647,1910,Agent 03,2026-09-02,292,reached
+2648,1911,Agent 01,2026-02-05,44,reached
+2649,1912,Agent 04,2026-06-22,7,no answer
+2650,1912,Agent 04,2026-06-23,299,reached
+2651,1913,Agent 05,2026-07-26,164,reached
+2652,1914,Agent 02,2026-03-21,22,busy
+2653,1915,Agent 02,2026-06-08,28,callback requested
+2654,1916,Agent 01,2026-03-14,195,reached
+2655,1917,Agent 03,2026-05-24,373,reached
+2656,1918,Agent 04,2026-11-03,409,reached
+2657,1919,Agent 06,2026-01-02,369,reached
+2658,1920,Agent 05,2026-04-03,29,no answer
+2659,1921,Agent 02,2026-08-02,25,callback requested
+2660,1922,Agent 03,2026-10-20,27,busy
+2661,1922,Agent 03,2026-10-21,217,reached
+2662,1923,Agent 02,2026-05-06,14,callback requested
+2663,1924,Agent 01,2026-06-07,248,reached
+2664,1925,Agent 04,2026-02-20,21,no answer
+2665,1926,Agent 05,2026-07-03,5,callback requested
+2666,1926,Agent 05,2026-07-04,245,reached
+2667,1927,Agent 01,2026-10-19,242,reached
+2668,1928,Agent 06,2026-10-03,163,reached
+2669,1929,Agent 04,2026-08-27,293,reached
+2670,1930,Agent 01,2026-06-12,3,busy
+2671,1930,Agent 01,2026-06-13,28,no answer
+2672,1930,Agent 01,2026-06-14,10,busy
+2673,1931,Agent 02,2026-10-30,312,reached
+2674,1932,Agent 03,2026-01-23,344,reached
+2675,1933,Agent 06,2026-08-26,112,reached
+2676,1934,Agent 06,2026-09-17,332,reached
+2677,1935,Agent 02,2026-03-24,100,reached
+2678,1936,Agent 06,2026-04-11,20,busy
+2679,1936,Agent 06,2026-04-12,8,no answer
+2680,1937,Agent 06,2026-05-28,2,callback requested
+2681,1937,Agent 06,2026-05-29,9,busy
+2682,1938,Agent 04,2026-05-11,11,no answer
+2683,1939,Agent 03,2026-07-14,11,busy
+2684,1939,Agent 03,2026-07-15,6,callback requested
+2685,1939,Agent 03,2026-07-16,16,busy
+2686,1940,Agent 06,2026-10-08,293,reached
+2687,1941,Agent 04,2026-08-31,9,callback requested
+2688,1942,Agent 02,2026-11-29,19,busy
+2689,1943,Agent 03,2026-06-13,129,reached
+2690,1944,Agent 02,2026-11-05,156,reached
+2691,1945,Agent 03,2026-11-18,255,reached
+2692,1946,Agent 06,2026-01-03,327,reached
+2693,1947,Agent 06,2026-04-30,6,busy
+2694,1947,Agent 06,2026-05-01,409,reached
+2695,1948,Agent 03,2026-03-27,175,reached
+2696,1949,Agent 03,2026-09-11,219,reached
+2697,1950,Agent 05,2026-11-17,284,reached
+2698,1951,Agent 04,2026-01-17,95,reached
+2699,1952,Agent 02,2026-02-14,409,reached
+2700,1953,Agent 04,2026-01-15,375,reached
+2701,1954,Agent 02,2026-02-12,160,reached
+2702,1955,Agent 03,2026-06-21,342,reached
+2703,1956,Agent 02,2026-04-21,16,callback requested
+2704,1956,Agent 02,2026-04-22,16,busy
+2705,1957,Agent 03,2026-11-08,387,reached
+2706,1958,Agent 03,2026-08-15,96,reached
+2707,1959,Agent 01,2026-09-24,354,reached
+2708,1960,Agent 05,2026-09-05,48,reached
+2709,1961,Agent 03,2026-02-02,4,busy
+2710,1961,Agent 03,2026-02-03,23,no answer
+2711,1961,Agent 03,2026-02-04,297,reached
+2712,1962,Agent 05,2026-02-08,287,reached
+2713,1963,Agent 06,2026-05-30,11,no answer
+2714,1963,Agent 06,2026-05-31,8,no answer
+2715,1964,Agent 02,2026-11-27,293,reached
+2716,1965,Agent 05,2026-06-11,161,reached
+2717,1966,Agent 03,2026-07-28,314,reached
+2718,1967,Agent 02,2026-10-09,200,reached
+2719,1968,Agent 01,2026-05-01,160,reached
+2720,1969,Agent 06,2026-07-30,329,reached
+2721,1970,Agent 05,2026-01-07,371,reached
+2722,1971,Agent 03,2026-02-21,7,busy
+2723,1971,Agent 03,2026-02-22,226,reached
+2724,1972,Agent 02,2026-04-21,96,reached
+2725,1973,Agent 03,2026-05-13,242,reached
+2726,1974,Agent 02,2026-08-13,385,reached
+2727,1975,Agent 01,2026-03-10,30,no answer
+2728,1975,Agent 01,2026-03-11,226,reached
+2729,1976,Agent 06,2026-05-27,375,reached
+2730,1977,Agent 04,2026-04-01,191,reached
+2731,1978,Agent 02,2026-11-17,97,reached
+2732,1979,Agent 04,2026-01-14,329,reached
+2733,1980,Agent 02,2026-01-02,348,reached
+2734,1981,Agent 05,2026-04-03,20,callback requested
+2735,1981,Agent 05,2026-04-04,69,reached
+2736,1982,Agent 04,2026-03-16,105,reached
+2737,1983,Agent 01,2026-08-17,10,busy
+2738,1983,Agent 01,2026-08-18,19,callback requested
+2739,1984,Agent 05,2026-08-18,109,reached
+2740,1985,Agent 06,2026-02-18,44,reached
+2741,1986,Agent 01,2026-03-28,14,busy
+2742,1986,Agent 01,2026-03-29,27,callback requested
+2743,1986,Agent 01,2026-03-30,13,no answer
+2744,1987,Agent 05,2026-02-06,393,reached
+2745,1988,Agent 06,2026-01-25,79,reached
+2746,1989,Agent 02,2026-04-10,280,reached
+2747,1990,Agent 03,2026-11-05,222,reached
+2748,1991,Agent 02,2026-11-03,286,reached
+2749,1992,Agent 03,2026-02-24,418,reached
+2750,1993,Agent 01,2026-04-04,317,reached
+2751,1994,Agent 06,2026-10-12,151,reached
+2752,1995,Agent 06,2026-06-22,378,reached
+2753,1996,Agent 01,2026-10-15,15,busy
+2754,1996,Agent 01,2026-10-16,10,no answer
+2755,1996,Agent 01,2026-10-17,13,no answer
+2756,1997,Agent 05,2026-08-29,109,reached
+2757,1998,Agent 02,2026-05-19,7,callback requested
+2758,1998,Agent 02,2026-05-20,13,no answer
+2759,1999,Agent 01,2026-10-06,126,reached
+2760,2000,Agent 06,2026-05-24,264,reached
+2761,2001,Agent 03,2026-08-02,9,no answer
+2762,2001,Agent 03,2026-08-03,19,no answer
+2763,2002,Agent 06,2026-03-10,1,callback requested
+2764,2002,Agent 06,2026-03-11,12,no answer
+2765,2002,Agent 06,2026-03-12,28,callback requested
+2766,2003,Agent 03,2026-04-03,129,reached
+2767,2004,Agent 04,2026-11-04,315,reached
+2768,2005,Agent 06,2026-01-09,183,reached
+2769,2006,Agent 06,2026-04-07,16,callback requested
+2770,2007,Agent 01,2026-09-27,59,reached
+2771,2008,Agent 04,2026-11-14,177,reached
+2772,2009,Agent 06,2026-09-25,26,busy
+2773,2009,Agent 06,2026-09-26,7,no answer
+2774,2010,Agent 05,2026-02-19,103,reached
+2775,2011,Agent 03,2026-05-21,180,reached
+2776,2012,Agent 04,2026-08-19,48,reached
+2777,2013,Agent 04,2026-10-27,2,no answer
+2778,2013,Agent 04,2026-10-28,150,reached
+2779,2014,Agent 03,2026-08-03,17,no answer
+2780,2015,Agent 03,2026-05-14,395,reached
+2781,2016,Agent 03,2026-06-15,402,reached
+2782,2017,Agent 06,2026-05-16,399,reached
+2783,2018,Agent 02,2026-06-19,15,callback requested
+2784,2018,Agent 02,2026-06-20,24,no answer
+2785,2018,Agent 02,2026-06-21,16,busy
+2786,2019,Agent 02,2026-07-28,302,reached
+2787,2020,Agent 02,2026-08-13,352,reached
+2788,2021,Agent 02,2026-09-08,64,reached
+2789,2022,Agent 04,2026-04-21,344,reached
+2790,2023,Agent 02,2026-04-11,284,reached
+2791,2024,Agent 03,2026-08-25,109,reached
+2792,2025,Agent 05,2026-11-06,231,reached
+2793,2026,Agent 02,2026-10-28,169,reached
+2794,2027,Agent 04,2026-05-25,285,reached
+2795,2028,Agent 01,2026-02-08,1,no answer
+2796,2028,Agent 01,2026-02-09,25,no answer
+2797,2029,Agent 04,2026-07-10,188,reached
+2798,2030,Agent 02,2026-06-25,250,reached
+2799,2031,Agent 01,2026-05-14,2,no answer
+2800,2031,Agent 01,2026-05-15,165,reached
+2801,2032,Agent 05,2026-11-03,2,busy
+2802,2032,Agent 05,2026-11-04,92,reached
+2803,2033,Agent 04,2026-02-09,87,reached
+2804,2034,Agent 06,2026-10-26,17,busy
+2805,2034,Agent 06,2026-10-27,19,callback requested
+2806,2035,Agent 05,2026-10-28,22,busy
+2807,2036,Agent 05,2026-04-06,8,busy
+2808,2036,Agent 05,2026-04-07,7,callback requested
+2809,2036,Agent 05,2026-04-08,5,busy
+2810,2037,Agent 01,2026-09-30,270,reached
+2811,2038,Agent 05,2026-06-23,0,no answer
+2812,2039,Agent 06,2026-03-27,222,reached
+2813,2040,Agent 03,2026-09-12,144,reached
+2814,2041,Agent 03,2026-04-11,11,no answer
+2815,2041,Agent 03,2026-04-12,358,reached
+2816,2042,Agent 05,2026-06-17,335,reached
+2817,2043,Agent 01,2026-07-12,315,reached
+2818,2044,Agent 01,2026-10-08,312,reached
+2819,2045,Agent 02,2026-06-09,14,callback requested
+2820,2045,Agent 02,2026-06-10,24,no answer
+2821,2046,Agent 04,2026-04-09,2,busy
+2822,2046,Agent 04,2026-04-10,82,reached
+2823,2047,Agent 01,2026-04-08,312,reached
+2824,2048,Agent 03,2026-06-13,23,no answer
+2825,2048,Agent 03,2026-06-14,28,busy
+2826,2049,Agent 04,2026-11-11,197,reached
+2827,2050,Agent 06,2026-07-15,399,reached
+2828,2051,Agent 04,2026-10-02,21,no answer
+2829,2051,Agent 04,2026-10-03,295,reached
+2830,2052,Agent 04,2026-03-16,333,reached
+2831,2053,Agent 06,2026-11-21,361,reached
+2832,2054,Agent 04,2026-05-17,25,busy
+2833,2054,Agent 04,2026-05-18,277,reached
+2834,2055,Agent 06,2026-01-23,0,callback requested
+2835,2055,Agent 06,2026-01-24,29,no answer
+2836,2055,Agent 06,2026-01-25,12,callback requested
+2837,2056,Agent 02,2026-05-15,8,busy
+2838,2056,Agent 02,2026-05-16,244,reached
+2839,2057,Agent 06,2026-09-15,392,reached
+2840,2058,Agent 05,2026-10-14,412,reached
+2841,2059,Agent 02,2026-07-19,26,no answer
+2842,2059,Agent 02,2026-07-20,3,no answer
+2843,2060,Agent 05,2026-05-22,16,no answer
+2844,2060,Agent 05,2026-05-23,208,reached
+2845,2061,Agent 06,2026-10-19,102,reached
+2846,2062,Agent 05,2026-07-03,68,reached
+2847,2063,Agent 01,2026-10-12,360,reached
+2848,2064,Agent 02,2026-07-08,309,reached
+2849,2065,Agent 02,2026-01-22,412,reached
+2850,2066,Agent 04,2026-05-23,8,callback requested
+2851,2067,Agent 03,2026-11-22,21,busy
+2852,2067,Agent 03,2026-11-23,19,busy
+2853,2067,Agent 03,2026-11-24,22,callback requested
+2854,2068,Agent 01,2026-02-02,120,reached
+2855,2069,Agent 04,2026-05-12,202,reached
+2856,2070,Agent 04,2026-05-02,417,reached
+2857,2071,Agent 01,2026-06-17,183,reached
+2858,2072,Agent 04,2026-07-15,170,reached
+2859,2073,Agent 02,2026-04-11,210,reached
+2860,2074,Agent 04,2026-09-06,48,reached
+2861,2075,Agent 03,2026-07-26,145,reached
+2862,2076,Agent 06,2026-09-29,389,reached
+2863,2077,Agent 06,2026-04-22,10,busy
+2864,2077,Agent 06,2026-04-23,4,callback requested
+2865,2077,Agent 06,2026-04-24,121,reached
+2866,2078,Agent 03,2026-07-22,26,no answer
+2867,2078,Agent 03,2026-07-23,2,busy
+2868,2079,Agent 04,2026-07-11,181,reached
+2869,2080,Agent 03,2026-11-14,165,reached
+2870,2081,Agent 03,2026-07-14,10,busy
+2871,2081,Agent 03,2026-07-15,353,reached
+2872,2082,Agent 04,2026-09-10,30,no answer
+2873,2082,Agent 04,2026-09-11,41,reached
+2874,2083,Agent 06,2026-05-04,277,reached
+2875,2084,Agent 03,2026-08-25,7,busy
+2876,2084,Agent 03,2026-08-26,8,callback requested
+2877,2085,Agent 05,2026-06-22,371,reached
+2878,2086,Agent 03,2026-08-28,114,reached
+2879,2087,Agent 05,2026-06-26,29,busy
+2880,2087,Agent 05,2026-06-27,13,callback requested
+2881,2088,Agent 06,2026-03-02,416,reached
+2882,2089,Agent 04,2026-10-31,292,reached
+2883,2090,Agent 03,2026-06-13,15,no answer
+2884,2090,Agent 03,2026-06-14,22,busy
+2885,2090,Agent 03,2026-06-15,3,no answer
+2886,2091,Agent 01,2026-08-24,24,no answer
+2887,2091,Agent 01,2026-08-25,58,reached
+2888,2092,Agent 04,2026-11-02,243,reached
+2889,2093,Agent 05,2026-10-27,141,reached
+2890,2094,Agent 05,2026-07-28,313,reached
+2891,2095,Agent 01,2026-04-10,349,reached
+2892,2096,Agent 04,2026-07-27,13,callback requested
+2893,2097,Agent 02,2026-01-06,226,reached
+2894,2098,Agent 02,2026-06-25,25,busy
+2895,2099,Agent 05,2026-07-19,4,callback requested
+2896,2100,Agent 02,2026-07-13,18,callback requested
+2897,2100,Agent 02,2026-07-14,26,no answer
+2898,2101,Agent 04,2026-05-16,11,no answer
+2899,2101,Agent 04,2026-05-17,8,busy
+2900,2101,Agent 04,2026-05-18,79,reached
+2901,2102,Agent 04,2026-04-07,145,reached
+2902,2103,Agent 06,2026-08-08,27,busy
+2903,2103,Agent 06,2026-08-09,81,reached
+2904,2104,Agent 02,2026-06-15,266,reached
+2905,2105,Agent 04,2026-05-30,255,reached
+2906,2106,Agent 02,2026-11-06,392,reached
+2907,2107,Agent 05,2026-09-22,296,reached
+2908,2108,Agent 04,2026-06-02,192,reached
+2909,2109,Agent 01,2026-07-18,403,reached
+2910,2110,Agent 01,2026-11-02,417,reached
+2911,2111,Agent 05,2026-07-20,210,reached
+2912,2112,Agent 03,2026-03-29,332,reached
+2913,2113,Agent 01,2026-03-14,7,callback requested
+2914,2114,Agent 01,2026-07-29,15,no answer
+2915,2115,Agent 06,2026-06-26,1,busy
+2916,2115,Agent 06,2026-06-27,4,no answer
+2917,2115,Agent 06,2026-06-28,6,no answer
+2918,2116,Agent 06,2026-09-04,348,reached
+2919,2117,Agent 03,2026-07-30,2,busy
+2920,2117,Agent 03,2026-07-31,397,reached
+2921,2118,Agent 05,2026-06-14,99,reached
+2922,2119,Agent 01,2026-01-05,375,reached
+2923,2120,Agent 01,2026-11-24,175,reached
+2924,2121,Agent 03,2026-06-24,313,reached
+2925,2122,Agent 01,2026-10-05,188,reached
+2926,2123,Agent 03,2026-09-02,334,reached
+2927,2124,Agent 03,2026-08-25,12,no answer
+2928,2124,Agent 03,2026-08-26,9,no answer
+2929,2125,Agent 01,2026-11-08,23,busy
+2930,2125,Agent 01,2026-11-09,12,busy
+2931,2125,Agent 01,2026-11-10,19,callback requested
+2932,2126,Agent 04,2026-10-08,28,busy
+2933,2126,Agent 04,2026-10-09,345,reached
+2934,2127,Agent 04,2026-03-15,267,reached
+2935,2128,Agent 04,2026-03-30,374,reached
+2936,2129,Agent 02,2026-01-27,8,busy
+2937,2129,Agent 02,2026-01-28,245,reached
+2938,2130,Agent 01,2026-07-24,264,reached
+2939,2131,Agent 03,2026-05-05,235,reached
+2940,2132,Agent 03,2026-05-06,25,callback requested
+2941,2132,Agent 03,2026-05-07,125,reached
+2942,2133,Agent 04,2026-06-04,325,reached
+2943,2134,Agent 01,2026-04-03,3,no answer
+2944,2134,Agent 01,2026-04-04,78,reached
+2945,2135,Agent 02,2026-10-31,329,reached
+2946,2136,Agent 01,2026-05-09,18,no answer
+2947,2136,Agent 01,2026-05-10,29,busy
+2948,2137,Agent 02,2026-04-04,49,reached
+2949,2138,Agent 02,2026-01-11,2,no answer
+2950,2139,Agent 03,2026-09-29,1,no answer
+2951,2140,Agent 06,2026-01-10,332,reached
+2952,2141,Agent 04,2026-10-01,6,no answer
+2953,2141,Agent 04,2026-10-02,230,reached
+2954,2142,Agent 06,2026-11-26,172,reached
+2955,2143,Agent 06,2026-09-30,0,busy
+2956,2143,Agent 06,2026-10-01,62,reached
+2957,2144,Agent 06,2026-03-09,106,reached
+2958,2145,Agent 05,2026-08-19,18,busy
+2959,2145,Agent 05,2026-08-20,122,reached
+2960,2146,Agent 01,2026-02-09,9,no answer
+2961,2146,Agent 01,2026-02-10,49,reached
+2962,2147,Agent 03,2026-04-04,13,callback requested
+2963,2147,Agent 03,2026-04-05,106,reached
+2964,2148,Agent 04,2026-08-19,285,reached
+2965,2149,Agent 03,2026-11-15,232,reached
+2966,2150,Agent 06,2026-11-28,8,no answer
+2967,2150,Agent 06,2026-11-29,0,callback requested
+2968,2151,Agent 01,2026-11-17,347,reached
+2969,2152,Agent 04,2026-07-15,56,reached
+2970,2153,Agent 06,2026-01-31,95,reached
+2971,2154,Agent 01,2026-05-13,28,no answer
+2972,2155,Agent 02,2026-04-22,269,reached
+2973,2156,Agent 06,2026-06-15,25,busy
+2974,2156,Agent 06,2026-06-16,82,reached
+2975,2157,Agent 02,2026-06-04,1,no answer
+2976,2157,Agent 02,2026-06-05,19,no answer
+2977,2158,Agent 04,2026-06-03,199,reached
+2978,2159,Agent 06,2026-05-26,292,reached
+2979,2160,Agent 03,2026-10-20,18,callback requested
+2980,2161,Agent 06,2026-10-30,325,reached
+2981,2162,Agent 01,2026-04-24,214,reached
+2982,2163,Agent 02,2026-03-20,331,reached
+2983,2164,Agent 01,2026-06-15,107,reached
+2984,2165,Agent 04,2026-01-28,4,busy
+2985,2165,Agent 04,2026-01-29,371,reached
+2986,2166,Agent 02,2026-07-10,58,reached
+2987,2167,Agent 06,2026-06-26,392,reached
+2988,2168,Agent 03,2026-09-12,240,reached
+2989,2169,Agent 04,2026-05-06,78,reached
+2990,2170,Agent 01,2026-08-23,68,reached
+2991,2171,Agent 04,2026-02-09,0,busy
+2992,2171,Agent 04,2026-02-10,1,callback requested
+2993,2172,Agent 04,2026-02-19,302,reached
+2994,2173,Agent 04,2026-02-28,300,reached
+2995,2174,Agent 04,2026-11-02,10,busy
+2996,2174,Agent 04,2026-11-03,17,callback requested
+2997,2175,Agent 02,2026-09-07,21,no answer
+2998,2175,Agent 02,2026-09-08,14,busy
+2999,2176,Agent 01,2026-08-27,30,no answer
+3000,2176,Agent 01,2026-08-28,65,reached
+3001,2177,Agent 03,2026-02-22,13,no answer
+3002,2177,Agent 03,2026-02-23,8,no answer
+3003,2177,Agent 03,2026-02-24,174,reached
+3004,2178,Agent 01,2026-10-15,195,reached
+3005,2179,Agent 01,2026-09-15,115,reached
+3006,2180,Agent 02,2026-08-29,142,reached
+3007,2181,Agent 01,2026-07-10,92,reached
+3008,2182,Agent 03,2026-06-01,21,no answer
+3009,2183,Agent 06,2026-08-23,233,reached
+3010,2184,Agent 01,2026-01-15,120,reached
+3011,2185,Agent 01,2026-08-13,13,busy
+3012,2185,Agent 01,2026-08-14,16,no answer
+3013,2185,Agent 01,2026-08-15,6,callback requested
+3014,2186,Agent 03,2026-03-21,124,reached
+3015,2187,Agent 01,2026-04-05,1,callback requested
+3016,2187,Agent 01,2026-04-06,29,no answer
+3017,2188,Agent 01,2026-07-31,98,reached
+3018,2189,Agent 03,2026-09-06,13,no answer
+3019,2189,Agent 03,2026-09-07,111,reached
+3020,2190,Agent 02,2026-03-23,318,reached
+3021,2191,Agent 01,2026-06-03,96,reached
+3022,2192,Agent 01,2026-05-15,0,busy
+3023,2192,Agent 01,2026-05-16,52,reached
+3024,2193,Agent 05,2026-03-06,28,no answer
+3025,2193,Agent 05,2026-03-07,13,busy
+3026,2193,Agent 05,2026-03-08,24,callback requested
+3027,2194,Agent 01,2026-04-12,20,callback requested
+3028,2195,Agent 02,2026-03-22,0,callback requested
+3029,2196,Agent 05,2026-05-21,297,reached
+3030,2197,Agent 03,2026-07-19,14,no answer
+3031,2198,Agent 06,2026-05-18,8,busy
+3032,2199,Agent 04,2026-01-02,157,reached
+3033,2200,Agent 03,2026-02-06,270,reached
+3034,2201,Agent 04,2026-05-04,313,reached
+3035,2202,Agent 01,2026-07-18,306,reached
+3036,2203,Agent 05,2026-10-30,46,reached
+3037,2204,Agent 04,2026-08-28,20,no answer
+3038,2205,Agent 01,2026-08-16,266,reached
+3039,2206,Agent 01,2026-05-18,10,busy
+3040,2207,Agent 06,2026-09-23,29,callback requested
+3041,2207,Agent 06,2026-09-24,122,reached
+3042,2208,Agent 03,2026-05-05,18,callback requested
+3043,2209,Agent 04,2026-02-27,14,no answer
+3044,2209,Agent 04,2026-02-28,330,reached
+3045,2210,Agent 02,2026-04-11,21,busy
+3046,2210,Agent 02,2026-04-12,358,reached
+3047,2211,Agent 02,2026-05-21,29,busy
+3048,2211,Agent 02,2026-05-22,29,busy
+3049,2212,Agent 04,2026-04-28,407,reached
+3050,2213,Agent 03,2026-05-15,313,reached
+3051,2214,Agent 03,2026-07-04,407,reached
+3052,2215,Agent 06,2026-10-26,372,reached
+3053,2216,Agent 01,2026-01-29,339,reached
+3054,2217,Agent 01,2026-04-29,20,no answer
+3055,2217,Agent 01,2026-04-30,27,callback requested
+3056,2218,Agent 06,2026-10-15,151,reached
+3057,2219,Agent 04,2026-11-18,10,busy
+3058,2219,Agent 04,2026-11-19,19,no answer
+3059,2219,Agent 04,2026-11-20,76,reached
+3060,2220,Agent 01,2026-09-27,366,reached
+3061,2221,Agent 06,2026-11-18,202,reached
+3062,2222,Agent 01,2026-05-05,18,callback requested
+3063,2222,Agent 01,2026-05-06,5,callback requested
+3064,2223,Agent 04,2026-08-21,276,reached
+3065,2224,Agent 02,2026-06-10,194,reached
+3066,2225,Agent 05,2026-08-11,9,no answer
+3067,2225,Agent 05,2026-08-12,7,no answer
+3068,2225,Agent 05,2026-08-13,171,reached
+3069,2226,Agent 03,2026-06-28,29,callback requested
+3070,2226,Agent 03,2026-06-29,24,no answer
+3071,2227,Agent 05,2026-02-20,239,reached
+3072,2228,Agent 04,2026-07-22,192,reached
+3073,2229,Agent 04,2026-08-28,332,reached
+3074,2230,Agent 02,2026-05-11,285,reached
+3075,2231,Agent 03,2026-07-21,324,reached
+3076,2232,Agent 02,2026-01-17,8,callback requested
+3077,2233,Agent 02,2026-02-26,2,no answer
+3078,2233,Agent 02,2026-02-27,265,reached
+3079,2234,Agent 04,2026-03-10,9,callback requested
+3080,2234,Agent 04,2026-03-11,280,reached
+3081,2235,Agent 02,2026-11-19,10,callback requested
+3082,2236,Agent 03,2026-02-11,315,reached
+3083,2237,Agent 02,2026-08-03,59,reached
+3084,2238,Agent 06,2026-05-21,98,reached
+3085,2239,Agent 04,2026-07-22,19,busy
+3086,2240,Agent 01,2026-05-11,49,reached
+3087,2241,Agent 05,2026-05-28,208,reached
+3088,2242,Agent 06,2026-03-29,100,reached
+3089,2243,Agent 05,2026-08-01,208,reached
+3090,2244,Agent 06,2026-10-10,273,reached
+3091,2245,Agent 06,2026-06-06,386,reached
+3092,2246,Agent 03,2026-09-17,17,callback requested
+3093,2247,Agent 05,2026-10-28,25,busy
+3094,2248,Agent 04,2026-02-04,11,no answer
+3095,2249,Agent 02,2026-01-24,10,busy
+3096,2249,Agent 02,2026-01-25,346,reached
+3097,2250,Agent 05,2026-04-25,250,reached
+3098,2251,Agent 01,2026-10-09,25,no answer
+3099,2251,Agent 01,2026-10-10,21,busy
+3100,2251,Agent 01,2026-10-11,5,no answer
+3101,2252,Agent 04,2026-02-01,388,reached
+3102,2253,Agent 05,2026-04-27,28,busy
+3103,2253,Agent 05,2026-04-28,99,reached
+3104,2254,Agent 05,2026-03-06,12,callback requested
+3105,2254,Agent 05,2026-03-07,6,no answer
+3106,2255,Agent 02,2026-09-20,16,callback requested
+3107,2255,Agent 02,2026-09-21,373,reached
+3108,2256,Agent 01,2026-10-19,340,reached
+3109,2257,Agent 06,2026-11-25,14,no answer
+3110,2258,Agent 03,2026-05-26,3,callback requested
+3111,2258,Agent 03,2026-05-27,29,no answer
+3112,2259,Agent 05,2026-09-22,1,callback requested
+3113,2259,Agent 05,2026-09-23,350,reached
+3114,2260,Agent 02,2026-09-12,12,no answer
+3115,2260,Agent 02,2026-09-13,26,busy
+3116,2261,Agent 02,2026-01-30,14,busy
+3117,2261,Agent 02,2026-01-31,28,no answer
+3118,2262,Agent 05,2026-10-01,141,reached
+3119,2263,Agent 05,2026-10-28,389,reached
+3120,2264,Agent 04,2026-06-11,383,reached
+3121,2265,Agent 01,2026-04-07,78,reached
+3122,2266,Agent 03,2026-08-20,280,reached
+3123,2267,Agent 04,2026-02-26,379,reached
+3124,2268,Agent 04,2026-07-27,317,reached
+3125,2269,Agent 03,2026-05-08,214,reached
+3126,2270,Agent 04,2026-09-13,7,no answer
+3127,2270,Agent 04,2026-09-14,13,busy
+3128,2271,Agent 01,2026-01-15,18,busy
+3129,2271,Agent 01,2026-01-16,378,reached
+3130,2272,Agent 02,2026-02-01,51,reached
+3131,2273,Agent 04,2026-01-13,68,reached
+3132,2274,Agent 04,2026-03-25,372,reached
+3133,2275,Agent 04,2026-11-29,154,reached
+3134,2276,Agent 02,2026-09-19,14,no answer
+3135,2277,Agent 05,2026-10-02,12,no answer
+3136,2277,Agent 05,2026-10-03,121,reached
+3137,2278,Agent 05,2026-10-11,227,reached
+3138,2279,Agent 04,2026-01-10,29,busy
+3139,2280,Agent 06,2026-05-09,47,reached
+3140,2281,Agent 01,2026-08-11,14,callback requested
+3141,2281,Agent 01,2026-08-12,17,no answer
+3142,2281,Agent 01,2026-08-13,244,reached
+3143,2282,Agent 01,2026-11-26,214,reached
+3144,2283,Agent 05,2026-09-21,12,callback requested
+3145,2284,Agent 02,2026-08-27,129,reached
+3146,2285,Agent 06,2026-05-19,349,reached
+3147,2286,Agent 01,2026-08-30,15,busy
+3148,2287,Agent 06,2026-01-29,257,reached
+3149,2288,Agent 06,2026-05-31,2,no answer
+3150,2288,Agent 06,2026-06-01,332,reached
+3151,2289,Agent 06,2026-07-05,116,reached
+3152,2290,Agent 02,2026-11-13,19,no answer
+3153,2291,Agent 06,2026-06-20,271,reached
+3154,2292,Agent 06,2026-11-12,82,reached
+3155,2293,Agent 06,2026-07-07,24,callback requested
+3156,2294,Agent 06,2026-11-08,232,reached
+3157,2295,Agent 04,2026-06-04,192,reached
+3158,2296,Agent 01,2026-09-21,12,callback requested
+3159,2296,Agent 01,2026-09-22,416,reached
+3160,2297,Agent 04,2026-04-18,114,reached
+3161,2298,Agent 06,2026-09-23,13,busy
+3162,2298,Agent 06,2026-09-24,19,callback requested
+3163,2298,Agent 06,2026-09-25,10,callback requested
+3164,2299,Agent 04,2026-03-02,272,reached
+3165,2300,Agent 01,2026-03-21,217,reached
+3166,2301,Agent 05,2026-03-25,27,callback requested
+3167,2301,Agent 05,2026-03-26,352,reached
+3168,2302,Agent 04,2026-06-06,273,reached
+3169,2303,Agent 02,2026-02-11,212,reached
+3170,2304,Agent 04,2026-08-08,341,reached
+3171,2305,Agent 03,2026-08-20,352,reached
+3172,2306,Agent 01,2026-06-18,379,reached
+3173,2307,Agent 01,2026-02-26,15,busy
+3174,2307,Agent 01,2026-02-27,23,busy
+3175,2308,Agent 04,2026-03-11,30,no answer
+3176,2308,Agent 04,2026-03-12,0,busy
+3177,2308,Agent 04,2026-03-13,19,busy
+3178,2309,Agent 01,2026-03-09,167,reached
+3179,2310,Agent 02,2026-05-26,27,no answer
+3180,2310,Agent 02,2026-05-27,93,reached
+3181,2311,Agent 04,2026-10-04,192,reached
+3182,2312,Agent 03,2026-06-01,322,reached
+3183,2313,Agent 05,2026-10-04,26,busy
+3184,2313,Agent 05,2026-10-05,12,busy
+3185,2314,Agent 05,2026-03-22,118,reached
+3186,2315,Agent 04,2026-02-16,27,no answer
+3187,2315,Agent 04,2026-02-17,16,busy
+3188,2316,Agent 05,2026-07-19,5,busy
+3189,2316,Agent 05,2026-07-20,14,callback requested
+3190,2316,Agent 05,2026-07-21,23,no answer
+3191,2317,Agent 05,2026-04-26,13,no answer
+3192,2317,Agent 05,2026-04-27,314,reached
+3193,2318,Agent 04,2026-03-30,15,busy
+3194,2319,Agent 06,2026-10-27,276,reached
+3195,2320,Agent 01,2026-06-09,118,reached
+3196,2321,Agent 06,2026-04-25,1,callback requested
+3197,2321,Agent 06,2026-04-26,93,reached
+3198,2322,Agent 03,2026-07-24,12,busy
+3199,2323,Agent 03,2026-08-09,131,reached
+3200,2324,Agent 05,2026-08-27,7,no answer
+3201,2325,Agent 03,2026-03-23,365,reached
+3202,2326,Agent 02,2026-05-06,409,reached
+3203,2327,Agent 04,2026-10-09,1,no answer
+3204,2328,Agent 04,2026-05-24,365,reached
+3205,2329,Agent 04,2026-07-07,396,reached
+3206,2330,Agent 03,2026-07-08,392,reached
+3207,2331,Agent 03,2026-05-27,122,reached
+3208,2332,Agent 04,2026-09-29,372,reached
+3209,2333,Agent 04,2026-06-01,60,reached
+3210,2334,Agent 04,2026-04-14,30,busy
+3211,2334,Agent 04,2026-04-15,413,reached
+3212,2335,Agent 03,2026-01-05,159,reached
+3213,2336,Agent 05,2026-01-20,284,reached
+3214,2337,Agent 05,2026-05-10,10,no answer
+3215,2337,Agent 05,2026-05-11,44,reached
+3216,2338,Agent 02,2026-05-15,149,reached
+3217,2339,Agent 04,2026-02-14,24,no answer
+3218,2340,Agent 06,2026-04-15,188,reached
+3219,2341,Agent 01,2026-10-12,234,reached
+3220,2342,Agent 06,2026-10-22,151,reached
+3221,2343,Agent 02,2026-08-09,404,reached
+3222,2344,Agent 05,2026-10-16,285,reached
+3223,2345,Agent 01,2026-05-08,292,reached
+3224,2346,Agent 04,2026-06-27,7,no answer
+3225,2346,Agent 04,2026-06-28,233,reached
+3226,2347,Agent 06,2026-09-15,24,callback requested
+3227,2347,Agent 06,2026-09-16,393,reached
+3228,2348,Agent 01,2026-08-06,351,reached
+3229,2349,Agent 02,2026-05-07,95,reached
+3230,2350,Agent 01,2026-05-21,150,reached
+3231,2351,Agent 05,2026-09-27,14,no answer
+3232,2351,Agent 05,2026-09-28,414,reached
+3233,2352,Agent 02,2026-07-11,97,reached
+3234,2353,Agent 02,2026-05-01,22,callback requested
+3235,2354,Agent 02,2026-09-30,170,reached
+3236,2355,Agent 04,2026-09-03,85,reached
+3237,2356,Agent 04,2026-07-24,42,reached
+3238,2357,Agent 02,2026-10-06,234,reached
+3239,2358,Agent 01,2026-04-12,244,reached
+3240,2359,Agent 03,2026-05-13,16,busy
+3241,2360,Agent 01,2026-04-12,10,busy
+3242,2361,Agent 02,2026-01-04,4,no answer
+3243,2361,Agent 02,2026-01-05,30,no answer
+3244,2362,Agent 02,2026-02-20,7,callback requested
+3245,2362,Agent 02,2026-02-21,25,callback requested
+3246,2362,Agent 02,2026-02-22,10,callback requested
+3247,2363,Agent 05,2026-10-21,17,no answer
+3248,2363,Agent 05,2026-10-22,136,reached
+3249,2364,Agent 03,2026-10-15,1,busy
+3250,2364,Agent 03,2026-10-16,255,reached
+3251,2365,Agent 03,2026-04-03,13,busy
+3252,2366,Agent 06,2026-09-01,296,reached
+3253,2367,Agent 03,2026-08-25,18,busy
+3254,2367,Agent 03,2026-08-26,200,reached
+3255,2368,Agent 03,2026-09-21,27,callback requested
+3256,2368,Agent 03,2026-09-22,86,reached
+3257,2369,Agent 06,2026-06-22,1,no answer
+3258,2369,Agent 06,2026-06-23,9,callback requested
+3259,2369,Agent 06,2026-06-24,22,no answer
+3260,2370,Agent 03,2026-06-29,126,reached
+3261,2371,Agent 05,2026-03-05,12,busy
+3262,2371,Agent 05,2026-03-06,273,reached
+3263,2372,Agent 06,2026-02-03,25,callback requested
+3264,2372,Agent 06,2026-02-04,29,no answer
+3265,2372,Agent 06,2026-02-05,15,no answer
+3266,2373,Agent 04,2026-05-12,92,reached
+3267,2374,Agent 02,2026-06-04,16,callback requested
+3268,2374,Agent 02,2026-06-05,24,callback requested
+3269,2374,Agent 02,2026-06-06,5,callback requested
+3270,2375,Agent 06,2026-09-11,101,reached
+3271,2376,Agent 06,2026-10-12,15,busy
+3272,2376,Agent 06,2026-10-13,1,callback requested
+3273,2376,Agent 06,2026-10-14,12,callback requested
+3274,2377,Agent 06,2026-04-15,14,busy
+3275,2377,Agent 06,2026-04-16,197,reached
+3276,2378,Agent 06,2026-08-30,1,busy
+3277,2378,Agent 06,2026-08-31,16,busy
+3278,2379,Agent 06,2026-08-11,401,reached
+3279,2380,Agent 06,2026-08-11,249,reached
+3280,2381,Agent 03,2026-05-18,281,reached
+3281,2382,Agent 05,2026-05-19,60,reached
+3282,2383,Agent 04,2026-11-10,21,busy
+3283,2384,Agent 01,2026-11-10,23,no answer
+3284,2384,Agent 01,2026-11-11,211,reached
+3285,2385,Agent 03,2026-03-04,364,reached
+3286,2386,Agent 04,2026-11-04,151,reached
+3287,2387,Agent 05,2026-04-29,15,no answer
+3288,2387,Agent 05,2026-04-30,10,no answer
+3289,2387,Agent 05,2026-05-01,3,no answer
+3290,2388,Agent 06,2026-01-28,375,reached
+3291,2389,Agent 02,2026-03-05,244,reached
+3292,2390,Agent 01,2026-05-18,403,reached
+3293,2391,Agent 05,2026-07-17,9,busy
+3294,2391,Agent 05,2026-07-18,11,callback requested
+3295,2391,Agent 05,2026-07-19,412,reached
+3296,2392,Agent 02,2026-08-26,205,reached
+3297,2393,Agent 05,2026-04-15,6,callback requested
+3298,2393,Agent 05,2026-04-16,1,callback requested
+3299,2393,Agent 05,2026-04-17,273,reached
+3300,2394,Agent 02,2026-02-11,301,reached
+3301,2395,Agent 06,2026-01-16,417,reached
+3302,2396,Agent 03,2026-09-11,330,reached
+3303,2397,Agent 05,2026-02-15,115,reached
+3304,2398,Agent 04,2026-05-04,7,busy
+3305,2399,Agent 01,2026-04-13,13,busy
+3306,2400,Agent 01,2026-09-20,86,reached
+3307,2401,Agent 02,2026-06-29,400,reached
+3308,2402,Agent 05,2026-04-20,89,reached
+3309,2403,Agent 06,2026-01-12,9,busy
+3310,2403,Agent 06,2026-01-13,24,busy
+3311,2403,Agent 06,2026-01-14,20,callback requested
+3312,2404,Agent 03,2026-02-16,21,callback requested
+3313,2404,Agent 03,2026-02-17,141,reached
+3314,2405,Agent 01,2026-01-08,8,callback requested
+3315,2405,Agent 01,2026-01-09,334,reached
+3316,2406,Agent 04,2026-10-09,10,callback requested
+3317,2406,Agent 04,2026-10-10,333,reached
+3318,2407,Agent 03,2026-08-19,16,callback requested
+3319,2407,Agent 03,2026-08-20,267,reached
+3320,2408,Agent 05,2026-01-21,162,reached
+3321,2409,Agent 06,2026-03-26,8,busy
+3322,2410,Agent 01,2026-07-02,0,no answer
+3323,2410,Agent 01,2026-07-03,63,reached
+3324,2411,Agent 05,2026-01-31,275,reached
+3325,2412,Agent 01,2026-06-23,22,busy
+3326,2412,Agent 01,2026-06-24,219,reached
+3327,2413,Agent 06,2026-01-23,153,reached
+3328,2414,Agent 05,2026-06-10,18,no answer
+3329,2415,Agent 01,2026-02-05,30,no answer
+3330,2415,Agent 01,2026-02-06,231,reached
+3331,2416,Agent 05,2026-03-01,28,no answer
+3332,2416,Agent 05,2026-03-02,101,reached
+3333,2417,Agent 04,2026-09-10,199,reached
+3334,2418,Agent 05,2026-07-07,13,callback requested
+3335,2418,Agent 05,2026-07-08,342,reached
+3336,2419,Agent 02,2026-01-22,149,reached
+3337,2420,Agent 02,2026-08-18,74,reached
+3338,2421,Agent 04,2026-10-31,87,reached
+3339,2422,Agent 06,2026-03-09,6,no answer
+3340,2422,Agent 06,2026-03-10,206,reached
+3341,2423,Agent 04,2026-03-19,19,busy
+3342,2423,Agent 04,2026-03-20,376,reached
+3343,2424,Agent 05,2026-07-27,5,busy
+3344,2424,Agent 05,2026-07-28,112,reached
+3345,2425,Agent 01,2026-10-13,248,reached
+3346,2426,Agent 03,2026-01-20,174,reached
+3347,2427,Agent 03,2026-09-14,8,busy
+3348,2427,Agent 03,2026-09-15,261,reached
+3349,2428,Agent 05,2026-01-21,9,no answer
+3350,2429,Agent 04,2026-11-30,24,callback requested
+3351,2430,Agent 05,2026-06-26,15,busy
+3352,2431,Agent 06,2026-07-12,391,reached
+3353,2432,Agent 02,2026-10-04,345,reached
+3354,2433,Agent 06,2026-07-31,233,reached
+3355,2434,Agent 04,2026-03-09,115,reached
+3356,2435,Agent 03,2026-09-25,5,busy
+3357,2435,Agent 03,2026-09-26,68,reached
+3358,2436,Agent 03,2026-04-12,29,busy
+3359,2436,Agent 03,2026-04-13,208,reached
+3360,2437,Agent 06,2026-03-05,336,reached
+3361,2438,Agent 01,2026-05-24,8,no answer
+3362,2438,Agent 01,2026-05-25,21,no answer
+3363,2438,Agent 01,2026-05-26,28,busy
+3364,2439,Agent 02,2026-02-19,87,reached
+3365,2440,Agent 01,2026-10-18,249,reached
+3366,2441,Agent 03,2026-09-16,27,busy
+3367,2441,Agent 03,2026-09-17,149,reached
+3368,2442,Agent 04,2026-11-17,105,reached
+3369,2443,Agent 06,2026-10-13,167,reached
+3370,2444,Agent 02,2026-01-04,233,reached
+3371,2445,Agent 06,2026-09-14,360,reached
+3372,2446,Agent 03,2026-11-06,109,reached
+3373,2447,Agent 02,2026-01-02,186,reached
+3374,2448,Agent 03,2026-04-15,3,busy
+3375,2448,Agent 03,2026-04-16,27,callback requested
+3376,2449,Agent 04,2026-03-26,0,no answer
+3377,2449,Agent 04,2026-03-27,6,callback requested
+3378,2450,Agent 06,2026-10-05,16,callback requested
+3379,2450,Agent 06,2026-10-06,87,reached
+3380,2451,Agent 02,2026-03-01,6,busy
+3381,2451,Agent 02,2026-03-02,152,reached
+3382,2452,Agent 01,2026-03-24,175,reached
+3383,2453,Agent 03,2026-09-26,281,reached
+3384,2454,Agent 04,2026-06-30,30,busy
+3385,2455,Agent 06,2026-11-27,27,no answer
+3386,2456,Agent 04,2026-03-10,145,reached
+3387,2457,Agent 05,2026-03-27,28,no answer
+3388,2458,Agent 06,2026-05-16,336,reached
+3389,2459,Agent 04,2026-06-29,54,reached
+3390,2460,Agent 01,2026-06-07,232,reached
+3391,2461,Agent 03,2026-10-10,358,reached
+3392,2462,Agent 03,2026-10-23,306,reached
+3393,2463,Agent 01,2026-04-17,18,no answer
+3394,2464,Agent 03,2026-04-02,351,reached
+3395,2465,Agent 01,2026-02-11,40,reached
+3396,2466,Agent 02,2026-02-08,411,reached
+3397,2467,Agent 01,2026-06-09,7,busy
+3398,2467,Agent 01,2026-06-10,12,no answer
+3399,2467,Agent 01,2026-06-11,12,callback requested
+3400,2468,Agent 05,2026-07-21,5,busy
+3401,2468,Agent 05,2026-07-22,21,no answer
+3402,2469,Agent 04,2026-03-23,27,callback requested
+3403,2469,Agent 04,2026-03-24,11,busy
+3404,2470,Agent 01,2026-03-02,89,reached
+3405,2471,Agent 04,2026-01-03,322,reached
+3406,2472,Agent 06,2026-11-06,27,busy
+3407,2472,Agent 06,2026-11-07,9,callback requested
+3408,2472,Agent 06,2026-11-08,29,callback requested
+3409,2473,Agent 04,2026-04-13,257,reached
+3410,2474,Agent 06,2026-07-18,175,reached
+3411,2475,Agent 04,2026-05-10,169,reached
+3412,2476,Agent 03,2026-09-26,359,reached
+3413,2477,Agent 04,2026-09-26,413,reached
+3414,2478,Agent 04,2026-11-04,29,callback requested
+3415,2478,Agent 04,2026-11-05,54,reached
+3416,2479,Agent 04,2026-04-22,92,reached
+3417,2480,Agent 06,2026-10-25,242,reached
+3418,2481,Agent 02,2026-04-22,15,callback requested
+3419,2482,Agent 05,2026-05-26,361,reached
+3420,2483,Agent 01,2026-07-20,283,reached
+3421,2484,Agent 01,2026-08-07,268,reached
+3422,2485,Agent 01,2026-06-26,54,reached
+3423,2486,Agent 01,2026-11-22,5,callback requested
+3424,2486,Agent 01,2026-11-23,408,reached
+3425,2487,Agent 03,2026-07-06,3,callback requested
+3426,2487,Agent 03,2026-07-07,29,no answer
+3427,2488,Agent 06,2026-09-16,25,callback requested
+3428,2488,Agent 06,2026-09-17,11,callback requested
+3429,2489,Agent 04,2026-09-28,311,reached
+3430,2490,Agent 03,2026-08-25,22,busy
+3431,2490,Agent 03,2026-08-26,28,busy
+3432,2490,Agent 03,2026-08-27,106,reached
+3433,2491,Agent 05,2026-09-17,7,busy
+3434,2491,Agent 05,2026-09-18,13,no answer
+3435,2492,Agent 03,2026-05-14,23,busy
+3436,2492,Agent 03,2026-05-15,6,no answer
+3437,2493,Agent 01,2026-06-25,23,no answer
+3438,2493,Agent 01,2026-06-26,145,reached
+3439,2494,Agent 02,2026-04-23,165,reached
+3440,2495,Agent 05,2026-03-02,21,no answer
+3441,2495,Agent 05,2026-03-03,0,no answer
+3442,2496,Agent 03,2026-01-03,312,reached
+3443,2497,Agent 06,2026-01-17,217,reached
+3444,2498,Agent 04,2026-11-04,4,callback requested
+3445,2498,Agent 04,2026-11-05,406,reached
+3446,2499,Agent 04,2026-03-16,27,busy
+3447,2499,Agent 04,2026-03-17,221,reached
+3448,2500,Agent 04,2026-08-03,213,reached
+3449,2501,Agent 05,2026-06-18,21,no answer
+3450,2501,Agent 05,2026-06-19,26,no answer
+3451,2502,Agent 06,2026-06-16,13,busy
+3452,2502,Agent 06,2026-06-17,7,no answer
+3453,2503,Agent 03,2026-11-04,27,no answer
+3454,2503,Agent 03,2026-11-05,404,reached
+3455,2504,Agent 06,2026-09-12,9,busy
+3456,2505,Agent 06,2026-10-28,15,no answer
+3457,2505,Agent 06,2026-10-29,185,reached
+3458,2506,Agent 06,2026-08-02,13,no answer
+3459,2506,Agent 06,2026-08-03,21,no answer
+3460,2506,Agent 06,2026-08-04,21,busy
+3461,2507,Agent 01,2026-03-28,50,reached
+3462,2508,Agent 03,2026-04-12,20,callback requested
+3463,2508,Agent 03,2026-04-13,92,reached
+3464,2509,Agent 02,2026-05-29,226,reached
+3465,2510,Agent 02,2026-07-10,16,busy
+3466,2510,Agent 02,2026-07-11,353,reached
+3467,2511,Agent 03,2026-04-13,15,callback requested
+3468,2512,Agent 05,2026-04-29,21,callback requested
+3469,2512,Agent 05,2026-04-30,21,no answer
+3470,2513,Agent 05,2026-10-07,11,no answer
+3471,2513,Agent 05,2026-10-08,322,reached
+3472,2514,Agent 01,2026-01-17,161,reached
+3473,2515,Agent 01,2026-05-01,30,callback requested
+3474,2515,Agent 01,2026-05-02,312,reached
+3475,2516,Agent 04,2026-08-20,23,no answer
+3476,2517,Agent 03,2026-04-06,412,reached
+3477,2518,Agent 06,2026-03-27,19,busy
+3478,2518,Agent 06,2026-03-28,16,busy
+3479,2519,Agent 03,2026-05-20,268,reached
+3480,2520,Agent 05,2026-06-21,263,reached
+3481,2521,Agent 04,2026-10-26,24,busy
+3482,2521,Agent 04,2026-10-27,12,busy
+3483,2521,Agent 04,2026-10-28,305,reached
+3484,2522,Agent 06,2026-11-29,135,reached
+3485,2523,Agent 03,2026-01-28,251,reached
+3486,2524,Agent 03,2026-06-18,21,busy
+3487,2525,Agent 03,2026-08-24,220,reached
+3488,2526,Agent 03,2026-11-05,14,no answer
+3489,2526,Agent 03,2026-11-06,250,reached
+3490,2527,Agent 02,2026-02-14,91,reached
+3491,2528,Agent 05,2026-09-28,214,reached
+3492,2529,Agent 01,2026-10-06,135,reached
+3493,2530,Agent 02,2026-09-08,6,no answer
+3494,2530,Agent 02,2026-09-09,89,reached
+3495,2531,Agent 02,2026-11-05,375,reached
+3496,2532,Agent 02,2026-08-31,259,reached
+3497,2533,Agent 01,2026-11-18,3,busy
+3498,2533,Agent 01,2026-11-19,259,reached
+3499,2534,Agent 03,2026-04-13,119,reached
+3500,2535,Agent 04,2026-08-06,153,reached
+3501,2536,Agent 03,2026-08-21,111,reached
+3502,2537,Agent 06,2026-06-10,27,callback requested
+3503,2538,Agent 04,2026-02-08,236,reached
+3504,2539,Agent 05,2026-04-28,9,callback requested
+3505,2539,Agent 05,2026-04-29,10,callback requested
+3506,2540,Agent 05,2026-06-01,1,no answer
+3507,2540,Agent 05,2026-06-02,130,reached
+3508,2541,Agent 06,2026-02-26,75,reached
+3509,2542,Agent 01,2026-01-26,226,reached
+3510,2543,Agent 03,2026-06-04,335,reached
+3511,2544,Agent 01,2026-11-24,178,reached
+3512,2545,Agent 06,2026-04-25,14,no answer
+3513,2545,Agent 06,2026-04-26,11,callback requested
+3514,2546,Agent 01,2026-07-01,24,callback requested
+3515,2547,Agent 03,2026-07-05,6,callback requested
+3516,2547,Agent 03,2026-07-06,373,reached
+3517,2548,Agent 03,2026-06-03,362,reached
+3518,2549,Agent 04,2026-01-11,173,reached
+3519,2550,Agent 06,2026-04-04,0,busy
+3520,2550,Agent 06,2026-04-05,21,callback requested
+3521,2551,Agent 01,2026-03-02,26,busy
+3522,2551,Agent 01,2026-03-03,372,reached
+3523,2552,Agent 02,2026-03-11,52,reached
+3524,2553,Agent 01,2026-05-23,106,reached
+3525,2554,Agent 06,2026-11-04,6,busy
+3526,2555,Agent 01,2026-10-31,101,reached
+3527,2556,Agent 03,2026-09-29,222,reached
+3528,2557,Agent 05,2026-03-03,8,busy
+3529,2557,Agent 05,2026-03-04,15,busy
+3530,2558,Agent 05,2026-06-20,237,reached
+3531,2559,Agent 01,2026-11-10,20,busy
+3532,2559,Agent 01,2026-11-11,12,no answer
+3533,2560,Agent 05,2026-04-07,361,reached
+3534,2561,Agent 02,2026-09-21,209,reached
+3535,2562,Agent 04,2026-05-10,120,reached
+3536,2563,Agent 02,2026-03-07,275,reached
+3537,2564,Agent 04,2026-07-11,378,reached
+3538,2565,Agent 02,2026-06-04,166,reached
+3539,2566,Agent 05,2026-03-14,57,reached
+3540,2567,Agent 03,2026-08-02,91,reached
+3541,2568,Agent 04,2026-10-21,8,busy
+3542,2568,Agent 04,2026-10-22,25,no answer
+3543,2569,Agent 05,2026-08-31,339,reached
+3544,2570,Agent 05,2026-08-01,119,reached
+3545,2571,Agent 05,2026-06-07,406,reached
+3546,2572,Agent 04,2026-05-27,29,busy
+3547,2573,Agent 01,2026-04-29,403,reached
+3548,2574,Agent 01,2026-08-16,236,reached
+3549,2575,Agent 01,2026-08-02,1,no answer
+3550,2575,Agent 01,2026-08-03,3,busy
+3551,2575,Agent 01,2026-08-04,212,reached
+3552,2576,Agent 06,2026-02-24,61,reached
+3553,2577,Agent 03,2026-05-19,240,reached
+3554,2578,Agent 01,2026-06-18,99,reached
+3555,2579,Agent 03,2026-04-01,339,reached
+3556,2580,Agent 03,2026-09-15,83,reached
+3557,2581,Agent 03,2026-03-28,26,no answer
+3558,2582,Agent 05,2026-09-17,16,callback requested
+3559,2583,Agent 06,2026-10-05,103,reached
+3560,2584,Agent 06,2026-10-23,98,reached
+3561,2585,Agent 02,2026-04-22,28,no answer
+3562,2586,Agent 01,2026-03-06,5,busy
+3563,2586,Agent 01,2026-03-07,26,busy
+3564,2586,Agent 01,2026-03-08,164,reached
+3565,2587,Agent 03,2026-03-23,15,busy
+3566,2588,Agent 06,2026-11-21,258,reached
+3567,2589,Agent 04,2026-09-07,131,reached
+3568,2590,Agent 03,2026-02-07,22,callback requested
+3569,2590,Agent 03,2026-02-08,9,no answer
+3570,2591,Agent 01,2026-08-12,27,busy
+3571,2591,Agent 01,2026-08-13,410,reached
+3572,2592,Agent 06,2026-02-22,29,no answer
+3573,2592,Agent 06,2026-02-23,138,reached
+3574,2593,Agent 04,2026-01-21,273,reached
+3575,2594,Agent 01,2026-02-11,81,reached
+3576,2595,Agent 04,2026-01-02,322,reached
+3577,2596,Agent 04,2026-04-12,252,reached
+3578,2597,Agent 03,2026-10-10,28,no answer
+3579,2598,Agent 02,2026-01-18,337,reached
+3580,2599,Agent 03,2026-02-24,415,reached
+3581,2600,Agent 02,2026-03-14,26,busy
+3582,2601,Agent 02,2026-04-21,72,reached
+3583,2602,Agent 03,2026-08-15,122,reached
+3584,2603,Agent 02,2026-02-06,3,no answer
+3585,2603,Agent 02,2026-02-07,16,callback requested
+3586,2604,Agent 03,2026-10-25,312,reached
+3587,2605,Agent 01,2026-01-20,78,reached
+3588,2606,Agent 04,2026-02-02,25,callback requested
+3589,2606,Agent 04,2026-02-03,24,no answer
+3590,2607,Agent 01,2026-04-18,380,reached
+3591,2608,Agent 04,2026-07-04,242,reached
+3592,2609,Agent 06,2026-08-22,115,reached
+3593,2610,Agent 06,2026-08-26,79,reached
+3594,2611,Agent 04,2026-09-09,6,no answer
+3595,2611,Agent 04,2026-09-10,277,reached
+3596,2612,Agent 02,2026-11-11,182,reached
+3597,2613,Agent 03,2026-09-14,417,reached
+3598,2614,Agent 04,2026-10-24,360,reached
+3599,2615,Agent 05,2026-02-24,4,callback requested
+3600,2616,Agent 05,2026-04-04,55,reached
+3601,2617,Agent 01,2026-08-28,182,reached
+3602,2618,Agent 02,2026-06-13,24,busy
+3603,2618,Agent 02,2026-06-14,22,callback requested
+3604,2618,Agent 02,2026-06-15,14,busy
+3605,2619,Agent 02,2026-11-26,59,reached
+3606,2620,Agent 05,2026-06-08,12,busy
+3607,2620,Agent 05,2026-06-09,267,reached
+3608,2621,Agent 05,2026-08-07,179,reached
+3609,2622,Agent 04,2026-08-29,14,callback requested
+3610,2622,Agent 04,2026-08-30,47,reached
+3611,2623,Agent 01,2026-08-26,256,reached
+3612,2624,Agent 06,2026-01-31,156,reached
+3613,2625,Agent 05,2026-10-21,185,reached
+3614,2626,Agent 01,2026-02-17,109,reached
+3615,2627,Agent 02,2026-08-26,0,no answer
+3616,2628,Agent 02,2026-07-01,392,reached
+3617,2629,Agent 02,2026-03-05,98,reached
+3618,2630,Agent 02,2026-07-25,105,reached
+3619,2631,Agent 04,2026-05-06,24,busy
+3620,2631,Agent 04,2026-05-07,103,reached
+3621,2632,Agent 05,2026-06-09,17,no answer
+3622,2633,Agent 03,2026-10-02,11,callback requested
+3623,2634,Agent 06,2026-06-09,217,reached
+3624,2635,Agent 06,2026-11-18,212,reached
+3625,2636,Agent 06,2026-08-19,29,busy
+3626,2637,Agent 04,2026-09-05,239,reached
+3627,2638,Agent 01,2026-07-17,9,busy
+3628,2638,Agent 01,2026-07-18,30,no answer
+3629,2638,Agent 01,2026-07-19,11,busy
+3630,2639,Agent 05,2026-06-30,91,reached
+3631,2640,Agent 03,2026-04-12,18,no answer
+3632,2641,Agent 04,2026-10-16,22,no answer
+3633,2641,Agent 04,2026-10-17,3,no answer
+3634,2641,Agent 04,2026-10-18,6,no answer
+3635,2642,Agent 06,2026-10-27,8,callback requested
+3636,2642,Agent 06,2026-10-28,14,no answer
+3637,2643,Agent 01,2026-09-13,29,busy
+3638,2643,Agent 01,2026-09-14,22,callback requested
+3639,2644,Agent 01,2026-03-30,403,reached
+3640,2645,Agent 06,2026-05-24,27,busy
+3641,2646,Agent 03,2026-01-16,21,busy
+3642,2647,Agent 01,2026-03-04,107,reached
+3643,2648,Agent 06,2026-06-23,22,callback requested
+3644,2649,Agent 02,2026-11-16,157,reached
+3645,2650,Agent 04,2026-10-24,0,no answer
+3646,2650,Agent 04,2026-10-25,40,reached
+3647,2651,Agent 06,2026-09-25,6,busy
+3648,2651,Agent 06,2026-09-26,11,no answer
+3649,2652,Agent 01,2026-10-14,153,reached
+3650,2653,Agent 04,2026-04-27,30,busy
+3651,2653,Agent 04,2026-04-28,199,reached
+3652,2654,Agent 03,2026-11-07,49,reached
+3653,2655,Agent 02,2026-03-04,5,busy
+3654,2655,Agent 02,2026-03-05,369,reached
+3655,2656,Agent 03,2026-11-14,14,no answer
+3656,2656,Agent 03,2026-11-15,357,reached
+3657,2657,Agent 01,2026-11-06,415,reached
+3658,2658,Agent 06,2026-06-28,389,reached
+3659,2659,Agent 01,2026-06-01,251,reached
+3660,2660,Agent 01,2026-10-04,197,reached
+3661,2661,Agent 01,2026-05-13,21,busy
+3662,2662,Agent 01,2026-08-06,324,reached
+3663,2663,Agent 06,2026-07-04,84,reached
+3664,2664,Agent 01,2026-09-16,315,reached
+3665,2665,Agent 03,2026-10-22,386,reached
+3666,2666,Agent 01,2026-05-19,341,reached
+3667,2667,Agent 04,2026-10-29,21,no answer
+3668,2667,Agent 04,2026-10-30,5,callback requested
+3669,2668,Agent 04,2026-04-05,322,reached
+3670,2669,Agent 03,2026-04-30,238,reached
+3671,2670,Agent 04,2026-10-03,145,reached
+3672,2671,Agent 02,2026-10-29,19,busy
+3673,2672,Agent 04,2026-01-23,182,reached
+3674,2673,Agent 01,2026-09-07,82,reached
+3675,2674,Agent 01,2026-07-03,43,reached
+3676,2675,Agent 03,2026-10-04,299,reached
+3677,2676,Agent 05,2026-09-14,18,callback requested
+3678,2677,Agent 05,2026-10-27,52,reached
+3679,2678,Agent 03,2026-09-19,2,busy
+3680,2679,Agent 06,2026-07-14,341,reached
+3681,2680,Agent 03,2026-08-14,24,busy
+3682,2680,Agent 03,2026-08-15,26,busy
+3683,2680,Agent 03,2026-08-16,12,busy
+3684,2681,Agent 01,2026-09-14,208,reached
+3685,2682,Agent 05,2026-09-23,289,reached
+3686,2683,Agent 01,2026-10-11,19,no answer
+3687,2684,Agent 06,2026-05-22,196,reached
+3688,2685,Agent 03,2026-05-07,330,reached
+3689,2686,Agent 05,2026-05-15,205,reached
+3690,2687,Agent 05,2026-07-21,351,reached
+3691,2688,Agent 04,2026-10-20,21,no answer
+3692,2688,Agent 04,2026-10-21,218,reached
+3693,2689,Agent 05,2026-10-22,8,callback requested
+3694,2689,Agent 05,2026-10-23,374,reached
+3695,2690,Agent 05,2026-11-11,4,busy
+3696,2690,Agent 05,2026-11-12,257,reached
+3697,2691,Agent 02,2026-07-21,225,reached
+3698,2692,Agent 05,2026-01-25,26,busy
+3699,2693,Agent 06,2026-03-07,121,reached
+3700,2694,Agent 03,2026-07-15,22,busy
+3701,2694,Agent 03,2026-07-16,58,reached
+3702,2695,Agent 03,2026-01-19,236,reached
+3703,2696,Agent 03,2026-06-10,180,reached
+3704,2697,Agent 03,2026-01-26,19,callback requested
+3705,2698,Agent 06,2026-10-17,42,reached
+3706,2699,Agent 06,2026-10-13,30,no answer
+3707,2699,Agent 06,2026-10-14,15,busy
+3708,2700,Agent 01,2026-08-13,10,busy
+3709,2701,Agent 04,2026-07-28,6,callback requested
+3710,2702,Agent 01,2026-03-13,146,reached
+3711,2703,Agent 05,2026-10-04,25,busy
+3712,2703,Agent 05,2026-10-05,6,no answer
+3713,2703,Agent 05,2026-10-06,2,callback requested
+3714,2704,Agent 06,2026-11-04,18,no answer
+3715,2704,Agent 06,2026-11-05,10,busy
+3716,2704,Agent 06,2026-11-06,30,no answer
+3717,2705,Agent 02,2026-01-18,1,no answer
+3718,2705,Agent 02,2026-01-19,181,reached
+3719,2706,Agent 02,2026-03-24,120,reached
+3720,2707,Agent 04,2026-07-23,64,reached
+3721,2708,Agent 05,2026-04-22,47,reached
+3722,2709,Agent 05,2026-08-06,17,busy
+3723,2709,Agent 05,2026-08-07,5,busy
+3724,2709,Agent 05,2026-08-08,30,busy
+3725,2710,Agent 06,2026-04-21,20,busy
+3726,2710,Agent 06,2026-04-22,13,callback requested
+3727,2711,Agent 02,2026-06-20,74,reached
+3728,2712,Agent 03,2026-10-17,1,no answer
+3729,2713,Agent 05,2026-07-22,44,reached
+3730,2714,Agent 04,2026-10-28,157,reached
+3731,2715,Agent 03,2026-04-20,2,callback requested
+3732,2715,Agent 03,2026-04-21,289,reached
+3733,2716,Agent 02,2026-06-09,229,reached
+3734,2717,Agent 04,2026-11-27,319,reached
+3735,2718,Agent 06,2026-11-16,9,no answer
+3736,2718,Agent 06,2026-11-17,12,busy
+3737,2718,Agent 06,2026-11-18,22,busy
+3738,2719,Agent 05,2026-11-21,389,reached
+3739,2720,Agent 06,2026-08-07,234,reached
+3740,2721,Agent 04,2026-05-06,26,callback requested
+3741,2721,Agent 04,2026-05-07,5,callback requested
+3742,2722,Agent 06,2026-05-04,13,busy
+3743,2723,Agent 05,2026-07-17,302,reached
+3744,2724,Agent 05,2026-03-28,24,no answer
+3745,2724,Agent 05,2026-03-29,372,reached
+3746,2725,Agent 03,2026-08-02,327,reached
+3747,2726,Agent 05,2026-01-15,280,reached
+3748,2727,Agent 02,2026-11-20,384,reached
+3749,2728,Agent 03,2026-04-03,90,reached
+3750,2729,Agent 06,2026-04-22,2,no answer
+3751,2729,Agent 06,2026-04-23,63,reached
+3752,2730,Agent 05,2026-06-28,21,no answer
+3753,2730,Agent 05,2026-06-29,20,busy
+3754,2730,Agent 05,2026-06-30,334,reached
+3755,2731,Agent 06,2026-02-10,26,no answer
+3756,2731,Agent 06,2026-02-11,27,busy
+3757,2731,Agent 06,2026-02-12,162,reached
+3758,2732,Agent 03,2026-09-10,360,reached
+3759,2733,Agent 02,2026-01-17,415,reached
+3760,2734,Agent 01,2026-04-02,46,reached
+3761,2735,Agent 06,2026-06-29,115,reached
+3762,2736,Agent 05,2026-06-27,5,no answer
+3763,2737,Agent 04,2026-08-17,279,reached
+3764,2738,Agent 03,2026-04-07,14,busy
+3765,2738,Agent 03,2026-04-08,48,reached
+3766,2739,Agent 03,2026-04-17,141,reached
+3767,2740,Agent 03,2026-01-02,189,reached
+3768,2741,Agent 04,2026-08-20,375,reached
+3769,2742,Agent 01,2026-06-23,43,reached
+3770,2743,Agent 06,2026-03-12,393,reached
+3771,2744,Agent 01,2026-04-09,236,reached
+3772,2745,Agent 01,2026-07-25,405,reached
+3773,2746,Agent 05,2026-06-30,247,reached
+3774,2747,Agent 01,2026-06-07,21,callback requested
+3775,2747,Agent 01,2026-06-08,1,callback requested
+3776,2748,Agent 06,2026-07-25,213,reached
+3777,2749,Agent 04,2026-08-05,278,reached
+3778,2750,Agent 06,2026-06-29,14,busy
+3779,2751,Agent 06,2026-10-29,282,reached
+3780,2752,Agent 02,2026-11-14,398,reached
+3781,2753,Agent 02,2026-10-22,350,reached
+3782,2754,Agent 06,2026-08-21,25,busy
+3783,2754,Agent 06,2026-08-22,22,no answer
+3784,2755,Agent 04,2026-07-27,155,reached
+3785,2756,Agent 04,2026-08-06,174,reached
+3786,2757,Agent 06,2026-06-25,310,reached
+3787,2758,Agent 03,2026-07-06,30,callback requested
+3788,2759,Agent 01,2026-08-28,330,reached
+3789,2760,Agent 02,2026-11-17,227,reached
+3790,2761,Agent 03,2026-07-18,5,busy
+3791,2761,Agent 03,2026-07-19,412,reached
+3792,2762,Agent 01,2026-07-04,101,reached
+3793,2763,Agent 06,2026-05-01,5,callback requested
+3794,2763,Agent 06,2026-05-02,418,reached
+3795,2764,Agent 03,2026-05-03,30,busy
+3796,2764,Agent 03,2026-05-04,145,reached
+3797,2765,Agent 06,2026-10-30,344,reached
+3798,2766,Agent 02,2026-02-02,12,no answer
+3799,2766,Agent 02,2026-02-03,257,reached
+3800,2767,Agent 02,2026-06-13,252,reached
+3801,2768,Agent 05,2026-08-01,128,reached
+3802,2769,Agent 01,2026-08-25,24,callback requested
+3803,2769,Agent 01,2026-08-26,28,callback requested
+3804,2770,Agent 03,2026-05-19,154,reached
+3805,2771,Agent 05,2026-07-08,19,callback requested
+3806,2771,Agent 05,2026-07-09,8,callback requested
+3807,2772,Agent 04,2026-11-08,200,reached
+3808,2773,Agent 02,2026-07-19,360,reached
+3809,2774,Agent 03,2026-04-28,23,busy
+3810,2774,Agent 03,2026-04-29,108,reached
+3811,2775,Agent 06,2026-01-08,279,reached
+3812,2776,Agent 01,2026-01-30,379,reached
+3813,2777,Agent 03,2026-06-26,350,reached
+3814,2778,Agent 06,2026-05-06,1,busy
+3815,2778,Agent 06,2026-05-07,28,callback requested
+3816,2779,Agent 03,2026-10-14,78,reached
+3817,2780,Agent 01,2026-02-12,18,busy
+3818,2780,Agent 01,2026-02-13,19,no answer
+3819,2781,Agent 05,2026-07-23,19,callback requested
+3820,2781,Agent 05,2026-07-24,70,reached
+3821,2782,Agent 03,2026-02-15,4,busy
+3822,2782,Agent 03,2026-02-16,10,callback requested
+3823,2783,Agent 02,2026-11-08,9,callback requested
+3824,2783,Agent 02,2026-11-09,4,busy
+3825,2784,Agent 02,2026-01-12,2,no answer
+3826,2785,Agent 05,2026-04-02,21,no answer
+3827,2785,Agent 05,2026-04-03,299,reached
+3828,2786,Agent 01,2026-05-06,298,reached
+3829,2787,Agent 06,2026-08-09,349,reached
+3830,2788,Agent 06,2026-02-04,411,reached
+3831,2789,Agent 03,2026-08-22,356,reached
+3832,2790,Agent 06,2026-05-09,28,no answer
+3833,2790,Agent 06,2026-05-10,235,reached
+3834,2791,Agent 05,2026-03-11,82,reached
+3835,2792,Agent 01,2026-08-26,110,reached
+3836,2793,Agent 06,2026-03-05,3,no answer
+3837,2793,Agent 06,2026-03-06,30,busy
+3838,2794,Agent 05,2026-08-21,263,reached
+3839,2795,Agent 06,2026-07-04,97,reached
+3840,2796,Agent 06,2026-10-29,387,reached
+3841,2797,Agent 04,2026-05-31,161,reached
+3842,2798,Agent 02,2026-09-27,292,reached
+3843,2799,Agent 03,2026-01-24,62,reached
+3844,2800,Agent 03,2026-01-23,393,reached
+3845,2801,Agent 03,2026-08-05,153,reached
+3846,2802,Agent 06,2026-02-14,130,reached
+3847,2803,Agent 02,2026-03-06,213,reached
+3848,2804,Agent 05,2026-02-05,206,reached
+3849,2805,Agent 03,2026-01-23,238,reached
+3850,2806,Agent 01,2026-04-23,4,no answer
+3851,2807,Agent 04,2026-02-04,403,reached
+3852,2808,Agent 04,2026-10-24,299,reached
+3853,2809,Agent 01,2026-06-27,144,reached
+3854,2810,Agent 02,2026-05-01,340,reached
+3855,2811,Agent 05,2026-02-16,20,callback requested
+3856,2811,Agent 05,2026-02-17,308,reached
+3857,2812,Agent 02,2026-01-07,368,reached
+3858,2813,Agent 05,2026-09-24,44,reached
+3859,2814,Agent 02,2026-06-07,395,reached
+3860,2815,Agent 03,2026-07-31,0,no answer
+3861,2815,Agent 03,2026-08-01,0,callback requested
+3862,2816,Agent 02,2026-02-04,27,callback requested
+3863,2817,Agent 01,2026-08-27,366,reached
+3864,2818,Agent 01,2026-11-29,16,callback requested
+3865,2819,Agent 05,2026-01-26,55,reached
+3866,2820,Agent 06,2026-02-25,27,no answer
+3867,2820,Agent 06,2026-02-26,10,callback requested
+3868,2821,Agent 06,2026-05-08,71,reached
+3869,2822,Agent 05,2026-05-30,410,reached
+3870,2823,Agent 06,2026-02-07,294,reached
+3871,2824,Agent 03,2026-08-14,30,no answer
+3872,2825,Agent 06,2026-05-18,18,no answer
+3873,2825,Agent 06,2026-05-19,174,reached
+3874,2826,Agent 04,2026-07-29,317,reached
+3875,2827,Agent 01,2026-10-26,244,reached
+3876,2828,Agent 06,2026-07-06,99,reached
+3877,2829,Agent 01,2026-10-15,311,reached
+3878,2830,Agent 02,2026-11-21,74,reached
+3879,2831,Agent 02,2026-08-15,191,reached
+3880,2832,Agent 06,2026-02-21,27,callback requested
+3881,2832,Agent 06,2026-02-22,186,reached
+3882,2833,Agent 04,2026-08-19,411,reached
+3883,2834,Agent 06,2026-09-30,24,no answer
+3884,2834,Agent 06,2026-10-01,297,reached
+3885,2835,Agent 02,2026-08-05,28,callback requested
+3886,2836,Agent 01,2026-02-16,279,reached
+3887,2837,Agent 01,2026-08-19,240,reached
+3888,2838,Agent 05,2026-04-29,3,busy
+3889,2838,Agent 05,2026-04-30,334,reached
+3890,2839,Agent 02,2026-01-07,8,callback requested
+3891,2840,Agent 05,2026-01-22,18,no answer
+3892,2840,Agent 05,2026-01-23,378,reached
+3893,2841,Agent 05,2026-01-19,21,busy
+3894,2842,Agent 02,2026-09-26,24,no answer
+3895,2842,Agent 02,2026-09-27,0,busy
+3896,2842,Agent 02,2026-09-28,19,callback requested
+3897,2843,Agent 06,2026-04-10,162,reached
+3898,2844,Agent 02,2026-07-17,3,busy
+3899,2845,Agent 02,2026-02-23,264,reached
+3900,2846,Agent 06,2026-10-14,156,reached
+3901,2847,Agent 02,2026-05-02,290,reached
+3902,2848,Agent 06,2026-03-31,6,no answer
+3903,2849,Agent 03,2026-02-18,130,reached
+3904,2850,Agent 03,2026-03-13,22,no answer
+3905,2850,Agent 03,2026-03-14,306,reached
+3906,2851,Agent 02,2026-04-29,186,reached
+3907,2852,Agent 05,2026-01-05,27,no answer
+3908,2853,Agent 04,2026-06-13,23,busy
+3909,2854,Agent 05,2026-10-23,4,busy
+3910,2855,Agent 03,2026-08-29,318,reached
+3911,2856,Agent 06,2026-09-26,12,callback requested
+3912,2856,Agent 06,2026-09-27,30,busy
+3913,2857,Agent 06,2026-08-29,182,reached
+3914,2858,Agent 02,2026-03-04,183,reached
+3915,2859,Agent 04,2026-04-05,414,reached
+3916,2860,Agent 02,2026-06-12,8,no answer
+3917,2860,Agent 02,2026-06-13,28,no answer
+3918,2860,Agent 02,2026-06-14,245,reached
+3919,2861,Agent 03,2026-11-10,30,callback requested
+3920,2861,Agent 03,2026-11-11,3,busy
+3921,2861,Agent 03,2026-11-12,18,callback requested
+3922,2862,Agent 03,2026-01-31,314,reached
+3923,2863,Agent 06,2026-09-26,225,reached
+3924,2864,Agent 06,2026-04-20,48,reached
+3925,2865,Agent 02,2026-09-21,9,busy
+3926,2865,Agent 02,2026-09-22,26,callback requested
+3927,2865,Agent 02,2026-09-23,15,callback requested
+3928,2866,Agent 02,2026-05-11,22,no answer
+3929,2867,Agent 02,2026-09-26,188,reached
+3930,2868,Agent 04,2026-03-19,93,reached
+3931,2869,Agent 04,2026-01-23,13,busy
+3932,2869,Agent 04,2026-01-24,3,callback requested
+3933,2869,Agent 04,2026-01-25,21,callback requested
+3934,2870,Agent 06,2026-07-14,12,busy
+3935,2871,Agent 02,2026-03-17,8,callback requested
+3936,2872,Agent 03,2026-01-08,21,no answer
+3937,2872,Agent 03,2026-01-09,127,reached
+3938,2873,Agent 03,2026-11-24,316,reached
+3939,2874,Agent 05,2026-06-12,328,reached
+3940,2875,Agent 02,2026-01-03,11,no answer
+3941,2875,Agent 02,2026-01-04,1,no answer
+3942,2875,Agent 02,2026-01-05,11,callback requested
+3943,2876,Agent 02,2026-08-02,24,busy
+3944,2877,Agent 01,2026-04-29,392,reached
+3945,2878,Agent 02,2026-05-03,64,reached
+3946,2879,Agent 05,2026-10-31,23,busy
+3947,2879,Agent 05,2026-11-01,7,no answer
+3948,2880,Agent 05,2026-07-30,203,reached
+3949,2881,Agent 01,2026-06-21,104,reached
+3950,2882,Agent 03,2026-05-28,94,reached
+3951,2883,Agent 02,2026-05-12,8,callback requested
+3952,2884,Agent 04,2026-05-31,42,reached
+3953,2885,Agent 03,2026-02-23,13,no answer
+3954,2885,Agent 03,2026-02-24,16,no answer
+3955,2886,Agent 03,2026-01-03,12,no answer
+3956,2886,Agent 03,2026-01-04,242,reached
+3957,2887,Agent 04,2026-10-15,419,reached
+3958,2888,Agent 06,2026-10-11,177,reached
+3959,2889,Agent 03,2026-05-04,243,reached
+3960,2890,Agent 02,2026-05-29,348,reached
+3961,2891,Agent 06,2026-08-19,355,reached
+3962,2892,Agent 04,2026-06-22,3,busy
+3963,2892,Agent 04,2026-06-23,21,no answer
+3964,2892,Agent 04,2026-06-24,391,reached
+3965,2893,Agent 05,2026-02-19,96,reached
+3966,2894,Agent 01,2026-08-31,14,callback requested
+3967,2894,Agent 01,2026-09-01,21,no answer
+3968,2894,Agent 01,2026-09-02,18,callback requested
+3969,2895,Agent 02,2026-06-07,209,reached
+3970,2896,Agent 02,2026-07-17,17,no answer
+3971,2896,Agent 02,2026-07-18,26,callback requested
+3972,2897,Agent 05,2026-07-07,19,no answer
+3973,2897,Agent 05,2026-07-08,20,no answer
+3974,2898,Agent 03,2026-07-08,182,reached
+3975,2899,Agent 04,2026-01-12,170,reached
+3976,2900,Agent 03,2026-01-19,102,reached
+3977,2901,Agent 06,2026-03-24,23,busy
+3978,2901,Agent 06,2026-03-25,14,no answer
+3979,2902,Agent 05,2026-11-03,15,callback requested
+3980,2903,Agent 03,2026-08-17,22,callback requested
+3981,2903,Agent 03,2026-08-18,30,callback requested
+3982,2903,Agent 03,2026-08-19,15,callback requested
+3983,2904,Agent 06,2026-03-15,260,reached
+3984,2905,Agent 01,2026-11-22,50,reached
+3985,2906,Agent 01,2026-07-29,40,reached
+3986,2907,Agent 02,2026-06-16,22,no answer
+3987,2907,Agent 02,2026-06-17,23,callback requested
+3988,2907,Agent 02,2026-06-18,22,no answer
+3989,2908,Agent 06,2026-07-28,264,reached
+3990,2909,Agent 05,2026-02-04,287,reached
+3991,2910,Agent 06,2026-04-15,95,reached
+3992,2911,Agent 03,2026-01-16,25,no answer
+3993,2912,Agent 03,2026-05-27,5,busy
+3994,2913,Agent 06,2026-03-27,321,reached
+3995,2914,Agent 03,2026-08-20,267,reached
+3996,2915,Agent 04,2026-02-26,416,reached
+3997,2916,Agent 03,2026-01-19,9,busy
+3998,2917,Agent 06,2026-10-07,17,busy
+3999,2917,Agent 06,2026-10-08,117,reached
+4000,2918,Agent 03,2026-06-27,27,callback requested
+4001,2919,Agent 05,2026-05-09,14,no answer
+4002,2920,Agent 01,2026-11-16,177,reached
+4003,2921,Agent 06,2026-08-09,385,reached
+4004,2922,Agent 01,2026-05-19,266,reached
+4005,2923,Agent 02,2026-08-18,23,callback requested
+4006,2923,Agent 02,2026-08-19,25,no answer
+4007,2924,Agent 02,2026-01-05,25,callback requested
+4008,2924,Agent 02,2026-01-06,10,no answer
+4009,2924,Agent 02,2026-01-07,1,callback requested
+4010,2925,Agent 01,2026-06-24,409,reached
+4011,2926,Agent 06,2026-08-10,94,reached
+4012,2927,Agent 01,2026-03-12,30,busy
+4013,2927,Agent 01,2026-03-13,24,busy
+4014,2927,Agent 01,2026-03-14,298,reached
+4015,2928,Agent 04,2026-05-17,18,busy
+4016,2928,Agent 04,2026-05-18,10,callback requested
+4017,2929,Agent 01,2026-05-06,261,reached
+4018,2930,Agent 05,2026-11-20,11,callback requested
+4019,2931,Agent 03,2026-11-29,237,reached
+4020,2932,Agent 01,2026-08-30,29,callback requested
+4021,2932,Agent 01,2026-08-31,3,busy
+4022,2932,Agent 01,2026-09-01,3,busy
+4023,2933,Agent 03,2026-09-08,46,reached
+4024,2934,Agent 05,2026-04-23,21,no answer
+4025,2934,Agent 05,2026-04-24,16,callback requested
+4026,2935,Agent 04,2026-11-10,229,reached
+4027,2936,Agent 02,2026-08-01,214,reached
+4028,2937,Agent 03,2026-06-23,5,no answer
+4029,2937,Agent 03,2026-06-24,28,no answer
+4030,2938,Agent 01,2026-08-04,4,no answer
+4031,2939,Agent 03,2026-04-20,22,busy
+4032,2939,Agent 03,2026-04-21,77,reached
+4033,2940,Agent 06,2026-08-07,20,busy
+4034,2940,Agent 06,2026-08-08,8,callback requested
+4035,2941,Agent 01,2026-02-10,168,reached
+4036,2942,Agent 04,2026-08-29,27,no answer
+4037,2942,Agent 04,2026-08-30,4,busy
+4038,2943,Agent 02,2026-05-16,24,busy
+4039,2943,Agent 02,2026-05-17,273,reached
+4040,2944,Agent 03,2026-04-06,198,reached
+4041,2945,Agent 04,2026-10-01,25,no answer
+4042,2945,Agent 04,2026-10-02,25,callback requested
+4043,2946,Agent 05,2026-05-07,268,reached
+4044,2947,Agent 06,2026-10-29,367,reached
+4045,2948,Agent 06,2026-11-27,20,busy
+4046,2948,Agent 06,2026-11-28,25,callback requested
+4047,2948,Agent 06,2026-11-29,331,reached
+4048,2949,Agent 03,2026-11-13,22,no answer
+4049,2950,Agent 06,2026-06-20,15,busy
+4050,2950,Agent 06,2026-06-21,110,reached
+4051,2951,Agent 05,2026-09-10,361,reached
+4052,2952,Agent 01,2026-02-19,253,reached
+4053,2953,Agent 03,2026-02-25,22,callback requested
+4054,2953,Agent 03,2026-02-26,20,no answer
+4055,2954,Agent 03,2026-09-21,287,reached
+4056,2955,Agent 06,2026-03-07,62,reached
+4057,2956,Agent 03,2026-02-02,24,no answer
+4058,2957,Agent 06,2026-09-05,12,no answer
+4059,2958,Agent 01,2026-06-03,280,reached
+4060,2959,Agent 04,2026-02-13,12,busy
+4061,2960,Agent 06,2026-02-16,157,reached
+4062,2961,Agent 02,2026-03-20,11,callback requested
+4063,2962,Agent 04,2026-09-08,24,callback requested
+4064,2962,Agent 04,2026-09-09,68,reached
+4065,2963,Agent 04,2026-07-17,76,reached
+4066,2964,Agent 04,2026-05-02,10,busy
+4067,2965,Agent 01,2026-10-26,28,busy
+4068,2965,Agent 01,2026-10-27,0,no answer
+4069,2966,Agent 01,2026-01-28,268,reached
+4070,2967,Agent 03,2026-04-11,19,no answer
+4071,2967,Agent 03,2026-04-12,121,reached
+4072,2968,Agent 04,2026-08-24,304,reached
+4073,2969,Agent 04,2026-11-08,133,reached
+4074,2970,Agent 06,2026-02-23,281,reached
+4075,2971,Agent 05,2026-05-28,109,reached
+4076,2972,Agent 01,2026-10-30,381,reached
+4077,2973,Agent 03,2026-07-05,382,reached
+4078,2974,Agent 06,2026-04-01,113,reached
+4079,2975,Agent 02,2026-06-29,120,reached
+4080,2976,Agent 03,2026-01-18,92,reached
+4081,2977,Agent 05,2026-09-03,24,busy
+4082,2977,Agent 05,2026-09-04,386,reached
+4083,2978,Agent 05,2026-11-25,25,busy
+4084,2978,Agent 05,2026-11-26,15,busy
+4085,2979,Agent 06,2026-10-08,364,reached
+4086,2980,Agent 03,2026-10-21,115,reached
+4087,2981,Agent 01,2026-04-03,367,reached
+4088,2982,Agent 03,2026-01-05,253,reached
+4089,2983,Agent 05,2026-09-07,18,no answer
+4090,2983,Agent 05,2026-09-08,29,callback requested
+4091,2983,Agent 05,2026-09-09,98,reached
+4092,2984,Agent 04,2026-07-06,219,reached
+4093,2985,Agent 03,2026-08-20,314,reached
+4094,2986,Agent 02,2026-06-23,161,reached
+4095,2987,Agent 04,2026-07-09,29,no answer
+4096,2987,Agent 04,2026-07-10,26,callback requested
+4097,2988,Agent 05,2026-04-24,24,callback requested
+4098,2989,Agent 06,2026-02-28,185,reached
+4099,2990,Agent 04,2026-03-06,159,reached
+4100,2991,Agent 02,2026-07-08,21,callback requested
+4101,2992,Agent 02,2026-03-03,15,callback requested
+4102,2992,Agent 02,2026-03-04,20,busy
+4103,2992,Agent 02,2026-03-05,27,callback requested
+4104,2993,Agent 04,2026-05-07,20,callback requested
+4105,2993,Agent 04,2026-05-08,7,callback requested
+4106,2993,Agent 04,2026-05-09,13,busy
+4107,2994,Agent 03,2026-06-21,226,reached
+4108,2995,Agent 06,2026-01-14,5,callback requested
+4109,2995,Agent 06,2026-01-15,12,no answer
+4110,2995,Agent 06,2026-01-16,16,busy
+4111,2996,Agent 03,2026-02-10,266,reached
+4112,2997,Agent 05,2026-02-16,299,reached
+4113,2998,Agent 06,2026-10-09,356,reached
+4114,2999,Agent 01,2026-08-21,63,reached
+4115,3000,Agent 03,2026-07-18,15,no answer
+4116,3000,Agent 03,2026-07-19,29,callback requested
