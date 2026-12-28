@@ -14,6 +14,8 @@ flowchart LR
   L --> X[Unmask on user screen]
   G --> A[(Audit log, masked)]
   A --> D[Dashboard + quarterly report]
+  X --> C[Connectors: CRM, ERP, calendar, email draft]
+  C --> A
   I[Yearly customer inquiries] --> F[FAQ builder] --> V[AI voice agent knowledge file]
 ```
 
@@ -22,4 +24,5 @@ flowchart LR
 - Answers only from approved sources; the model is not trusted with facts it was not given.
 - Provider adapters behind one interface: switching vendor does not change business logic; every switch is checked by the regression eval.
 - Logs store masked text only. Usage, latency, tokens, cost, prompt version and ticket are logged per request.
+- Connectors to CRM, ERP, calendar and email sit behind the gateway; email is drafted, never sent automatically, and every action is logged with personal data masked.
 - RAG parameters are tuned on the test set: 50-word chunks with top-2 retrieval give the same quality as 80 x 3 with less than half the context, so lower cost.

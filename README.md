@@ -21,8 +21,9 @@ Rolling out generative AI in a company is mostly not about the model. It is abou
 | Quality evaluation | test set with facts, sources, PII and policy cases; regression gate vs baseline | `eval/run_eval.py`, `eval/testset.jsonl` |
 | Monitoring | usage log -> dashboard (HTML), policy-violation list, quarterly report | `copilot/report.py` |
 | Bot knowledge base | yearly inquiries -> mask -> cluster -> rank -> answer from approved sources -> contexts by category (CSV upload for chat bot and voice agent) | `copilot/faq_builder.py` |
+| Integrations | CRM lead card, ERP stock and price list, calendar event (.ics), email draft (never sent); every action in a masked audit log | `copilot/integrations.py` |
 | Telesales analytics | lead -> reached -> showroom visit -> sale funnel by source and agent; value of call attempts | `copilot/analytics.py` |
-| Governance docs | rollout plan, procurement and vendor technical assignment, architecture | `docs/` |
+| Governance docs | AI development strategy, phased implementation plan and budget estimate, procurement and vendor technical assignment, architecture | `docs/` |
 
 ## Results (synthetic data, offline baseline provider)
 
