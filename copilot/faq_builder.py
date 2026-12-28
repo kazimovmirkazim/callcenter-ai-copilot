@@ -3,7 +3,8 @@
 Steps: mask personal data -> cluster inquiry texts (TF-IDF + KMeans, k chosen by
 silhouette) -> rank topics by volume -> pick the most typical question of each
 topic -> answer it from the approved knowledge base (RAG) -> flag topics with no
-approved answer for a business owner. Output: JSON for upload + Markdown for review.
+approved answer for a business owner. Output: contexts grouped by category (CSV for upload to the bot knowledge base),
+JSON, and Markdown for review. Inactive contexts wait for an approved answer.
 """
 from __future__ import annotations
 
@@ -69,8 +70,26 @@ def build_faq(inquiries: pd.DataFrame, k_range=range(5, 13), seed: int = 0) -> t
     return faq, stats
 
 
+CATEGORY = {"01_telesales_script": "Sales and test drive", "02_objection_handling": "Sales and test drive",
+            "03_warranty_service": "Warranty and service", "04_credit_terms": "Credit and trade-in",
+            "05_data_privacy_for_agents": "Personal data", "06_escalation": "Complaints and support"}
+
+
+def to_contexts(faq: list[dict]) -> list[dict]:
+    """Bot knowledge-base format: one context = question variants + answer, grouped by category."""
+    rows = []
+    for r in faq:
+        doc = r["sources"][0].split("#")[0] if r["sources"] else ""
+        rows.append({"content": f"Question: {r['question']} Answer: {r['answer']}",
+                     "category": CATEGORY.get(doc, "Uncategorized"),
+                     "used_by": "Chat bot; Voice agent", "status": "active" if r["status"] == "ready" else "inactive",
+                     "volume": r["volume"]})
+    return rows
+
+
 def write(faq: list[dict], stats: dict, out_dir: Path) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(to_contexts(faq)).to_csv(out_dir / "kb_contexts_upload.csv", index=False)
     (out_dir / "faq_for_voice_agent.json").write_text(json.dumps({"stats": stats, "faq": faq}, indent=2, ensure_ascii=False), encoding="utf-8")
     lines = ["# FAQ for the AI voice agent (generated)", "",
              f"Built from {stats['inquiries']} inquiries, {stats['k']} topics (silhouette {stats['silhouette']}). "

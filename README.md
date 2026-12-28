@@ -2,7 +2,7 @@
 
 A governed corporate AI assistant for a car dealer's call center and telesales team: one gateway in front of LLMs with roles and quotas, policy rules, personal-data masking, answers from an approved knowledge base (RAG), audit logging, support tickets, quality and regression evaluation, a usage dashboard, and an FAQ builder that turns a year of customer inquiries into a knowledge file for an AI voice agent.
 
-> **All data is synthetic.** The company (Nova Motors), brands, agents, customers and phone numbers are invented by `data/generate.py`. No real customer or company data is used. Built with AI-assisted development.
+> **All data is synthetic.** The company (Nova Motors), brands, agents, customers and phone numbers are invented by `data/generate.py`. No real customer or company data is used.
 
 ## Why
 Rolling out generative AI in a company is mostly not about the model. It is about who may use it, for what, with which data, how answers are checked, and how management sees usage and risk. This project implements those pieces end to end on a realistic call-center use case.
@@ -20,7 +20,7 @@ Rolling out generative AI in a company is mostly not about the model. It is abou
 | Support | automatic L1 / L2 tickets (no source, quota, policy) | `copilot/gateway.py`, `docs/SUPPORT_MODEL.md` |
 | Quality evaluation | test set with facts, sources, PII and policy cases; regression gate vs baseline | `eval/run_eval.py`, `eval/testset.jsonl` |
 | Monitoring | usage log -> dashboard (HTML), policy-violation list, quarterly report | `copilot/report.py` |
-| Voice-agent FAQ | yearly inquiries -> mask -> cluster -> rank -> answer from approved sources -> upload file | `copilot/faq_builder.py` |
+| Bot knowledge base | yearly inquiries -> mask -> cluster -> rank -> answer from approved sources -> contexts by category (CSV upload for chat bot and voice agent) | `copilot/faq_builder.py` |
 | Telesales analytics | lead -> reached -> showroom visit -> sale funnel by source and agent; value of call attempts | `copilot/analytics.py` |
 | Governance docs | rollout plan, procurement and vendor technical assignment, architecture | `docs/` |
 
@@ -37,7 +37,7 @@ Rolling out generative AI in a company is mostly not about the model. It is abou
 
 **RAG tuning**: 50-word chunks with top-2 retrieval give the same quality as 80 x 3 with 100 instead of 240 context words, so less than half the tokens per request.
 
-**FAQ for the voice agent**: 2,400 inquiries -> 12 topics (silhouette 0.39; agreement with true topics ARI 0.73); every phone number and self-introduced name masked; 11 of 12 topics answered from approved sources, 1 routed to a business owner.
+**FAQ for the voice agent**: 2,400 inquiries -> 12 topics (silhouette 0.39; agreement with true topics ARI 0.73); every phone number and self-introduced name masked; 11 of 12 topics answered from approved sources and exported as active contexts by category (`reports/kb_contexts_upload.csv`); 1 stays inactive until a business owner approves an answer.
 
 **Telesales funnel**: 3,000 leads, 72% reached, 31% of reached visit the showroom, 8% lead-to-sale. Referral and phone-inquiry leads convert 4–6x better than classifieds. The 3rd call attempt still reaches 35% of the remaining leads.
 
