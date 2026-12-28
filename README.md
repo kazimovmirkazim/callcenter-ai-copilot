@@ -75,7 +75,7 @@ python -m copilot.faq_builder        # reports/faq_for_voice_agent.{json,md}
 python -m copilot.simulate           # one quarter of usage logs
 python -m copilot.report             # reports/dashboard.html, quarterly_report.md
 python -m copilot.analytics          # telesales funnel
-pytest -q                            # 11 tests
+pytest -q                            # 13 tests
 ```
 
 To compare a real model, set the key and run the same test set:
