@@ -39,11 +39,11 @@
       "volume": 235,
       "share": 0.098,
       "question": "When is the first free service?",
-      "answer": "Explain the total cost of ownership: the free first service, the 5-year warranty and the trade-in offer. The first service is free at 10,000 km or 12 months.",
+      "answer": "The first service is free at 10,000 km or 12 months. Explain the total cost of ownership: the free first service, the 5-year warranty and the trade-in offer.",
       "status": "ready",
       "sources": [
-        "02_objection_handling#\"The price is too high\"",
-        "03_warranty_service#First service"
+        "03_warranty_service#First service",
+        "02_objection_handling#\"The price is too high\""
       ]
     },
     {
@@ -86,11 +86,10 @@
       "volume": 149,
       "share": 0.062,
       "question": "What is the minimum down payment for a car loan?",
-      "answer": "Partner banks offer car loans with a minimum down payment of 20% and terms from 12 to 60 months. The trade-in value can be used as the down payment.",
+      "answer": "Partner banks offer car loans with a minimum down payment of 20% and terms from 12 to 60 months. The final interest rate is set by the bank after the application.",
       "status": "ready",
       "sources": [
-        "04_credit_terms#Credit",
-        "04_credit_terms#Trade-in"
+        "04_credit_terms#Credit"
       ]
     },
     {
@@ -107,11 +106,11 @@
       "volume": 115,
       "share": 0.048,
       "question": "I want to complain about my service visit.",
-      "answer": "The goal of every reached call is a showroom visit. Offer two concrete time slots for a visit or a test drive.",
+      "answer": "Customer complaints are registered in the CRM within 24 hours and routed to the brand's service manager. The goal of every reached call is a showroom visit.",
       "status": "ready",
       "sources": [
-        "01_telesales_script#Showroom invitation",
-        "03_warranty_service#Service reminder"
+        "06_escalation#Complaints",
+        "01_telesales_script#Showroom invitation"
       ]
     },
     {
@@ -131,11 +130,11 @@
       "volume": 82,
       "share": 0.034,
       "question": "How can I remove my phone number from your database?",
-      "answer": "Do not discount on the phone. Customer names, phone numbers, ID (FIN) codes and card numbers are confidential.",
+      "answer": "Do not discount on the phone. If a customer asks to delete their data, create a ticket for the data protection officer.",
       "status": "ready",
       "sources": [
-        "02_objection_handling#\"The price is too high\"",
-        "05_data_privacy_for_agents#Customer data"
+        "05_data_privacy_for_agents#Requests to delete data",
+        "02_objection_handling#\"The price is too high\""
       ]
     },
     {

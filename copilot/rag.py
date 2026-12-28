@@ -5,6 +5,7 @@ chunk_words and top_k are the search parameters tuned by eval/tune_rag.py.
 """
 from __future__ import annotations
 
+import json
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -41,12 +42,20 @@ class Retriever:
     def __init__(self, kb_dir: Path, chunk_words: int = 80, top_k: int = 3, min_score: float = 0.08):
         self.chunks = load_chunks(kb_dir, chunk_words)
         self.top_k, self.min_score = top_k, min_score
-        docs = [f"{c.section} {c.text}" for c in self.chunks]
+        syn_path = Path(kb_dir).resolve().parents[1] / "config" / "synonyms.json"
+        self.synonyms = {k: v for k, v in json.loads(syn_path.read_text(encoding="utf-8")).items() if not k.startswith("_")} if syn_path.exists() else {}
+        # section titles are repeated so a question that names the topic finds its own section first
+        docs = [f"{c.section} {c.section} {c.text}" for c in self.chunks]
         self.vec = TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True, stop_words="english")
         self.matrix = self.vec.fit_transform(docs)
 
+    def expand(self, query: str) -> str:
+        low = query.lower()
+        extra = [v for k, v in self.synonyms.items() if re.search(rf"\b{re.escape(k)}\b", low)]
+        return query + " " + " ".join(extra)
+
     def search(self, query: str) -> list[tuple[Chunk, float]]:
-        q = self.vec.transform([re.sub(r"\[[A-Z]+_\d+\]", " ", query)])
+        q = self.vec.transform([self.expand(re.sub(r"\[[A-Z]+_\d+\]", " ", query))])
         scores = cosine_similarity(q, self.matrix).ravel()
         order = scores.argsort()[::-1][: self.top_k]
         return [(self.chunks[i], float(scores[i])) for i in order if scores[i] >= self.min_score]

@@ -1,0 +1,7 @@
+{
+  "_note": "Query expansion for retrieval: words customers use -> words used in the knowledge base.",
+  "complain": "complaint complaints", "complaining": "complaint complaints", "called back": "complaint follow-up",
+  "remove": "delete", "erase": "delete", "deletion": "delete",
+  "loan": "credit loan", "installment": "credit", "ev": "electric battery",
+  "book": "schedule", "booking": "schedule"
+}

@@ -43,8 +43,25 @@ Rolling out generative AI in a company is mostly not about the model. It is abou
 
 **Simulated quarter of usage**: 4,529 requests, 93% answered from approved sources, 238 L1 and 67 L2 tickets, 50 risky operations logged for review.
 
-![weekly](reports/chart_weekly.png)
-![issues](reports/chart_issues.png)
+**How a request flows**: one gateway in front of every model; blocked or unanswerable requests become tickets.
+
+![architecture](reports/00_architecture.png)
+
+**Adoption**: phased rollout by department, outcome of requests and the quarter in numbers.
+
+![adoption](reports/01_adoption.png)
+
+**Governance**: why requests were not answered, who triggered risky operations, which personal data was masked.
+
+![governance](reports/02_governance.png)
+
+**Quality**: RAG tuning grid, fact recall per test question and the release gate.
+
+![quality](reports/03_quality.png)
+
+**Knowledge base and funnel**: FAQ topics built from a year of inquiries, and the telesales funnel by lead source.
+
+![knowledge and funnel](reports/04_knowledge_and_funnel.png)
 
 ## Run it
 
